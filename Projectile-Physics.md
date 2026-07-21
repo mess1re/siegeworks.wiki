@@ -1,0 +1,92 @@
+# Projectile Physics
+
+This page describes the implementation used by Siegeworks projectiles. Profiles are data-driven; see [Data Pack Reference](Data-Pack-Reference#projectile-physics-profiles) for the JSON format.
+
+## Motion
+
+Engine `projectileSpeed` is specified in blocks per second. Launch code converts it to blocks per tick and applies shot power where supported:
+
+```text
+initial speed = projectileSpeed / 20 * shotPower
+```
+
+After the normal projectile update, profile drag is applied every tick:
+
+```text
+velocity = velocity * max(0, 1 - drag)
+```
+
+The default siege-projectile gravity is `0.05` blocks/tick squared. Ballista bolts use `0.032`; short arcballista bolts use `0.026`.
+
+## Kinetic energy and penetration
+
+For current speed `v` and profile mass `m`:
+
+```text
+kineticEnergy    = 0.5 * max(0.01, m) * v^2
+penetrationPower = kineticEnergy * max(0, penetration)
+```
+
+A block can be penetrated only when penetration power covers its cost. Unbreakable blocks have infinite cost.
+
+```text
+rawCost = max(0.05, hardness) * 560 + clampedBlastResistance * 115
+blockCost = rawCost * density * softMaterialFactor * blockCostMultiplier
+```
+
+`density` combines square-root-scaled hardness and explosion resistance and is clamped to `0.05..3.0`. Very soft blocks use a `0.18` material factor; other soft blocks use `0.42`; dense materials use `1.0`.
+
+Remaining speed is derived from remaining energy:
+
+```text
+remainingEnergy = kineticEnergy - blockCost * energyLossMultiplier
+nextSpeed = sqrt(2 * remainingEnergy / max(0.01, mass))
+```
+
+The projectile stops if remaining energy is non-positive or its exit speed is below the material threshold. The normal continuation threshold is `1.2` blocks/tick, reduced to `0.18`, `0.35` or `0.75` for softer materials.
+
+Living entities use a penetration cost based on body size, armor and armor toughness. A projectile that exits an entity or block keeps the reduced speed and scales its stored base damage by the same speed ratio.
+
+## Entity damage
+
+```text
+speedMultiplier = clamp(0.78 + log1p(speed) * 0.24, 0.65, 1.75)
+armorCompensation = (armor * 0.45 + toughness * 0.25) * armorPiercing
+damage = baseDamage * entityDamageMultiplier * speedMultiplier + armorCompensation
+```
+
+`armorPiercing` adds compensation for armor that would otherwise reduce the hit. It does not directly ignore a fixed percentage of armor.
+
+## Shock and explosions
+
+Shock radius and damage scale logarithmically with speed and are clamped. Explosive profiles use:
+
+```text
+speedFactor = 0.7 + log1p(speed) * speedExplosionScale
+explosionPower = baseExplosionPower * clamp(speedFactor, 0.65, 1.75)
+```
+
+`impactFuse=true` detonates the projectile on impact instead of attempting normal kinetic continuation. `shrapnelFragments`, `shrapnelRadius` and `shrapnelDamage` define the secondary fragment burst.
+
+## Cumulative block damage
+
+Impact shock and the battering ram can damage blocks without destroying them immediately. Damage is accumulated by block position:
+
+```text
+progress += damageFactor / blockHardness
+```
+
+Minecraft break stages are shown from 0 through 9. The block breaks when progress reaches `1.0`. Damage records are cleaned over time and are cleared if the block state changes.
+
+## Built-in profile summary
+
+| Projectile | Mass | Penetration | Drag | Block damage | Entity damage | Explosion | Shrapnel |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Short ballista bolt | 16 | 0.85 | 0.0007 | 0.35 | 1.10 | 0 | 0 |
+| Ballista bolt | 28 | 1.25 | 0.0009 | 0.55 | 1.35 | 0 | 0 |
+| Cannon ball | 52 | 1.08 | 0.0015 | 1.15 | 1.08 | 0 | 0 |
+| Giant cannon ball | 220 | 1.55 | 0.0020 | 1.20 | 1.45 | 3.8 | 0 |
+| Keg of gunpowder | 20 | 0.12 | 0.0030 | 0.22 | 0.75 | 0.55 | 56 |
+| Barrel of gunpowder | 55 | 0.18 | 0.0035 | 0.28 | 0.90 | 1.15 | 112 |
+| Trebuchet projectile | 90 | 0.55 | 0.0025 | 1.90 | 1.25 | 2.6 | 0 |
+
