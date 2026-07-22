@@ -10,6 +10,16 @@
 
 A siege engineer takes the operator position. Use **Leave engine** to remove selected engineers and tower pushers, or **Return** to send selected groups back to their assigned machines.
 
+## Engineer construction
+
+1. Put a Siegeworks blueprint in your off hand.
+2. Select a group containing a free siege engineer with a construction hammer in its inventory.
+3. Aim at the ground, open **Siege Commands**, and choose **Build**.
+
+One blueprint assigns one engineer and creates one normal ScrollWright construction site. The engineer equips its hammer, walks between the highlighted stages, and consumes the same materials as a player. Materials are taken from the engineer inventory first and then from its assigned supply container when that container is loaded and within 16 blocks of the construction site.
+
+Use **Leave engine** on the selected group to stop its current construction assignment. The site remains available for manual work or reassignment.
+
 ## Artillery commands
 
 | Command | Effect |
@@ -21,9 +31,9 @@ A siege engineer takes the operator position. Use **Leave engine** to remove sel
 | **Standard** | Use solid shot or stone ammunition |
 | **Explosive** | Use powder kegs or barrels |
 | **Incendiary** | Use incendiary projectiles |
-| **Set supplies** | Use the targeted container as an ammunition source |
+| **Set supplies** | Use the targeted container as an ammunition and construction-material source |
 
-An engineer checks its own inventory first, then the assigned supply container. The container must remain loaded and within 16 blocks of the operated machine.
+An engineer checks its own inventory first, then the assigned supply container. The container must remain loaded and within 16 blocks of the operated machine or construction site.
 
 ## Siege tower crews
 
