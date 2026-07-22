@@ -6,6 +6,7 @@
 - [Construction and Maintenance](Construction-and-Maintenance)
 - [Siege Engines](Siege-Engines)
 - [Ammunition and Loading](Ammunition-and-Loading)
+- [Villager Recruits Compatibility](Villager-Recruits-Compatibility)
 - [Server Configuration](Server-Configuration)
 - [Projectile Physics](Projectile-Physics)
 - [Data Pack Reference](Data-Pack-Reference)

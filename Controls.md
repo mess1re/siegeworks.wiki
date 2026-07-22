@@ -45,3 +45,6 @@ The tower has one driver and 35 interior seats: 13 on the first floor, 13 on the
 
 The five bridge presets cover high wall, slightly raised, level, slightly down and low drop. When lowering, the bridge stops at the first suitable surface. Exit from the second floor requires the bridge to be open. Direct exit from the third floor is blocked.
 
+## Villager Recruits
+
+When Villager Recruits is installed, the Recruits command screen gains a **Siege Commands** category. It controls siege crews, firing orders, ammunition preferences, supply containers, tower crew roles and tower unloading. See [Villager Recruits Compatibility](Villager-Recruits-Compatibility).

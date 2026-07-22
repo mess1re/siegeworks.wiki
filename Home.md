@@ -25,8 +25,8 @@ Recipes are intended to be viewed with JEI or another recipe viewer.
 - [Construction and Maintenance](Construction-and-Maintenance)
 - [Siege Engines](Siege-Engines)
 - [Ammunition and Loading](Ammunition-and-Loading)
+- [Villager Recruits Compatibility](Villager-Recruits-Compatibility)
 - [Server Configuration](Server-Configuration)
 - [Projectile Physics](Projectile-Physics)
 - [Data Pack Reference](Data-Pack-Reference)
 - [Troubleshooting](Troubleshooting)
-

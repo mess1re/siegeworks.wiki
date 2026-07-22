@@ -60,3 +60,14 @@ Stage settings are under `[engines.<id>.loadingStages]`.
 
 Stage durations control manual interaction time. They do not accelerate or slow animation playback.
 
+## Siege tower crew
+
+Tower crew settings are under `[engines.siege_tower.crew]`.
+
+| Key | Meaning | Default |
+| --- | --- | ---: |
+| `minimumCrew` | Active crew required before the tower can move; the driver counts | 2 |
+| `fullSpeedCrew` | Active crew required to reach configured player speed | 7 |
+| `minimumCrewSpeedMultiplier` | Speed multiplier at the minimum crew size | 0.30 |
+
+The tower has one driver and six rear pushing positions. Movement and steering scale linearly from `minimumCrewSpeedMultiplier` to full speed as active crew increases from `minimumCrew` to `fullSpeedCrew`.

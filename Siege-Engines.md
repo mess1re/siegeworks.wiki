@@ -82,6 +82,7 @@
 - Durability: 350
 - Slow movable troop carrier with one driver and three interior floors
 - Carries 35 interior passengers
+- Has six rear pushing positions; crew-based movement is configurable
 - The third floor controls the adjustable bridge
 - See [Controls](Controls#siege-tower) for floor movement, bridge operation and exits
 
@@ -93,3 +94,4 @@
 - Living entities can walk along it; steep ladders automatically limit upward speed and prevent fall damage while supported
 - The ladder can be knocked away from a surface by damage
 
+Villager Recruits can use siege ladders in both directions and can board, push and unload from siege towers. See [Villager Recruits Compatibility](Villager-Recruits-Compatibility).
