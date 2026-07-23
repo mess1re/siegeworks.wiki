@@ -5,7 +5,7 @@
 Siegeworks blueprints are handled by ScrollWright.
 
 1. Open a drawing table.
-2. Put paper in the paper slot and an ink block in the ink slot.
+2. Keep paper and a ScrollWright ink block in your inventory. Right-click the upper slot to insert ink and the lower slot to insert paper.
 3. Reproduce a blueprint's 6x6 material pattern. Stack counts must match the displayed counts exactly.
 4. Take the blueprint from the result slot. Paper and ink are consumed; the inkwell is returned.
 
