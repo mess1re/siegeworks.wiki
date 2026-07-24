@@ -68,6 +68,8 @@ explosionPower = baseExplosionPower * clamp(speedFactor, 0.65, 1.75)
 
 `impactFuse=true` detonates the projectile on impact instead of attempting normal kinetic continuation. `shrapnelFragments`, `shrapnelRadius` and `shrapnelDamage` define the secondary fragment burst.
 
+Destroyed blocks may become short-lived physical debris. Creation is limited by one shared per-world, per-tick budget so several simultaneous impacts cannot create an unbounded number of falling block entities. Physical debris can be limited or disabled without changing the underlying explosion or penetration result; see [Server Configuration](Server-Configuration#physical-block-debris).
+
 ## Cumulative block damage
 
 Impact shock and the battering ram can damage blocks without destroying them immediately. Damage is accumulated by block position:
@@ -89,4 +91,3 @@ Minecraft break stages are shown from 0 through 9. The block breaks when progres
 | Keg of gunpowder | 20 | 0.12 | 0.0030 | 0.22 | 0.75 | 0.55 | 56 |
 | Barrel of gunpowder | 55 | 0.18 | 0.0035 | 0.28 | 0.90 | 1.15 | 112 |
 | Trebuchet projectile | 90 | 0.55 | 0.0025 | 1.90 | 1.25 | 2.6 | 0 |
-

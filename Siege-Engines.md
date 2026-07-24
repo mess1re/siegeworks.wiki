@@ -93,5 +93,6 @@
 - Waits 35 ticks after deployment, then tips until it reaches a surface or its maximum 89-degree lean
 - Living entities can walk along it; steep ladders automatically limit upward speed and prevent fall damage while supported
 - The ladder can be knocked away from a surface by damage
+- Villager Recruits can pack an unused ladder into their inventory and deploy it at another commanded position without losing its sections or durability
 
 Villager Recruits can use siege ladders in both directions and can board, push and unload from siege towers. See [Villager Recruits Compatibility](Villager-Recruits-Compatibility).

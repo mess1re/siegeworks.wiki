@@ -18,14 +18,26 @@ A siege engineer takes the operator position. Use **Leave engine** to remove sel
 
 One blueprint assigns one engineer and creates one normal ScrollWright construction site. The engineer equips its hammer, walks between the highlighted stages, and consumes the same materials as a player. Materials are taken from the engineer inventory first and then from its assigned supply container when that container is loaded and within 16 blocks of the construction site.
 
-Use **Leave engine** on the selected group to stop its current construction assignment. The site remains available for manual work or reassignment.
+Use **Cancel work** on the selected group to stop its current construction assignment. The site remains available for manual work or reassignment.
+
+## Engineer maintenance
+
+Aim at a completed engine and use:
+
+| Command | Effect |
+| --- | --- |
+| **Repair** | Send one selected siege engineer with a construction hammer to repair the engine |
+| **Dismantle** | Send one selected siege engineer to dismantle an empty engine |
+| **Cancel work** | Cancel construction, repair, dismantling or ladder relocation assigned to selected recruits |
+
+Repair materials come from the engineer inventory or its assigned supply container. Automated dismantling follows the normal dismantling rules and returns materials according to the engine's remaining durability.
 
 ## Artillery commands
 
 | Command | Effect |
 | --- | --- |
-| **Fire position** | Repeatedly engage the targeted block position |
-| **Hold fire** | Stop strategic and automatic fire |
+| **Attack position** | Repeatedly engage the targeted block position |
+| **Stop attack** | Stop strategic and automatic fire |
 | **Fire at will** | Automatically engage valid hostile targets |
 | **Ammo: Auto** | Use the first compatible ammunition available |
 | **Standard** | Use solid shot or stone ammunition |
@@ -44,6 +56,7 @@ Aim directly at a siege tower to access its crew commands.
 | **Board tower** | Assign one selected siege engineer as driver and place other selected recruits inside |
 | **Push tower** | Assign selected regular recruits to the six rear pushing positions |
 | **Unload tower** | Lower the bridge and unload interior recruits from the selected groups |
+| **Return** | Send previously assigned recruits back through the lowered bridge and into the tower |
 | **Lower bridge** | Keep the bridge lowered while the tower is stationary |
 | **Raise bridge** | Keep the bridge raised |
 | **Bridge: Auto** | Let the engineer manage the bridge automatically |
@@ -57,3 +70,12 @@ By default, the tower needs two active crew members to move. Speed and steering 
 Movement orders automatically route recruits over a deployed siege ladder when the destination requires a meaningful elevation change. Recruits queue at stable positions, enter the ladder in the same-direction flow, and continue onto the upper or lower surface before resuming the original order.
 
 Opposite directions do not enter simultaneously. Recruits leave the ladder onto a nearby supported standing position before resuming normal pathfinding.
+
+### Relocate a ladder
+
+1. Aim at an empty siege ladder and choose **Pick up ladder**.
+2. The nearest free recruit in the selected groups walks to it and stores it in their inventory.
+3. Aim at a solid ground block and choose **Place ladder**.
+4. The recruit carries it to the selected block and deploys it in the direction you were facing.
+
+The ladder keeps its section count, durability and custom name. It cannot be picked up while recruits are using it or while it is being dismantled. A carried ladder can also be removed from the recruit inventory and placed manually.

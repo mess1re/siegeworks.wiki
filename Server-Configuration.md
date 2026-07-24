@@ -71,3 +71,14 @@ Tower crew settings are under `[engines.siege_tower.crew]`.
 | `minimumCrewSpeedMultiplier` | Speed multiplier at the minimum crew size | 0.30 |
 
 The tower has one driver and six rear pushing positions. Movement and steering scale linearly from `minimumCrewSpeedMultiplier` to full speed as active crew increases from `minimumCrew` to `fullSpeedCrew`.
+
+## Physical block debris
+
+Impact and explosion debris settings are under `[blockDebris]`.
+
+| Key | Meaning | Default | Range |
+| --- | --- | ---: | ---: |
+| `enableFlyingBlockDebris` | Create flying block entities when impacts or explosions destroy blocks | `true` | `true` / `false` |
+| `maxFlyingBlockDebrisPerTick` | Maximum flying block entities created per world tick across simultaneous impacts | `32` | 0 to 512 |
+
+Set `enableFlyingBlockDebris=false` or `maxFlyingBlockDebrisPerTick=0` to disable physical debris. This does not change projectile trajectories, penetration, damage or block destruction.

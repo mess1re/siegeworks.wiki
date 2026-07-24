@@ -43,6 +43,17 @@ refund = floor(full blueprint item count * health ratio * 0.5)
 
 Items whose calculated refund is zero are omitted.
 
+## Siege engineer automation
+
+With Villager Recruits installed, the **Siege Commands** category can assign one selected siege engineer to **Repair** or **Dismantle** the targeted engine.
+
+- The engineer must have a construction hammer.
+- Repair materials are taken from the engineer inventory, then from its assigned supply container when available.
+- Dismantling requires an empty engine.
+- **Cancel work** stops the current construction or maintenance assignment.
+
+See [Villager Recruits Compatibility](Villager-Recruits-Compatibility#engineer-maintenance) for the command workflow.
+
 ## Engine damage
 
 By default, siege engines accept explosions, vindicator attacks and attacks made with vanilla axes. Ordinary player attacks with other items and normal projectiles are ignored. Creative players can remove an engine directly.
