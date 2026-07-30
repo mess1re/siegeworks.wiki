@@ -45,6 +45,19 @@ The tower has one driver and 35 interior seats: 13 on the first floor, 13 on the
 
 The five bridge presets cover high wall, slightly raised, level, slightly down and low drop. When lowering, the bridge stops at the first suitable surface. Exit from the second floor requires the bridge to be open. Direct exit from the third floor is blocked.
 
+### Tower customization
+
+When a tower has a deployment owner, only that owner, a player on the owner's team, or a creative player can customize it.
+
+| Action | Control |
+| --- | --- |
+| Add leather covering | Right-click with an item in `forge:leather`; the held stack fills the lower layer, then the upper layer |
+| Install a banner | Right-click with a banner; up to four banners are installed in fixed side positions |
+| Remove the last banner | Right-click with shears |
+| Remove a leather layer | Sneak-right-click with shears; the upper layer is removed first |
+
+Each leather layer requires 64 items. Removing a complete or partial layer returns the exact items used.
+
 ## Villager Recruits
 
 When Villager Recruits is installed, the Recruits command screen gains a **Siege Commands** category. It controls siege crews, firing orders, ammunition preferences, supply containers, tower crew roles and tower unloading. See [Villager Recruits Compatibility](Villager-Recruits-Compatibility).

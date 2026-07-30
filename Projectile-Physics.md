@@ -57,6 +57,8 @@ damage = baseDamage * entityDamageMultiplier * speedMultiplier + armorCompensati
 
 `armorPiercing` adds compensation for armor that would otherwise reduce the hit. It does not directly ignore a fixed percentage of armor.
 
+When a team has friendly fire disabled, siege projectiles ignore entities allied to the responsible operator and siege engines deployed by that team. Ballista bolts can damage enemy siege engines; their default direct-damage multiplier against siege engines is `0.45`.
+
 ## Shock and explosions
 
 Shock radius and damage scale logarithmically with speed and are clamped. Explosive profiles use:

@@ -32,6 +32,11 @@ Example:
       "projectile": false,
       "explosion": true,
       "*": false
+    },
+    "entityDamageMultipliers": {
+      "siegeworks:ballista_bolt_projectile": 0.45,
+      "siegeworks:arcballista_bolt_projectile": 0.45,
+      "*": 1.0
     }
   }
 }
@@ -48,7 +53,7 @@ Example:
 | `accuracyMultiplier` | 1.2 | Random spread scale; lower values are more accurate |
 | `damageConfig` | built-in defaults | Sources allowed to damage the engine |
 
-Damage maps first check an exact ID, then `*`. Supported damage-type keys are `projectile` and `explosion`.
+Damage maps first check an exact ID, then `*`. Supported damage-type keys are `projectile` and `explosion`. `entityDamageMultipliers` scales accepted direct damage by the direct entity type; it does not make a denied source valid by itself.
 
 ## Projectile physics profiles
 
@@ -113,4 +118,3 @@ data/siegeworks/blueprints/*.json
 ```
 
 The full format is documented in the [ScrollWright Blueprint JSON reference](https://github.com/mess1re/scrollwright/wiki/Blueprint-JSON).
-

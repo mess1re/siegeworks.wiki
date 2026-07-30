@@ -79,12 +79,16 @@
 
 ### Siege tower
 
-- Durability: 350
+- Base durability: 350
+- Each completed leather layer adds 50 maximum durability, up to 450
 - Slow movable troop carrier with one driver and three interior floors
 - Carries 35 interior passengers
 - Has six rear pushing positions; crew-based movement is configurable
 - The third floor controls the adjustable bridge
-- See [Controls](Controls#siege-tower) for floor movement, bridge operation and exits
+- Accepts four independently patterned banners in fixed side positions
+- Accepts two leather layers of 64 tagged leather items each; the lower layer is completed first
+- One completed leather layer makes the tower fireproof
+- See [Controls](Controls#siege-tower) for floor movement, bridge operation, exits and customization
 
 ### Siege ladder
 

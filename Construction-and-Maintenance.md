@@ -25,6 +25,8 @@ item cost = ceil(full blueprint item count * missing health ratio)
 
 Every material with a non-zero blueprint count costs at least one item when any repair is needed. Repair restores full durability and damages the hammer once.
 
+Installed siege tower leather is included in the repair recipe. A completed layer adds 50 maximum durability but does not restore current durability when installed.
+
 ## Dismantling
 
 Open maintenance, select **Dismantle**, then attack the empty engine with the construction hammer.
@@ -43,6 +45,8 @@ refund = floor(full blueprint item count * health ratio * 0.5)
 
 Items whose calculated refund is zero are omitted.
 
+Siege tower leather is included in the refund calculation. It does not increase the required dismantling hits. To recover the exact materials without the dismantling penalty, sneak-right-click the tower with shears; the upper layer is removed before the lower layer.
+
 ## Siege engineer automation
 
 With Villager Recruits installed, the **Siege Commands** category can assign one selected siege engineer to **Repair** or **Dismantle** the targeted engine.
@@ -56,6 +60,6 @@ See [Villager Recruits Compatibility](Villager-Recruits-Compatibility#engineer-m
 
 ## Engine damage
 
-By default, siege engines accept explosions, vindicator attacks and attacks made with vanilla axes. Ordinary player attacks with other items and normal projectiles are ignored. Creative players can remove an engine directly.
+By default, siege engines accept explosions, vindicator attacks, attacks made with vanilla axes, and direct hits from Siegeworks ballista bolts. Ballista and arcballista bolts deal 45% of their normal direct damage to siege engines. Ordinary player attacks with other items and other normal projectiles are ignored. Creative players can remove an engine directly.
 
 The accepted damage sources are data-driven; see [Data Pack Reference](Data-Pack-Reference#engine-definitions).
