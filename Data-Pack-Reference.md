@@ -15,10 +15,8 @@ Example:
 ```json
 {
   "baseDamage": 44.0,
-  "baseReload": 120,
   "projectileSpeed": 150.0,
   "accuracyMultiplier": 1.2,
-  "knockback": 265.0,
   "damageConfig": {
     "entityDamageSources": {
       "minecraft:vindicator": true,
@@ -44,16 +42,14 @@ Example:
 
 | Field | Default | Meaning |
 | --- | ---: | --- |
-| `playerSpeed` | 0.05 | Fallback player movement speed; built-in engines use the server TOML value |
-| `horseSpeed` | 0.1 | Fallback horse movement speed; built-in engines use the server TOML value |
-| `knockback` | 0 | Engine knockback resistance data |
 | `baseDamage` | 25 | Base projectile or melee damage |
-| `baseReload` | 90 | Winding/reload duration used by the engine implementation |
 | `projectileSpeed` | 140 | Launch speed in blocks per second |
 | `accuracyMultiplier` | 1.2 | Random spread scale; lower values are more accurate |
 | `damageConfig` | built-in defaults | Sources allowed to damage the engine |
 
 Damage maps first check an exact ID, then `*`. Supported damage-type keys are `projectile` and `explosion`. `entityDamageMultipliers` scales accepted direct damage by the direct entity type; it does not make a denied source valid by itself.
+
+Movement, steering, recovery and loading durations are server config values rather than engine-definition fields. See [Server Configuration](Server-Configuration).
 
 ## Projectile physics profiles
 

@@ -27,6 +27,17 @@
 - Load: 10 black powder, ramrod, 5 iron nuggets, ramrod, flint and steel
 - Fires five cannon projectiles in a short spread volley
 
+### Hwacha
+
+- Durability: 80
+- Player-movable rocket battery; horses cannot pull it
+- Holds up to 70 singijeons in any mixture of standard and explosive ammunition
+- Load any number up to capacity, then use flint and steel to start the sequential volley
+- Empty-hand sneak-right-click removes the last loaded singijeon
+- Aims from 15 degrees below horizontal to 32.5 degrees above it
+- An unattended launcher settles back into its parked angle
+- Siege engineers distribute successive shots across the commanded target area
+
 ### Ballista
 
 - Durability: 70

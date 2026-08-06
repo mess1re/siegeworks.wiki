@@ -47,6 +47,16 @@ Repair materials come from the engineer inventory or its assigned supply contain
 
 An engineer checks its own inventory first, then the assigned supply container. The container must remain loaded and within 16 blocks of the operated machine or construction site.
 
+### Fire zones on the world map
+
+The Recruits world map shows the average position, icon, name and size of each nearby commandable group.
+
+1. Click a group marker to select it. Shift-click toggles another group; Shift-drag selects several markers.
+2. Hold Control and drag from the center to the edge of the desired circular fire zone.
+3. Siege engineers from the selected groups that are currently operating artillery begin attacking positions distributed across that zone.
+
+The server accepts zones only within 200 blocks, in a loaded chunk, and only for groups the player can command. The maximum radius defaults to 64 blocks. Troop markers can be hidden from the map settings panel.
+
 ## Siege tower crews
 
 Aim directly at a siege tower to access its crew commands.

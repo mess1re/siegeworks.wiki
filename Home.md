@@ -1,6 +1,6 @@
 # Siegeworks Wiki
 
-Siegeworks adds constructible siege engines, manual artillery loading, movable machines, maintenance, siege ladders and a multi-floor siege tower.
+Siegeworks adds constructible siege engines, manual artillery loading, movable machines, maintenance, siege ladders, a multi-floor siege tower and the Hwacha rocket battery.
 
 ## Requirements
 

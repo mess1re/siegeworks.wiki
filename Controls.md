@@ -11,6 +11,7 @@
 | Detach horse to player | Right-click with a lead |
 | Detach horse and drop lead | Right-click with shears |
 | Open maintenance | Right-click with a construction hammer |
+| Continue loading while mounted | Right-click with the item required by the current loading stage |
 
 Camera movement does not steer a movable chassis. It controls the aim of engines that support rider aiming.
 
@@ -23,11 +24,14 @@ Camera movement does not steer a movable chassis. It controls the aim of engines
 | Cannon | Aim while mounted | Complete the final flint-and-steel loading stage |
 | Mons Meg | Aim while mounted | Complete the final flint-and-steel loading stage |
 | Ribauldequin | Aim while mounted | Complete the final flint-and-steel loading stage |
+| Hwacha | Aim while mounted | Use flint and steel after loading at least one singijeon |
 | Mangonel | Chassis direction | Empty-hand right-click when loaded and wound |
 | Trebuchet | Empty-hand right-click rotates it up to 10 degrees toward the player before loading | Empty-hand right-click when loaded and wound |
 | Battering ram | Chassis direction | Sneak-right-click |
 
 For a loaded and fully wound ballista, mangonel or trebuchet, sneak-right-click with an empty hand to cycle shot power from 20% through 110% in 10% steps. Power changes launch velocity and therefore range, impact speed and kinetic damage.
+
+Cannons, Mons Meg, ribauldequins and Hwachas display a bore-aligned sight with the current elevation angle while operated. The sight follows the actual launch origin and direction; it is not an impact prediction.
 
 ## Siege tower
 
