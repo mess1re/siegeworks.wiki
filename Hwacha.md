@@ -23,6 +23,9 @@ The hwacha can be driven or towed. Its rack returns toward the travel position w
 | --- | ---: |
 | Durability | 80 |
 | Movement | Player-operated or towed |
+| Horizontal aim | Carriage direction |
+| Vertical aim | 32.5° up / 15° down |
 | Capacity | 70 rockets |
+| Firing interval | 2 ticks per rocket |
 | Ammunition | Singijeon, Explosive Singijeon |
 | Data ID | `hwacha` |

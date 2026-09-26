@@ -1,5 +1,3 @@
-Siegeworks includes the following machines. Each machine page lists its loading sequence, controls and other mechanics.
-
 ## Bolt throwers
 
 | Machine | Summary |

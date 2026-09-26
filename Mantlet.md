@@ -14,8 +14,6 @@ Mount with an empty-hand right-click, then use the movement controls.
 | Lower the shutter | Hold `Shift` |
 | Dismount | Double-tap `Shift` |
 
-The shutter opens gradually and changes the protected geometry. The body tilts when its supports encounter terrain.
-
 <p align="center">
   <img src="images/states/mantlet-shutter-open.png" alt="Mantlet with its shutter raised" width="480">
 </p>
@@ -24,4 +22,10 @@ The shutter opens gradually and changes the protected geometry. The body tilts w
 | --- | ---: |
 | Durability | 300 |
 | Movement | Player-operated or towed |
+| Protected-target range | 8 blocks |
+| Projectile damage passed through | 8% |
+| Siege-projectile and explosion damage passed through | 45% |
+| Shutter travel | 75° |
+| Opening / closing time | 4 / 3 seconds |
+| Maximum terrain tilt | 75° |
 | Data ID | `mantlet` |

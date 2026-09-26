@@ -22,6 +22,8 @@ Mount the culverin to aim with the camera and use the movement controls to drive
 | --- | ---: |
 | Durability | 70 |
 | Movement | Player-operated or towed |
+| Horizontal aim | Carriage direction |
+| Vertical aim | 12.5° up / 20° down |
 | Solid shot | Cannon Ball |
 | Grapeshot capacity | 12 Iron Nuggets |
 | Data ID | `culverin` |

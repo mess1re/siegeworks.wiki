@@ -12,11 +12,11 @@ The trebuchet is a stationary stone thrower for Stone, Incendiary Projectiles an
 4. Optionally sneak-right-click with an empty hand to change tension.
 5. Right-click with an empty hand to fire.
 
-The trebuchet cannot be driven or towed. Before loading, it can be turned in steps of up to 10 degrees.
-
 | Property | Value |
 | --- | ---: |
 | Durability | 200 |
-| Movement | Stationary; limited turning before loading |
+| Movement | Stationary |
+| Horizontal aim | Up to 10° per use before loading |
+| Range setting | Tension 20–110% |
 | Ammunition | Stone, Incendiary Projectile, Stone Grapeshot |
 | Data ID | `trebuchet` |

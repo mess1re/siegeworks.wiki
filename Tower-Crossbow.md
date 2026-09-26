@@ -11,11 +11,15 @@ The tower crossbow is a stationary bolt thrower with independent horizontal trav
 3. Aim with the camera.
 4. Press `Space` to fire.
 
-Once winding is complete, sneak-right-click with an empty hand to change tension. The weapon can elevate about 25 degrees and depress at least 12 degrees; elevated ground beneath the operator allows additional depression.
+Once winding is complete, sneak-right-click with an empty hand to change tension.
 
 | Property | Value |
 | --- | ---: |
 | Durability | 90 |
 | Movement | Stationary |
+| Horizontal aim | 360° traverse |
+| Vertical aim | 25° up / 12° down |
+| Extra depression | +15° per block of operator elevation; maximum 27° down |
+| Tension | 20–110% |
 | Ammunition | Tower Crossbow Bolt |
 | Data ID | `tower_crossbow` |

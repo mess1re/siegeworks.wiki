@@ -36,4 +36,5 @@ The interior has 13 seats on the first floor, 13 on the second and 9 on the thir
 | Maximum durability with two coverings | 450 |
 | Movement crew | 1 driver and 5 pushers |
 | Interior recruit capacity | 35 |
+| Drawbridge presets | 60° / 75° / 90° / 105° / 120° |
 | Data ID | `siege_tower` |

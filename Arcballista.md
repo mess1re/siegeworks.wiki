@@ -17,5 +17,8 @@ Sneak-right-click with an empty hand after winding to change tension. While bein
 | --- | ---: |
 | Durability | 65 |
 | Movement | Player-operated or towed |
+| Horizontal aim | Carriage direction |
+| Vertical aim | 35° up / 25° down |
+| Tension | 20–110% |
 | Ammunition | Short Tower Crossbow Bolt |
 | Data ID | `arcballista` |

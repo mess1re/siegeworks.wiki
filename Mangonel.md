@@ -11,8 +11,6 @@ The mangonel is mobile mechanical artillery. It launches Stone, Incendiary Proje
 3. Optionally sneak-right-click with an empty hand to change tension.
 4. Mount and press `Space`, or use the ready machine from the ground, to fire.
 
-The carriage controls horizontal direction. Tension changes launch speed and range.
-
 ## Launching a player
 
 A player can use a saddle as the mangonel's payload. Finish the timed saddle-loading action to climb into the sling, then have another operator fire the machine.
@@ -21,5 +19,7 @@ A player can use a saddle as the mangonel's payload. Finish the timed saddle-loa
 | --- | ---: |
 | Durability | 80 |
 | Movement | Player-operated or towed |
+| Horizontal aim | Carriage direction |
+| Range setting | Tension 20–110% |
 | Ammunition | Stone, Incendiary Projectile, Stone Grapeshot |
 | Data ID | `mangonel` |

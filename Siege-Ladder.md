@@ -17,6 +17,9 @@ Sneak-right-click an unused ladder with an empty hand to pick it up. The item ke
 | Property | Value |
 | --- | ---: |
 | Durability | 90 |
-| Lengths | 1–4 sections |
+| Added sections | 1–4 |
+| Nominal length | 6 / 9 / 12 / 15 blocks |
+| Deployment delay | 35 ticks |
+| Maximum lean | 89° |
 | Movement | Tips into position; otherwise stationary |
 | Data ID | `siege_ladder` |

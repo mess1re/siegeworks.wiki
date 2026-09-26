@@ -16,12 +16,14 @@ Load the bombard in this order:
 
 Completing the final stage fires immediately. A Giant Cannon Ball applies kinetic impact damage and explodes when penetration stops or an entity is hit. Iron Nuggets produce 2–3 grapeshot pellets each.
 
-Mons Meg can be moved directly or by a draft mount. Its barrel can elevate 6 degrees and depress 3.5 degrees.
+Mons Meg can be moved directly or by a draft mount.
 
 | Property | Value |
 | --- | ---: |
 | Durability | 150 |
 | Movement | Player-operated or towed |
+| Horizontal aim | Carriage direction |
+| Vertical aim | 6° up / 3.5° down |
 | Solid shot | Giant Cannon Ball |
 | Grapeshot capacity | 24 Iron Nuggets |
 | Data ID | `mons_meg` |
