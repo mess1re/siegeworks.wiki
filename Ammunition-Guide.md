@@ -1,16 +1,5 @@
 Siegeworks ammunition ranges from precise kinetic bolts to wide pellet clouds and incendiary area denial. Projectile speed and selected tension affect every hit. Stats on this page use the default data pack; see [Ballistics](Ballistics) for the damage calculation.
 
-## Choosing a load
-
-| Target | Recommended ammunition |
-| --- | --- |
-| A single armoured target or a narrow firing lane | Tower Crossbow Bolt, Short Tower Crossbow Bolt or solid cannon shot |
-| Wooden cover and light fortifications | Tower Crossbow Bolt or Cannon Ball |
-| Heavy walls and clustered defenders | Giant Cannon Ball or trebuchet-thrown Stone |
-| Groups in the open | Iron-nugget grapeshot or Stone Grapeshot |
-| An area that must remain dangerous | Incendiary Projectile or Explosive Singijeon |
-| Cheap sustained Hwacha fire | Standard Singijeon |
-
 ## Bolts
 
 | | Tower Crossbow Bolt | Short Tower Crossbow Bolt |
