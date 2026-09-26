@@ -2,7 +2,7 @@
   <img src="images/engines/hwacha.png" alt="Hwacha" width="640">
 </p>
 
-The hwacha is a mobile rocket battery. It can hold up to 70 standard and explosive singijeons in any mixture, then fires them as a sequential volley rather than a single simultaneous burst.
+The hwacha is a mobile rocket battery with a capacity of 70 standard or explosive Singijeons. Rockets fire one at a time in loaded order.
 
 <p align="center">
   <img src="images/states/hwacha-loaded.png" alt="Loaded Hwacha" width="560">

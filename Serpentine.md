@@ -2,7 +2,7 @@
   <img src="images/engines/serpentine.png" alt="Serpentine" width="640">
 </p>
 
-The serpentine is a longer and more powerful field gun than the culverin. Its greater powder charge and barrel length give solid shot more speed and damage, at the cost of slower movement and loading.
+The serpentine is a long-barrelled field gun. It loads 7 Black Powder and fires a Cannon Ball or up to 16 Iron Nuggets.
 
 ## Loading and firing
 
@@ -14,9 +14,9 @@ Load the gun in this order:
 4. **Ramrod**
 5. **Flint and Steel**
 
-Completing the flint-and-steel stage fires the gun immediately. When loading grapeshot, add as many nuggets as wanted and use the ramrod to continue before reaching full capacity.
+Completing the flint-and-steel stage fires the gun immediately. A grapeshot load can contain 1–16 Iron Nuggets; use the ramrod to advance to the next stage.
 
-Mount the serpentine to aim with the camera and drive it with the normal movement keys. It can also be towed.
+Mount the serpentine to aim with the camera and use the movement controls to drive it. It can also be towed.
 
 | Property | Value |
 | --- | ---: |

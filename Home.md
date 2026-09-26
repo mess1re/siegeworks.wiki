@@ -4,9 +4,9 @@
 
 # Siegeworks
 
-Siegeworks adds medieval siege engines that are built and operated directly in the world. The machines are not ordinary vehicles with interchangeable weapons: each has its own construction, loading process, controls and battlefield role.
+Siegeworks adds medieval siege engines that are built and operated directly in the world. Each machine has its own construction stages, loading sequence and controls.
 
-The arsenal ranges from mobile field guns and bolt throwers to stone-throwing artillery, a hwacha, assault equipment and a multi-floor siege tower. Projectiles interact with blocks as well as entities, while damaged machines can be repaired or dismantled for part of their materials.
+The mod includes bolt throwers, field guns, stone throwers, a hwacha, battering rams, mantlets, siege ladders and a siege tower. Projectiles can damage blocks and entities. Damaged machines can be repaired or dismantled for part of their materials.
 
 ## Requirements
 
@@ -14,4 +14,4 @@ The arsenal ranges from mobile field guns and bolt throwers to stone-throwing ar
 - [GeckoLib](https://modrinth.com/mod/geckolib) provides animated models.
 - [Architectury API](https://modrinth.com/mod/architectury-api) provides the shared platform layer.
 
-Recipes are best viewed with JEI or another recipe viewer. Start with [Getting Started](Getting-Started) when building your first machine.
+JEI or another recipe viewer displays the mod's recipes. See [Getting Started](Getting-Started) for blueprint construction and basic operation.

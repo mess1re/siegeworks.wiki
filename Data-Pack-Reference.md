@@ -31,7 +31,7 @@ The file name must match the entity path, such as `culverin.json` or `trebuchet.
 
 An optional `damageConfig` object determines what can damage the machine. Its `entityDamageSources`, `itemDamageSources` and `damageTypeSources` maps check an exact registry ID before `*`. `entityDamageMultipliers` scales direct damage from accepted entity types.
 
-Movement and loading timings belong to the server config rather than engine profiles.
+Movement and loading timings are configured in `siegeworks-server.toml`.
 
 ## Projectile profiles
 
@@ -46,7 +46,7 @@ data/<namespace>/definitions/projectile_physics/<projectile_entity_id>.json
 | `mass` | Kinetic-energy mass term. |
 | `penetration` | Converts energy into penetration budget. |
 | `drag` | Fraction of velocity removed each tick. |
-| `impactFuse` | Detonate on impact instead of continuing kinetically. |
+| `impactFuse` | Detonate on impact and stop kinetic continuation. |
 | `blockCostMultiplier` | Multiplier on penetration cost. |
 | `blockDamageMultiplier` | Structural impact multiplier. |
 | `energyLossMultiplier` | Energy removed while penetrating material. |

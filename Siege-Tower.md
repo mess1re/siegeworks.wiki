@@ -2,13 +2,13 @@
   <img src="images/engines/siege-tower.png" alt="Siege Tower" width="460">
 </p>
 
-The siege tower is a slow assault platform with three internal floors, fixed ladders, a controllable drawbridge and space for a large Villager Recruits force. Players can walk through its model and climb the internal structure directly.
+The siege tower has three internal floors, fixed ladders, 35 Villager Recruits seats and a controllable drawbridge. Players can walk through its model and climb the internal structure directly.
 
 ## Movement and bridge
 
 One driver and five additional pushers form the external movement crew. The default server configuration requires at least two active crew members and reaches full speed with all six. A team of draft mounts can replace the pushers while towing.
 
-The driver boards from the rear operating position; further players can occupy free pushing positions. On the third floor, empty-hand right-click toggles the drawbridge. Sneak-right-click cycles its five landing-angle presets. The descending bridge stops when it reaches a suitable surface.
+The driver boards from the rear operating position; further players can occupy free pushing positions. On the third floor, empty-hand right-click toggles the drawbridge. Sneak-right-click cycles its five landing-angle presets. The descending bridge stops at a valid landing surface.
 
 <p align="center">
   <img src="images/states/siege-tower-bridge-lowered.png" alt="Siege Tower with its bridge lowered" width="520">

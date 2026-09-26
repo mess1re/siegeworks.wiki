@@ -19,7 +19,7 @@ Engineers first use their own inventory, then an assigned supply container withi
 
 The tower has one driver, five external pushing positions and 35 interior recruit seats. By default, at least two active members of the movement crew are required. Speed rises with crew size until all six positions are occupied.
 
-Recruits can unload across a safely landed drawbridge and return to their reserved seats. They can also path over deployed siege ladders in either direction; opposing flows wait rather than entering simultaneously.
+Recruits can unload across a landed drawbridge and return to their reserved seats. They can path over deployed siege ladders in either direction. Opposing flows enter one direction at a time.
 
 ## Recruits RTS Command
 

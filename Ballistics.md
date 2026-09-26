@@ -16,9 +16,9 @@ Drag removes a fraction of velocity each tick. Gravity then produces the differe
 
 A projectile continues through a block only when its penetration power covers the block's cost. Hardness, blast resistance, material density and profile multipliers contribute to that cost. The remaining energy determines the projectile's new speed.
 
-Direct entity damage scales with speed, the engine's base damage and the projectile profile. `armorPiercing` compensates for part of the reduction applied by armour rather than ignoring armour outright.
+Direct entity damage scales with speed, the engine's base damage and the projectile profile. `armorPiercing` reduces the armour mitigation applied to the hit; it does not bypass armour completely.
 
-Tower-crossbow bolts have a larger penetrable-block tag than arcballista bolts: both pass through leaves and tagged glass, while the heavy bolt also accepts common wooden construction blocks.
+Both bolt types can penetrate leaves and tagged glass. The Tower Crossbow Bolt can also penetrate planks, wooden doors, wooden trapdoors, wooden fences and fence gates.
 
 ## Structural damage
 
@@ -38,5 +38,3 @@ Destroyed blocks may produce short-lived physical debris. Debris has a shared pe
 | Trebuchet Stone | 90 | 0.55 | 1.90 | 1.50 | 2.6 |
 | Scattershot Pellet | 1.5 | 0.06 | 0.08 | 0.90 | 0 |
 | Singijeon | 1.2 | 0.08 | 0 | 1.10 | 0 |
-
-The values above are profile multipliers and physical terms, not final damage numbers. Launch speed, tension, machine base damage and the target all affect the result.

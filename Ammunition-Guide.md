@@ -1,4 +1,4 @@
-Siegeworks ammunition ranges from precise kinetic bolts to wide pellet clouds and incendiary area denial. Projectile speed and selected tension affect every hit. Stats on this page use the default data pack; see [Ballistics](Ballistics) for the damage calculation.
+This page lists the default projectile values and impact effects. See [Ballistics](Ballistics) for the damage calculation.
 
 ## Bolts
 
@@ -12,7 +12,7 @@ Siegeworks ammunition ranges from precise kinetic bolts to wide pellet clouds an
 | Block-damage multiplier | 0.45 | 0.25 |
 | Armour piercing | 0.75 | 0.55 |
 
-The short bolt is the cheaper, faster-loading mobile option. It can pass through leaves and tagged glass when it retains enough energy. The heavy tower-crossbow bolt hits harder and can additionally pass through planks, wooden doors, trapdoors, fences and fence gates. Both bolts can continue through more than one valid target until their remaining energy becomes too low.
+The Short Tower Crossbow Bolt can penetrate leaves and tagged glass. The Tower Crossbow Bolt uses the same block tag plus planks, wooden doors, wooden trapdoors, wooden fences and fence gates. A bolt continues through valid blocks and entities while it has enough penetration power.
 
 ## Gunpowder artillery
 
@@ -26,18 +26,17 @@ The short bolt is the cheaper, faster-loading mobile option. It can pass through
 | Base launch speed | 145 / 155 blocks/s | 180 blocks/s |
 | Mass / penetration | 52 / 0.95 | 220 / 1.55 |
 | Block-damage multiplier | 1.10 | 1.60 |
+| Energy-loss multiplier | 0.95 | 2.80 |
 | Shock radius | 3.3 | 6.3 |
 | Base explosion | None | 3.8 |
 
-The Cannon Ball is a kinetic projectile: it damages blocks around its impact, applies nearby shock damage and may keep travelling through penetrable material. The culverin is more mobile; the serpentine launches the same ball faster and with greater base damage.
-
-The Giant Cannon Ball is the heaviest Siegeworks projectile. It combines the best penetration and structural-damage multipliers with a large terminal blast. Its high energy loss while penetrating means it is powerful but does not travel through unlimited layers.
+Cannon Balls apply kinetic block damage and shock damage at impact. They continue through blocks while enough penetration power remains. Giant Cannon Balls create an explosion with a base strength of 3.8 when penetration stops or an entity is hit.
 
 ### Iron-nugget grapeshot
 
 ![Iron Nugget](images/items/iron-nugget.png)
 
-Field guns load ordinary **Iron Nuggets** instead of a separate grapeshot item. Each loaded nugget produces 2–3 pellets. Loading can be stopped early with the ramrod, trading pellet count for a shorter and cheaper load.
+Field guns use **Iron Nuggets** as grapeshot. Each loaded nugget produces 2–3 pellets. Using the ramrod advances the loading sequence before full capacity is reached.
 
 | Gun | Nugget capacity | Full-load pellet count | Spread |
 | --- | ---: | ---: | ---: |
@@ -45,7 +44,7 @@ Field guns load ordinary **Iron Nuggets** instead of a separate grapeshot item. 
 | Serpentine | 16 | 32–48 | 5.5° |
 | Mons Meg | 24 | 48–72 | 7.5° |
 
-The pellets retain the gun's launch speed but have very low mass, penetration and structural damage. Grapeshot is therefore strongest against groups at short or medium range and a poor replacement for solid shot against walls.
+Every pellet uses mass 1.5, penetration 0.06 and block-damage multiplier 0.08. Pellets use the launch speed of the loaded gun.
 
 ## Stone-thrower payloads
 
@@ -53,26 +52,26 @@ The pellets retain the gun's launch speed but have very low mass, penetration an
 
 ![Stone](images/items/stone.png)
 
-The vanilla **Stone** item is the general-purpose payload for both stone throwers. The projectile profile comes from the machine rather than the item:
+The vanilla **Stone** item uses the projectile profile of the machine that launches it.
 
 | Launcher | Base speed | Mass / penetration | Block damage | Shock radius | Base explosion |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Mangonel | 70 blocks/s | 60 / 0.35 | 0.80 | 4.9 | 1.0 |
 | Trebuchet | 86 blocks/s | 90 / 0.55 | 1.90 | 5.7 | 2.6 |
 
-Mangonel stone is mobile short-range artillery. Trebuchet stone is heavier, reaches farther and deals much more structural damage. Selected tension multiplies the launch speed of either machine.
+Selected tension multiplies the listed launch speed.
 
 ### Stone Grapeshot
 
 ![Stone Grapeshot](images/items/grapeshot.png)
 
-One Stone Grapeshot breaks into **48–64 stone pellets** immediately after release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Individual pellets have little penetration or block damage, making this a broad anti-personnel load rather than demolition ammunition. It stacks to 2.
+One Stone Grapeshot produces **48–64 stone pellets** at release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Each pellet uses mass 1.5, penetration 0.06 and block-damage multiplier 0.08. Stone Grapeshot stacks to 2.
 
 ### Incendiary Projectile
 
 ![Incendiary Projectile](images/items/fire-projectile.png)
 
-The Incendiary Projectile deals area damage, attempts to place fire across an impact radius of up to 8 blocks and ignites nearby living targets for roughly 6–18 seconds depending on distance. It does not perform the normal stone projectile's kinetic block-breaking impact. It does not stack.
+The Incendiary Projectile applies area damage, attempts to place fire within 8 blocks and ignites living targets within 9.5 blocks. Fire duration ranges from 6 to 18 seconds based on distance from the impact. The projectile has no kinetic block-breaking impact and does not stack.
 
 ## Hwacha rockets
 
@@ -81,12 +80,12 @@ The Incendiary Projectile deals area damage, attempts to place fire across an im
 | Item | ![Singijeon](images/items/singijeon.png) | ![Explosive Singijeon](images/items/explosive-singijeon.png) |
 | Stack size | 64 | 64 |
 | Direct-hit profile | Mass 1.2, penetration 0.08, armour piercing 0.35 | Same |
-| Impact | Direct damage; embeds in blocks | Direct damage, 3.2-block shock radius, limited block damage, fire and knockback |
+| Impact | Direct damage; embeds in blocks | Direct damage, 3.2-block shock radius, block damage, fire and knockback |
 
-Standard Singijeons are intended for sustained direct fire and do not damage structures through the normal ballistic block-damage system. Explosive Singijeons keep the same flight and direct-hit profile, then produce a small blast, ignite nearby targets for 5 seconds and may place fire around the impact. A Hwacha can hold up to 70 rockets in any mixture and fires them in their loaded order.
+Standard Singijeons deal direct damage and embed in blocks. Their block-damage multiplier is 0. Explosive Singijeons use the same flight and direct-hit profile, then apply shock and block damage, ignite nearby targets for 5 seconds and attempt to place fire around the impact. A Hwacha holds up to 70 rockets in any mixture and fires them in loaded order.
 
 ## Fire Arrow
 
 ![Fire Arrow](images/items/fire-arrow.png)
 
-Fire Arrows are fired from ordinary bows rather than a siege engine. They travel at **70% of normal arrow speed**. If the shooter carries Flint and Steel, the arrow is ignited for its flight and can set a struck target on fire; without Flint and Steel it behaves as the slower custom arrow. They stack to 64.
+Fire Arrows are bow ammunition with a velocity multiplier of **0.7**. The arrow is ignited when the shooter carries Flint and Steel. Fire Arrows stack to 64.

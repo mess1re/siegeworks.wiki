@@ -42,4 +42,4 @@ Stand on the third floor and right-click with an empty hand. Sneak-right-click c
 
 ## A machine ignores damage
 
-This is expected for sources not allowed by its engine profile. Built-in profiles accept axes, vindicators, explosions and direct hits from Siegeworks bolts or rockets. Data packs can change the policy.
+Built-in profiles accept axes, vindicators, explosions and direct hits from Siegeworks bolts or rockets. Data packs can change the accepted sources.

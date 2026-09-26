@@ -9,7 +9,7 @@ Right-click an available movable machine with an empty hand to take its operatin
 | Look around without changing aim | Hold **Free Look** (`Left Alt` by default) |
 | Dismount | `Shift` |
 
-Looking normally controls the aim on weapons that can traverse or elevate. Free Look temporarily separates the camera from the machine.
+Camera direction controls the aim on weapons that can traverse or elevate. Free Look temporarily separates the camera from the machine.
 
 ## Towing
 
@@ -17,14 +17,14 @@ Looking normally controls the aim on weapons that can traverse or elevate. Free 
 | --- | --- |
 | <img src="images/mechanics/harnessed-horse.png" alt="Harnessed draft horse" width="250"> | <img src="images/mechanics/towing.png" alt="Draft mounts attached to siege engines" width="620"> |
 
-Many wheeled machines can be drawn faster by a suitable mount.
+Many wheeled machines can attach a compatible draft mount for towing.
 
 1. Tame the mount and saddle it where the animal supports saddles.
 2. Put it on a lead and bring it near the machine.
 3. Right-click the machine with the lead to hitch it.
-4. Right-click the machine again to mount the attached animal, then drive normally.
+4. Right-click the machine again to mount the attached animal, then use the movement controls.
 
-Right-click with a lead to detach the mount and return the lead to your hand. Shears detach it and drop the lead beside the machine. A machine whose configured towing speed or turn rate is zero can still be hitched, but it will not move.
+Right-click with a lead to detach the mount and return the lead to your hand. Shears detach it and drop the lead beside the machine. A machine whose configured towing speed or turn rate is zero can still be hitched. It remains stationary while hitched.
 
 ## Loading
 
@@ -38,10 +38,10 @@ Artillery is loaded one stage at a time. Right-click with the item requested by 
 
 ## Tension
 
-The tower crossbow, arcballista, mangonel and trebuchet wind automatically after ammunition is loaded. When winding is complete, sneak-right-click the machine with an empty hand to cycle its tension from 20% to 110%. Higher tension increases launch speed and range, and therefore also affects kinetic impact.
+The tower crossbow, arcballista, mangonel and trebuchet wind automatically after ammunition is loaded. When winding is complete, sneak-right-click the machine with an empty hand to cycle its tension from 20% to 110%. Tension multiplies launch speed, changing range and kinetic energy.
 
 ## Damage and teams
 
-Siege engines do not accept every ordinary damage source. Their default definitions allow axes, vindicators, explosions and direct hits from Siegeworks bolts and rockets. Friendly-fire rules also apply to projectiles and team-owned machines.
+By default, siege engines accept damage from axes, vindicators, explosions and direct hits from Siegeworks bolts and rockets. Friendly-fire rules also apply to projectiles and team-owned machines.
 
 Server owners can change accepted damage sources and projectile behavior through data packs; see [Data Pack Reference](Data-Pack-Reference).

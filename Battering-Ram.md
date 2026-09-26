@@ -2,11 +2,11 @@
   <img src="images/engines/battering-ram.png" alt="Battering Ram" width="700">
 </p>
 
-The battering ram is close-range assault equipment for opening structures. Its suspended log strikes entities and applies cumulative structural damage to blocks around the point of impact.
+The battering ram uses a suspended log to strike entities and apply cumulative structural damage to blocks around the point of impact.
 
 ## Movement and attack
 
-Up to two direct operators can push the ram. Movement, acceleration and steering improve with the number of active pushers. A draft mount can pull it when faster repositioning is needed.
+Up to two direct operators can push the ram. Movement, acceleration and steering scale with the number of active pushers. A draft mount can tow it.
 
 For manual use, dismount everyone and sneak-right-click the ram with an empty hand to release a swing. The ram must finish its recovery before another attack can begin. Automated siege crews can coordinate movement and attacks without leaving their assigned positions.
 

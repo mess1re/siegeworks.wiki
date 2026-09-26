@@ -6,25 +6,25 @@
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
 | ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
-| ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. It is not a storage block. |
+| ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. |
 
 ## Ammunition items
 
-| | Item | Launcher | Stack | Purpose |
+| | Item | Launcher | Stack | Effect |
 | ---: | --- | --- | ---: | --- |
-| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 8 | Heavy penetrating bolt. |
-| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Lighter bolt for the mobile thrower. |
-| ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Solid kinetic shot. |
-| ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Loaded in batches as field-gun grapeshot. |
-| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Heavy solid shot with a terminal blast. |
-| ![Stone](images/items/stone.png) | **Stone** | Mangonel, Trebuchet | 64 | General-purpose stone payload. |
-| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Mangonel, Trebuchet | 2 | Broad anti-personnel pellet load. |
-| ![Incendiary Projectile](images/items/fire-projectile.png) | **Incendiary Projectile** | Mangonel, Trebuchet | 1 | Area-damage and fire payload. |
-| ![Singijeon](images/items/singijeon.png) | **Singijeon** | Hwacha | 64 | Standard direct-hit rocket. |
-| ![Explosive Singijeon](images/items/explosive-singijeon.png) | **Explosive Singijeon** | Hwacha | 64 | Rocket with a small fiery blast. |
-| ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 | Slower arrow that can be ignited. |
+| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 8 | Penetrates entities and configured blocks. |
+| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities, leaves and tagged glass. |
+| ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Kinetic block damage and shock damage. |
+| ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
+| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Kinetic impact; explodes when penetration stops or an entity is hit. |
+| ![Stone](images/items/stone.png) | **Stone** | Mangonel, Trebuchet | 64 | Uses the projectile profile of its launcher. |
+| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Mangonel, Trebuchet | 2 | Produces 48–64 stone pellets. |
+| ![Incendiary Projectile](images/items/fire-projectile.png) | **Incendiary Projectile** | Mangonel, Trebuchet | 1 | Area damage, fire placement and ignition. |
+| ![Singijeon](images/items/singijeon.png) | **Singijeon** | Hwacha | 64 | Direct damage; embeds in blocks. |
+| ![Explosive Singijeon](images/items/explosive-singijeon.png) | **Explosive Singijeon** | Hwacha | 64 | Direct damage, shock, block damage and fire. |
+| ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 | Uses a 0.7 velocity multiplier and can be ignited. |
 
-The practical differences between these loads are covered in the [Ammunition Guide](Ammunition-Guide).
+See [Ammunition Guide](Ammunition-Guide) for projectile statistics and impact effects.
 
 ## Placing ammunition
 

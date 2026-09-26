@@ -7,7 +7,7 @@ Every machine blueprint defines an ordered set of named sections. The highlighte
 - Accepted hits damage the hammer and advance that section.
 - Materials are consumed according to the section's blueprint data.
 
-Attack an unfinished construction with the hammer to cancel it. The blueprint is returned, but materials already used are not refunded. If its supporting ground disappears before completion, the construction collapses and returns the blueprint.
+Attack an unfinished construction with the hammer to cancel it. The blueprint is returned. Materials already used are not refunded. If its supporting ground disappears before completion, the construction collapses and returns the blueprint.
 
 ## Repair
 

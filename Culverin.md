@@ -2,7 +2,7 @@
   <img src="images/engines/culverin.png" alt="Culverin" width="640">
 </p>
 
-The culverin is the lightest field gun. It moves and reloads faster than the serpentine, while using a smaller powder charge and a shorter barrel.
+The culverin is a mobile field gun. It loads 5 Black Powder and fires a Cannon Ball or up to 12 Iron Nuggets.
 
 ## Loading and firing
 
@@ -14,9 +14,9 @@ Load the gun in this order:
 4. **Ramrod**
 5. **Flint and Steel**
 
-Completing the flint-and-steel stage fires the gun immediately. When loading grapeshot, add as many nuggets as wanted and use the ramrod to continue before reaching full capacity.
+Completing the flint-and-steel stage fires the gun immediately. A grapeshot load can contain 1–12 Iron Nuggets; use the ramrod to advance to the next stage.
 
-Mount the culverin to aim with the camera and drive it with the normal movement keys. It can also be towed.
+Mount the culverin to aim with the camera and use the movement controls to drive it. It can also be towed.
 
 | Property | Value |
 | --- | ---: |

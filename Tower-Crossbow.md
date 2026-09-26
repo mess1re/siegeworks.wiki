@@ -2,7 +2,7 @@
   <img src="images/engines/tower-crossbow.png" alt="Tower Crossbow" width="640">
 </p>
 
-The tower crossbow is a stationary heavy bolt thrower. It trades mobility and loading speed for stronger bolts, better penetration and independent horizontal traverse.
+The tower crossbow is a stationary bolt thrower with independent horizontal traverse. It fires Tower Crossbow Bolts.
 
 ## Operation
 

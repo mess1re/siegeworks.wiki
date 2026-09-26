@@ -1,33 +1,33 @@
-Siegeworks machines fall into four broad roles. Each page covers the machine's loading sequence, controls and special behavior.
+Siegeworks includes the following machines. Each machine page lists its loading sequence, controls and other mechanics.
 
 ## Bolt throwers
 
-| Machine | Role |
+| Machine | Summary |
 | --- | --- |
-| [Tower Crossbow](Tower-Crossbow) | Stationary heavy bolt thrower with independent traverse. |
-| [Arcballista](Arcballista) | Mobile, faster-loading bolt thrower mounted on a wheeled carriage. |
+| [Tower Crossbow](Tower-Crossbow) | Stationary bolt thrower with independent traverse. |
+| [Arcballista](Arcballista) | Wheeled bolt thrower that can be operated directly or towed. |
 
 ## Gunpowder artillery
 
-| Machine | Role |
+| Machine | Summary |
 | --- | --- |
-| [Culverin](Culverin) | Light and mobile field gun. |
-| [Serpentine](Serpentine) | Longer-ranged field gun with a heavier charge. |
-| [Mons Meg](Mons-Meg) | Massive bombard firing giant shot or a large grapeshot load. |
+| [Culverin](Culverin) | Field gun using 5 Black Powder per shot. |
+| [Serpentine](Serpentine) | Field gun using 7 Black Powder per shot. |
+| [Mons Meg](Mons-Meg) | Bombard using 20 Black Powder per shot. |
 
 ## Mechanical and rocket artillery
 
-| Machine | Role |
+| Machine | Summary |
 | --- | --- |
-| [Mangonel](Mangonel) | Mobile short-range stone thrower with several payload types. |
-| [Trebuchet](Trebuchet) | Stationary long-range artillery with the strongest stone impact. |
+| [Mangonel](Mangonel) | Mobile stone thrower with three ammunition types. |
+| [Trebuchet](Trebuchet) | Stationary stone thrower with three ammunition types. |
 | [Hwacha](Hwacha) | Mobile battery firing a sequential volley of up to 70 rockets. |
 
 ## Assault and protection
 
-| Machine | Role |
+| Machine | Summary |
 | --- | --- |
-| [Battering Ram](Battering-Ram) | Crew-propelled machine for breaking structures at close range. |
-| [Mantlet](Mantlet) | Movable shield with an adjustable firing shutter. |
-| [Siege Ladder](Siege-Ladder) | Deployable route over high walls in four available lengths. |
-| [Siege Tower](Siege-Tower) | Armoured troop carrier with internal ladders and a drawbridge. |
+| [Battering Ram](Battering-Ram) | Crew-propelled or towed machine that damages structures. |
+| [Mantlet](Mantlet) | Movable shield with an adjustable shutter. |
+| [Siege Ladder](Siege-Ladder) | Deployable climbing route with one to four added sections. |
+| [Siege Tower](Siege-Tower) | Three-floor machine with 35 recruit seats and a drawbridge. |

@@ -2,7 +2,7 @@
   <img src="images/engines/arcballista.png" alt="Arcballista" width="640">
 </p>
 
-The arcballista places a compact bolt thrower on a fast wheeled carriage. Its short bolts are less destructive than tower-crossbow bolts, but the machine reloads quickly and can be moved by an operator or a draft mount.
+The arcballista is a wheeled bolt thrower operated directly or towed by a draft mount. It fires Short Tower Crossbow Bolts.
 
 ## Operation
 
