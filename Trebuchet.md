@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/engines/trebuchet.png" alt="Trebuchet" width="520">
+  <img src="images/engines/trebuchet.png" alt="Trebuchet" width="400">
 </p>
 
 The trebuchet is stationary long-range artillery. It takes much longer to wind than the mangonel, but throws heavier projectiles with stronger structural impact and a larger terminal blast.
