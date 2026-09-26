@@ -3,8 +3,9 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Operating Siege Engines](Operating-Siege-Engines)
+- [Ammunition Guide](Ammunition-Guide)
 - [Construction and Maintenance](Construction-and-Maintenance)
-- [Items and Ammunition](Items-and-Ammunition)
+- [Items and Recipes](Items-and-Recipes)
 
 **Siege Engines**
 
