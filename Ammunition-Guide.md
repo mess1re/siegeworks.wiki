@@ -1,4 +1,4 @@
-Siegeworks ammunition ranges from precise kinetic bolts to wide pellet clouds and incendiary area denial. Projectile speed, selected tension and data-pack profiles affect the final result. The values below describe the built-in profiles; they are comparative physical terms, not damage in hearts. See [Ballistics](Ballistics) for the full calculation.
+Siegeworks ammunition ranges from precise kinetic bolts to wide pellet clouds and incendiary area denial. Projectile speed and selected tension affect every hit. Stats on this page use the default data pack; see [Ballistics](Ballistics) for the damage calculation.
 
 ## Choosing a load
 
