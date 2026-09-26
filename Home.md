@@ -1,32 +1,17 @@
-# Siegeworks Wiki
+<p align="center">
+  <img src="images/siegeworks.png" alt="Siegeworks" width="192">
+</p>
 
-Siegeworks adds constructible siege engines, manual artillery loading, movable machines, maintenance, siege ladders, a multi-floor siege tower and the Hwacha rocket battery.
+# Siegeworks
+
+Siegeworks adds medieval siege engines that are built and operated directly in the world. The machines are not ordinary vehicles with interchangeable weapons: each has its own construction, loading process, controls and battlefield role.
+
+The arsenal ranges from mobile field guns and bolt throwers to stone-throwing artillery, a hwacha, assault equipment and a multi-floor siege tower. Projectiles interact with blocks as well as entities, while damaged machines can be repaired or dismantled for part of their materials.
 
 ## Requirements
 
-- [GeckoLib](https://github.com/bernie-g/geckolib)
-- [ScrollWright](https://github.com/mess1re/scrollwright) for blueprints and field construction
+- [Axiomata](https://github.com/mess1re/axiomata) provides blueprints, staged construction and model-based collision.
+- [GeckoLib](https://modrinth.com/mod/geckolib) provides animated models.
+- [Architectury API](https://modrinth.com/mod/architectury-api) provides the shared platform layer.
 
-## Start here
-
-1. Craft a ScrollWright drawing table, ink and construction hammer.
-2. Arrange the materials shown by a Siegeworks blueprint in the drawing table's 6x6 grid.
-3. Take the finished blueprint.
-4. Hold the blueprint in the off hand and the construction hammer in the main hand.
-5. Choose a clear construction position, use the blueprint, then strike each highlighted part with the hammer while carrying the requested materials.
-6. Load and operate the completed engine using the instructions in [Siege Engines](Siege-Engines).
-
-Recipes are intended to be viewed with JEI or another recipe viewer.
-
-## Documentation
-
-- [Getting Started](Getting-Started)
-- [Controls](Controls)
-- [Construction and Maintenance](Construction-and-Maintenance)
-- [Siege Engines](Siege-Engines)
-- [Ammunition and Loading](Ammunition-and-Loading)
-- [Villager Recruits Compatibility](Villager-Recruits-Compatibility)
-- [Server Configuration](Server-Configuration)
-- [Projectile Physics](Projectile-Physics)
-- [Data Pack Reference](Data-Pack-Reference)
-- [Troubleshooting](Troubleshooting)
+Recipes are best viewed with JEI or another recipe viewer. Start with [Getting Started](Getting-Started) when building your first machine.

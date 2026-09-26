@@ -1,8 +1,6 @@
-# Data Pack Reference
+Siegeworks loads engine and projectile profiles from server data packs. A higher-priority file with the same namespace and path replaces the built-in profile after `/reload`.
 
-Siegeworks loads engine and projectile definitions from server data packs. Files with the same namespace and path override lower-priority resources after `/reload`.
-
-## Engine definitions
+## Engine profiles
 
 Path:
 
@@ -10,48 +8,32 @@ Path:
 data/<namespace>/definitions/siege_engines/<engine_id>.json
 ```
 
-Example:
+The file name must match the entity path, such as `culverin.json` or `trebuchet.json`.
 
 ```json
 {
-  "baseDamage": 44.0,
-  "projectileSpeed": 150.0,
-  "accuracyMultiplier": 1.2,
-  "damageConfig": {
-    "entityDamageSources": {
-      "minecraft:vindicator": true,
-      "*": false
-    },
-    "itemDamageSources": {
-      "minecraft:iron_axe": true,
-      "*": false
-    },
-    "damageTypeSources": {
-      "projectile": false,
-      "explosion": true,
-      "*": false
-    },
-    "entityDamageMultipliers": {
-      "siegeworks:ballista_bolt_projectile": 0.45,
-      "siegeworks:arcballista_bolt_projectile": 0.45,
-      "*": 1.0
-    }
+  "baseDamage": 78.0,
+  "projectileSpeed": 145.0,
+  "accuracyMultiplier": 0.07,
+  "scattershot": {
+    "capacity": 12,
+    "minPellets": 1,
+    "maxPellets": 12,
+    "pelletsPerLoadedItemMin": 2,
+    "pelletsPerLoadedItemMax": 3,
+    "spreadDegrees": 5.5,
+    "baseDamagePerPellet": 47.3
   }
 }
 ```
 
-| Field | Default | Meaning |
-| --- | ---: | --- |
-| `baseDamage` | 25 | Base projectile or melee damage |
-| `projectileSpeed` | 140 | Launch speed in blocks per second |
-| `accuracyMultiplier` | 1.2 | Random spread scale; lower values are more accurate |
-| `damageConfig` | built-in defaults | Sources allowed to damage the engine |
+`baseDamage`, `projectileSpeed` and `accuracyMultiplier` control the machine's attack. The optional `scattershot` object controls capacity, pellet count, spread and pellet damage for machines that support it.
 
-Damage maps first check an exact ID, then `*`. Supported damage-type keys are `projectile` and `explosion`. `entityDamageMultipliers` scales accepted direct damage by the direct entity type; it does not make a denied source valid by itself.
+An optional `damageConfig` object determines what can damage the machine. Its `entityDamageSources`, `itemDamageSources` and `damageTypeSources` maps check an exact registry ID before `*`. `entityDamageMultipliers` scales direct damage from accepted entity types.
 
-Movement, steering, recovery and loading durations are server config values rather than engine-definition fields. See [Server Configuration](Server-Configuration).
+Movement and loading timings belong to the server config rather than engine profiles.
 
-## Projectile physics profiles
+## Projectile profiles
 
 Path:
 
@@ -59,58 +41,29 @@ Path:
 data/<namespace>/definitions/projectile_physics/<projectile_entity_id>.json
 ```
 
-Example:
+| Field | Meaning |
+| --- | --- |
+| `mass` | Kinetic-energy mass term. |
+| `penetration` | Converts energy into penetration budget. |
+| `drag` | Fraction of velocity removed each tick. |
+| `impactFuse` | Detonate on impact instead of continuing kinetically. |
+| `blockCostMultiplier` | Multiplier on penetration cost. |
+| `blockDamageMultiplier` | Structural impact multiplier. |
+| `energyLossMultiplier` | Energy removed while penetrating material. |
+| `armorPiercing` | Compensation for living-entity armour. |
+| `entityDamageMultiplier` | Direct entity-damage multiplier. |
+| `shockRadius` / `shockDamageMultiplier` | Radial impact damage. |
+| `baseExplosionPower` / `speedExplosionScale` | Impact explosion strength. |
+| `shrapnelFragments`, `shrapnelRadius`, `shrapnelDamage` | Secondary fragment burst. |
 
-```json
-{
-  "mass": 52.0,
-  "penetration": 1.08,
-  "drag": 0.0015,
-  "impactFuse": false,
-  "blockCostMultiplier": 0.76,
-  "blockDamageMultiplier": 1.15,
-  "energyLossMultiplier": 0.56,
-  "armorPiercing": 0.32,
-  "entityDamageMultiplier": 1.08,
-  "shockRadius": 4.3,
-  "shockDamageMultiplier": 1.0,
-  "baseExplosionPower": 0.0,
-  "speedExplosionScale": 0.15,
-  "shrapnelFragments": 0,
-  "shrapnelRadius": 0.0,
-  "shrapnelDamage": 0.0
-}
-```
-
-| Field | Default | Meaning |
-| --- | ---: | --- |
-| `mass` | 40 | Kinetic-energy mass term |
-| `penetration` | 0.65 | Multiplier converting energy to penetration budget |
-| `drag` | 0.0015 | Fraction of velocity removed each tick |
-| `impactFuse` | false | Detonate on impact instead of kinetic continuation |
-| `blockCostMultiplier` | 1 | Multiplier on block/entity penetration cost |
-| `blockDamageMultiplier` | 1 | Multiplier on impact block damage |
-| `energyLossMultiplier` | 2 | Energy removed by penetration cost |
-| `armorPiercing` | 0 | Armor-compensation scale in entity damage |
-| `entityDamageMultiplier` | 1 | Base entity-damage multiplier |
-| `shockRadius` | 3 | Base radius of impact shock |
-| `shockDamageMultiplier` | 0.75 | Shock damage scale |
-| `baseExplosionPower` | 0 | Base impact explosion power |
-| `speedExplosionScale` | 0.15 | Speed contribution to explosion power |
-| `shrapnelFragments` | 0 | Number of fragment traces |
-| `shrapnelRadius` | 0 | Fragment reach |
-| `shrapnelDamage` | 0 | Maximum fragment damage |
-
-The filename must match the projectile entity path. For example, `data/siegeworks/definitions/projectile_physics/cannon_ball.json` configures `siegeworks:cannon_ball`.
-
-See [Projectile Physics](Projectile-Physics) for formulas and interaction between fields.
+See [Ballistics](Ballistics) for how these values interact.
 
 ## Blueprints
 
-Siegeworks construction recipes are ScrollWright blueprints under:
+Siegeworks blueprints are stored under:
 
 ```text
-data/siegeworks/blueprints/*.json
+data/<namespace>/blueprints/*.json
 ```
 
-The full format is documented in the [ScrollWright Blueprint JSON reference](https://github.com/mess1re/scrollwright/wiki/Blueprint-JSON).
+They use Axiomata's blueprint and staged-construction format. See the [Axiomata Blueprint Data reference](https://github.com/mess1re/axiomata/wiki/Blueprint-Data).

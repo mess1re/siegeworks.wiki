@@ -1,39 +1,23 @@
-# Getting Started
+## Draw a blueprint
 
-## Create a blueprint
+Siegeworks machines begin as Axiomata blueprints. Use a drawing table to select a machine, trace its outline and take the completed blueprint.
 
-Siegeworks blueprints are handled by ScrollWright.
+The full drawing-table workflow is covered in the [Axiomata Blueprint Construction guide](https://github.com/mess1re/axiomata/wiki/Blueprint-Construction). JEI or another recipe viewer is recommended for the drawing table, ink, hammer and Siegeworks materials.
 
-1. Open a drawing table.
-2. Keep paper and a ScrollWright ink block in your inventory. Right-click the upper slot to insert ink and the lower slot to insert paper.
-3. Reproduce a blueprint's 6x6 material pattern. Stack counts must match the displayed counts exactly.
-4. Take the blueprint from the result slot. Paper and ink are consumed; the inkwell is returned.
+## Build the machine
 
-The material grid is a pattern for drawing the plan. Its contents are not consumed when the blueprint is created.
+1. Hold the blueprint and a construction hammer.
+2. Use either item on a clear piece of ground and confirm the placement.
+3. Bring the material displayed for the highlighted section.
+4. Right-click that section with the construction hammer until it is complete.
+5. Repeat for every section of the machine.
 
-## Build an engine
+The preview is solid enough to show where each part belongs, but the machine cannot be operated until construction is finished. See [Construction and Maintenance](Construction-and-Maintenance) for cancellation, repair and dismantling.
 
-1. Put the blueprint in the off hand and a construction hammer in the main hand.
-2. Look at the center of a clear, solid area and use the hammer or blueprint.
-3. Confirm construction in the blueprint screen.
-4. Carry the material named above the highlighted construction part.
-5. Right-click the highlighted part with the construction hammer.
+## Operate it
 
-Each occupied blueprint slot becomes one construction stage. By default, one material is consumed after every four accepted hammer hits. The hammer loses one durability per accepted hit.
+Most mobile machines are mounted with an empty-hand right-click and driven with the normal movement keys. Artillery must be loaded in the order shown by the action bar; a loading action takes time and is cancelled if you walk away or change the held item.
 
-Construction needs a solid 6x6 foundation and six blocks of clear height. If the foundation is removed before completion, the site collapses and returns the blueprint.
+Controls differ once the machine is ready. Bolt throwers fire with the jump key, field guns fire while being primed, and stone throwers fire when used after winding. The individual machine pages list the exact sequence.
 
-## Move an engine
-
-Right-click a movable engine with an empty hand to operate it directly. Use `W/S` for forward and reverse and `A/D` to steer. Looking around does not steer the chassis.
-
-A saddled horse can pull most movable engines. Leash the horse, stand near the engine, then right-click the engine with the lead. Mount the attached horse to drive. Use a lead to detach it back to the player or shears to detach it and drop the lead.
-
-Stationary engines have zero movement and steering speed by default.
-
-## Load an engine
-
-Loading is performed one stage at a time. Right-click with the requested item and remain within nine blocks until the progress bar completes. Keep the same item in the same hand. Consumables are removed at completion; a ramrod or flint and steel loses durability instead.
-
-Only one player can perform a loading stage at a time.
-
+See [Operating Siege Engines](Operating-Siege-Engines) for movement, aiming, towing and the controls shared by multiple machines.

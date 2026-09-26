@@ -1,0 +1,22 @@
+Siege ladders provide a physical route over walls for players and compatible NPCs. Four blueprints are available, producing ladders with one to four added sections.
+
+| 4 sections | 3 sections | 2 sections |
+| --- | --- | --- |
+| <img src="images/states/siege-ladder-4-sections.png" alt="Four-section siege ladder" height="420"> | <img src="images/states/siege-ladder-3-sections.png" alt="Three-section siege ladder" height="330"> | <img src="images/states/siege-ladder-2-sections.png" alt="Two-section siege ladder" height="230"> |
+
+## Deployment
+
+After construction or placement, the ladder waits briefly and then tips forward until it reaches a surface or its maximum lean. Walk onto the rungs to climb; the collision and climbing path follow the ladder's actual angle.
+
+<p align="center">
+  <img src="images/states/siege-ladder-leaning.png" alt="Deployed siege ladder" height="420">
+</p>
+
+Sneak-right-click an unused ladder with an empty hand to pick it up. The item keeps its section count, durability and custom name. A ladder cannot be collected while someone is using it, during dismantling, or by a player who does not own it.
+
+| Property | Value |
+| --- | ---: |
+| Durability | 90 |
+| Lengths | 1–4 sections |
+| Movement | Tips into position; otherwise stationary |
+| Data ID | `siege_ladder` |

@@ -2,17 +2,33 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Controls](Controls)
+- [Operating Siege Engines](Operating-Siege-Engines)
 - [Construction and Maintenance](Construction-and-Maintenance)
-- [Siege Engines](Siege-Engines)
-- [Ammunition and Loading](Ammunition-and-Loading)
-- [Villager Recruits Compatibility](Villager-Recruits-Compatibility)
+- [Items and Ammunition](Items-and-Ammunition)
+
+**Siege Engines**
+
+- [Overview](Siege-Engines)
+- [Tower Crossbow](Tower-Crossbow)
+- [Arcballista](Arcballista)
+- [Culverin](Culverin)
+- [Serpentine](Serpentine)
+- [Mons Meg](Mons-Meg)
+- [Mangonel](Mangonel)
+- [Trebuchet](Trebuchet)
+- [Hwacha](Hwacha)
+- [Battering Ram](Battering-Ram)
+- [Mantlet](Mantlet)
+- [Siege Ladder](Siege-Ladder)
+- [Siege Tower](Siege-Tower)
+
+**Compatibility**
+
+- [Integrations](Integrations)
+
+**Reference**
+
 - [Server Configuration](Server-Configuration)
-- [Projectile Physics](Projectile-Physics)
+- [Ballistics](Ballistics)
 - [Data Pack Reference](Data-Pack-Reference)
 - [Troubleshooting](Troubleshooting)
-
-**Related**
-
-- [ScrollWright Wiki](https://github.com/mess1re/scrollwright/wiki)
-- [Source](https://github.com/mess1re/siegeworks)

@@ -1,46 +1,45 @@
-# Troubleshooting
+## Construction will not start
 
-## A construction site will not start
+- Hold a Siegeworks blueprint and an Axiomata construction hammer.
+- Aim at a block rather than empty space.
+- Clear enough ground and vertical space for the full machine preview.
+- Move entities and other constructions out of the preview volume.
+- Check the server's deployment limit for that engine.
 
-- Use a blueprint in the off hand and a tagged construction hammer in the main hand.
-- Aim at a block, not empty space.
-- Clear a 6x6 area with six blocks of vertical space.
-- Ground construction needs a sturdy top face under every foundation block.
-- Move other construction sites and entities out of the result's bounds.
+## A construction hit is rejected
 
-## Construction says to strike the highlighted part
-
-Right-click near the current highlighted grid position. Hits on another part of the preview are rejected.
+Right-click the highlighted section itself. The material may be in your inventory, but hitting another part of the preview does not advance the current stage.
 
 ## Loading stops
 
-Stay within nine blocks and keep the required item in the same hand until the timed stage ends. Death, changing the engine stage or moving too far cancels the current action.
+Stay within nine blocks and keep the requested item in the same hand until the progress finishes. Death, moving away, changing the held item or changing the machine's state cancels only the current stage.
 
-## An engine will not move
+## A machine will not move
 
-- Ballista, trebuchet and siege ladder are stationary by default.
-- Check that `playerSpeed` or `horseSpeed` and the corresponding turn rate are above zero in `siegeworks-server.toml`.
-- A horse must be saddled and attached with a lead.
-- A braced mantlet cannot be moved.
-- An engine being dismantled cannot be operated.
+- The tower crossbow, trebuchet and siege ladder are stationary by default.
+- Check both the speed and matching turn rate in `siegeworks-server.toml`.
+- A directly operated siege tower needs the configured minimum crew.
+- A draft mount must be tamed and saddled where applicable before attachment.
+- A machine being dismantled cannot be operated.
 
 ## A weapon will not fire
 
-- Complete every loading stage in order.
-- Wait for both winding and cooldown to finish.
-- Ballista and arcballista fire with `Space` while mounted.
-- Cannon, Mons Meg and ribauldequin fire when the flint-and-steel priming stage completes.
-- Mangonel and trebuchet fire with empty-hand right-click after winding.
+- Complete the loading stages in the order shown by the action bar.
+- Wait for winding and recovery to finish.
+- Tower crossbows and arcballistas fire with `Space` while mounted.
+- Field guns fire when the final flint-and-steel stage completes.
+- A mounted mangonel fires with `Space`; it can also be used from the ground when ready.
+- A trebuchet fires with an empty-hand right-click after winding.
+- A hwacha needs at least one rocket before it can be ignited.
 
-## The siege tower bridge will not operate
+## The mantlet will not dismount
 
-Only an interior passenger on the third floor can open, close or change the bridge preset. Use `Space` to climb floors. Exit onto the bridge is performed from the second floor after the bridge is open.
+`Shift` closes the shutter while operating a mantlet. Double-tap `Shift` to dismount.
 
-## An engine ignores damage
+## The siege tower bridge will not respond
 
-This is expected for sources not allowed by its `damageConfig`. Built-in definitions accept vanilla axes, vindicators and explosions. Use a data pack to change the accepted sources.
+Stand on the third floor and right-click with an empty hand. Sneak-right-click changes the landing-angle preset instead of toggling the bridge.
 
-## Config changes affect the wrong world
+## A machine ignores damage
 
-`siegeworks-server.toml` is stored in each world's `serverconfig` directory. Edit the file for the active world, preferably while the server is stopped, then restart it.
-
+This is expected for sources not allowed by its engine profile. Built-in profiles accept axes, vindicators, explosions and direct hits from Siegeworks bolts or rockets. Data packs can change the policy.
