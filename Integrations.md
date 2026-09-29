@@ -17,6 +17,8 @@ Looking directly at a machine adds commands that need a specific target, such as
 
 Engineers first use their own inventory, then an assigned supply container within 16 blocks of the machine or construction site.
 
+Orders only reach machines of the commander's side. Ordering a crew onto an enemy machine left without its crew sends an engineer to [capture](Ownership-and-Capture#capture) it. Factions allied through Recruits diplomacy share their machines.
+
 ### Siege tower crews
 
 The tower has one driver, five external pushing positions and 35 interior recruit seats. By default, at least two active members of the movement crew are required. Speed rises with crew size until all six positions are occupied.
@@ -25,6 +27,6 @@ Recruits can unload across a landed drawbridge and return to their reserved seat
 
 ## Recruits RTS Command
 
-[Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation.
+[Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation. Enemy machines show only a **Capture** action, available while the machine has no crew aboard.
 
 The maximum artillery fire-zone radius is controlled by the Siegeworks server configuration.

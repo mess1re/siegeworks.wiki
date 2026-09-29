@@ -57,6 +57,22 @@ Changing a winding duration also changes the speed of the corresponding reload a
 ## Global rules
 
 - `[rules.deploymentLimits]` sets a per-scoreboard-team limit for each engine. `0` means unlimited; players without a team are counted separately.
+- `[rules.ownership]` controls who may use and capture engines; see below.
 - `[movement].geometryTerrainCollision` selects model-geometry terrain collision for moving machines. It defaults to `true`.
 - `[performance.blockDebris]` controls physical flying debris without changing projectile damage or block destruction. The shared default limit is 32 debris entities per world tick.
 - `[integrations.recruits].maxFireZoneRadius` limits map-selected artillery zones and defaults to 64 blocks.
+
+## Ownership and capture
+
+See [Ownership and Capture](Ownership-and-Capture) for how these rules play out.
+
+| Key | Default | Description |
+| --- | --- | --- |
+| `enforceOwnership` | true | Limit an owned engine to its owner, their team and allied factions. `false` lets anyone use any engine. |
+| `teammatesMayDismantle` | true | Let the owner's team and allies dismantle the engine, not only the owner. |
+| `allowCapture` | true | Let enemies capture engines left without their crew. |
+| `captureRequiresDefenderOnline` | true | Allow capture only while the owner or a member of their team is online. |
+| `captureSecondsPerDismantleHit` | 0.5 | Capture time per hammer strike needed to dismantle the engine. |
+| `minimumCaptureSeconds` | 8 | Shortest capture time. |
+| `maximumCaptureSeconds` | 45 | Longest capture time. |
+| `abandonAfterDays` | 14 | Days without the owner or their team online before an engine loses its owner. `0` keeps ownership forever. |

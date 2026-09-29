@@ -42,6 +42,6 @@ The tower crossbow, arcballista, mangonel and trebuchet wind automatically after
 
 ## Damage and teams
 
-By default, siege engines accept damage from axes, vindicators, explosions and direct hits from Siegeworks bolts and rockets. Friendly-fire rules also apply to projectiles and team-owned machines.
+By default, siege engines accept damage from axes, vindicators, explosions and direct hits from Siegeworks bolts and rockets. Friendly-fire rules also apply to projectiles and to machines owned by teammates. Who may use a machine is described in [Ownership and Capture](Ownership-and-Capture).
 
 Server owners can change accepted damage sources and projectile behavior through data packs; see [Data Pack Reference](Data-Pack-Reference).
