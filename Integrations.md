@@ -1,8 +1,10 @@
 ## Villager Recruits
 
-[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. When present, siege engineers can build, crew, supply, repair and dismantle Siegeworks machines.
+On Forge 1.20.1, [Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. When present, siege engineers can build, crew, supply, repair and dismantle Siegeworks machines.
 
-The Recruits command screen gains a **Siege Commands** category. Depending on the selected machine and groups, it can:
+The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
+
+Looking directly at a machine adds commands that need a specific target, such as assigning or returning a crew, repairing or dismantling the machine, and picking up a siege ladder. The category can also:
 
 - assign engineers as operators and regular recruits as pushers or passengers;
 - attack a position, hold fire or fire at will;
