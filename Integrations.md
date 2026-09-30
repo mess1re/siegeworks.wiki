@@ -8,6 +8,7 @@ Looking directly at a machine adds commands that need a specific target, such as
 
 - assign engineers as operators and regular recruits as pushers or passengers;
 - attack a position, hold fire or fire at will;
+- order battering rams to attack a position, attack on their own or stand; a crewed ram stands until ordered to attack;
 - choose automatic, standard, explosive or incendiary ammunition;
 - assign a nearby loaded container as a supply point;
 - build from the blueprint in the player's off hand;
@@ -15,7 +16,9 @@ Looking directly at a machine adds commands that need a specific target, such as
 - pick up and redeploy unused siege ladders;
 - control the siege tower bridge and move groups into or out of the tower.
 
-Engineers first use their own inventory, then an assigned supply container within 16 blocks of the machine or construction site.
+Engineers first use their own inventory, then an assigned supply container within 16 blocks of the machine or construction site. A container inside a Recruits claim is only used while the claim lets the engineer's faction open it.
+
+A move order takes a crewed machine to its destination even under fire. Once there, or when it cannot get any closer, the crew fights; following its commander or holding a position gives way to fighting. After building, repairing, dismantling or moving a ladder, recruits go back to the follow order they had before.
 
 Orders only reach machines of the commander's side. Ordering a crew onto an enemy machine left without its crew sends an engineer to [capture](Ownership-and-Capture#capture) it. Factions allied through Recruits diplomacy share their machines.
 
@@ -27,6 +30,6 @@ Recruits can unload across a landed drawbridge and return to their reserved seat
 
 ## Recruits RTS Command
 
-[Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation. Enemy machines show only a **Capture** action, available while the machine has no crew aboard.
+[Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation. Machines of other sides appear only within 64 blocks of the player or one of their recruits, without their crew or state. They show only a **Capture** action, available while the machine has no crew aboard, and a way to call back the player's own men from it.
 
 The maximum artillery fire-zone radius is controlled by the Siegeworks server configuration.
