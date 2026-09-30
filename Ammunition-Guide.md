@@ -6,7 +6,7 @@ This page lists the default projectile values and impact effects. See [Ballistic
 | --- | --- | --- |
 | Item | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) |
 | Launcher | Tower Crossbow | Arcballista |
-| Stack size | 8 | 16 |
+| Stack size | 16 | 16 |
 | Base launch speed | 188 blocks/s | 212 blocks/s |
 | Mass / penetration | 28 / 1.25 | 16 / 0.85 |
 | Block-damage multiplier | 0.45 | 0.25 |

@@ -12,7 +12,7 @@
 
 | | Item | Launcher | Stack | Effect |
 | ---: | --- | --- | ---: | --- |
-| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 8 | Penetrates entities and configured blocks. |
+| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 | Penetrates entities and configured blocks. |
 | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities, leaves and tagged glass. |
 | ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Kinetic block damage and shock damage. |
 | ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
