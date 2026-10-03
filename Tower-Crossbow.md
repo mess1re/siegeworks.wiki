@@ -21,5 +21,6 @@ Once winding is complete, sneak-right-click with an empty hand to change tension
 | Vertical aim | 25° up / 12° down |
 | Extra depression | +15° per block of operator elevation; maximum 27° down |
 | Tension | 20–110% |
+| Launch speed at 100% tension | 120 m/s |
 | Ammunition | Tower Crossbow Bolt |
 | Data ID | `tower_crossbow` |

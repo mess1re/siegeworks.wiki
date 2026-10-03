@@ -14,7 +14,7 @@ Load the bombard in this order:
 4. **Ramrod**
 5. **Flint and Steel**
 
-Completing the final stage fires immediately. A Giant Cannon Ball applies kinetic impact damage and explodes when penetration stops or an entity is hit. Iron Nuggets produce 2–3 grapeshot pellets each.
+Completing the final stage fires immediately. A Giant Cannon Ball is solid shot: its impact damages blocks and nearby entities without an explosive charge. Iron Nuggets produce 2–3 grapeshot pellets each.
 
 Mons Meg can be moved directly or by a draft mount.
 
@@ -25,5 +25,6 @@ Mons Meg can be moved directly or by a draft mount.
 | Horizontal aim | Carriage direction |
 | Vertical aim | 6° up / 3.5° down |
 | Solid shot | Giant Cannon Ball |
+| Launch speed | 315 m/s |
 | Grapeshot capacity | 24 Iron Nuggets |
 | Data ID | `mons_meg` |

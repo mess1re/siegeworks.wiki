@@ -1,4 +1,4 @@
-This page lists the default projectile values and impact effects. See [Ballistics](Ballistics) for the damage calculation.
+Values below are the built-in defaults. Datapacks can replace them; see [Data Pack Reference](Data-Pack-Reference). Tension multiplies the listed bolt and stone-thrower launch speeds.
 
 ## Bolts
 
@@ -7,12 +7,14 @@ This page lists the default projectile values and impact effects. See [Ballistic
 | Item | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) |
 | Launcher | Tower Crossbow | Arcballista |
 | Stack size | 16 | 16 |
-| Base launch speed | 188 blocks/s | 212 blocks/s |
-| Mass / penetration | 28 / 1.25 | 16 / 0.85 |
-| Block-damage multiplier | 0.45 | 0.25 |
+| Launch speed at 100% tension | 120 m/s | 140 m/s |
+| Mass | 0.5 kg | 0.2 kg |
+| Diameter | 0.03 m | 0.02 m |
 | Armour piercing | 0.75 | 0.55 |
 
-The Short Tower Crossbow Bolt can penetrate leaves and tagged glass. The Tower Crossbow Bolt uses the same block tag plus planks, wooden doors, wooden trapdoors, wooden fences and fence gates. A bolt continues through valid blocks and entities while it has enough penetration power.
+The heavier Tower Crossbow Bolt has more impact energy and can penetrate tougher cover. The short bolt is faster but carries less mass. Whether either bolt passes through a block depends on the material, thickness and speed at impact.
+
+Both can penetrate living targets. A bolt stopped by a surviving target stays attached at the point it hit; one that passes through continues flying.
 
 ## Gunpowder artillery
 
@@ -23,14 +25,11 @@ The Short Tower Crossbow Bolt can penetrate leaves and tagged glass. The Tower C
 | Item | ![Cannon Ball](images/items/cannon-ball.png) | ![Giant Cannon Ball](images/items/giant-cannon-ball.png) |
 | Launcher | Culverin, Serpentine | Mons Meg |
 | Stack size | 8 | 2 |
-| Base launch speed | 145 / 155 blocks/s | 180 blocks/s |
-| Mass / penetration | 52 / 0.95 | 220 / 1.55 |
-| Block-damage multiplier | 1.10 | 1.60 |
-| Energy-loss multiplier | 0.95 | 2.80 |
-| Shock radius | 3.3 | 6.3 |
-| Base explosion | None | 3.8 |
+| Launch speed | Culverin: 300 m/s; Serpentine: 330 m/s | 315 m/s |
+| Mass | 8 kg | 150 kg |
+| Diameter | 0.12 m | 0.49 m |
 
-Cannon Balls apply kinetic block damage and shock damage at impact. They continue through blocks while enough penetration power remains. Giant Cannon Balls create an explosion with a base strength of 3.8 when penetration stops or an entity is hit.
+Both are solid shot, not explosive shells. They penetrate blocks, damage the surrounding material and apply area damage at impact. The larger ball makes a much wider breach; the smaller ball can bore a narrower channel through harder material.
 
 ### Iron-nugget grapeshot
 
@@ -44,7 +43,7 @@ Field guns use **Iron Nuggets** as grapeshot. Each loaded nugget produces 2–3 
 | Serpentine | 16 | 32–48 | 5.5° |
 | Mons Meg | 24 | 48–72 | 7.5° |
 
-Every pellet uses mass 1.5, penetration 0.06 and block-damage multiplier 0.08. Pellets use the launch speed of the loaded gun.
+Each iron pellet has a mass of 0.2 kg and a diameter of 0.04 m. Pellets leave at the gun's launch speed, spread out and lose speed in flight.
 
 ## Stone-thrower payloads
 
@@ -52,37 +51,44 @@ Every pellet uses mass 1.5, penetration 0.06 and block-damage multiplier 0.08. P
 
 ![Stone](images/items/stone.png)
 
-The vanilla **Stone** item uses the projectile profile of the machine that launches it.
+The vanilla **Stone** item uses the payload profile of the machine that launches it.
 
-| Launcher | Base speed | Mass / penetration | Block damage | Shock radius | Base explosion |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Mangonel | 70 blocks/s | 60 / 0.35 | 0.80 | 4.9 | 1.0 |
-| Trebuchet | 86 blocks/s | 90 / 0.55 | 1.90 | 5.7 | 2.6 |
+| Launcher | Launch speed at 100% tension | Mass | Diameter |
+| --- | ---: | ---: | ---: |
+| Mangonel | 30 m/s | 26 kg | 0.27 m |
+| Trebuchet | 43 m/s | 136 kg | 0.46 m |
 
-Selected tension multiplies the listed launch speed.
+Thrown stones damage blocks and nearby entities through impact, without an explosive charge. The trebuchet throws a much heavier stone.
 
 ### Stone Grapeshot
 
 ![Stone Grapeshot](images/items/grapeshot.png)
 
-One Stone Grapeshot produces **48–64 stone pellets** at release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Each pellet uses mass 1.5, penetration 0.06 and block-damage multiplier 0.08. Stone Grapeshot stacks to 2.
+One Stone Grapeshot produces **48–64 stone pellets** at release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Each pellet has a mass of 0.15 kg and a diameter of 0.05 m. Stone Grapeshot stacks to 2.
 
 ### Incendiary Projectile
 
 ![Incendiary Projectile](images/items/fire-projectile.png)
 
-The Incendiary Projectile applies area damage, attempts to place fire within 8 blocks and ignites living targets within 9.5 blocks. Fire duration ranges from 6 to 18 seconds based on distance from the impact. The projectile has no kinetic block-breaking impact and does not stack.
+An incendiary pot breaks on impact, damages nearby targets and attempts to place fire within 8 blocks. Targets caught by its splash burn for 12 seconds. Its area-damage radius varies with impact speed.
+
+The mangonel's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Incendiary Projectiles do not stack.
 
 ## Hwacha rockets
 
-| | Singijeon | Explosive Singijeon |
+| | So-singijeon | Jung-singijeon |
 | --- | --- | --- |
-| Item | ![Singijeon](images/items/singijeon.png) | ![Explosive Singijeon](images/items/explosive-singijeon.png) |
+| Item | ![So-singijeon](images/items/singijeon.png) | ![Jung-singijeon](images/items/explosive-singijeon.png) |
 | Stack size | 64 | 64 |
-| Direct-hit profile | Mass 1.2, penetration 0.08, armour piercing 0.35 | Same |
-| Impact | Direct damage; embeds in blocks | Direct damage, 3.2-block shock radius, block damage, fire and knockback |
+| Mass | 0.10 kg | 0.12 kg |
+| Diameter | 0.02 m | 0.03 m |
+| Motor thrust | 4 N | 5.6 N |
+| Burn time | 1 s | 1.35 s |
+| Impact | Direct damage; embeds when stopped by a block | Direct damage, explosion, area damage, fire and knockback |
 
-Standard Singijeons deal direct damage and embed in blocks. Their block-damage multiplier is 0. Explosive Singijeons use the same flight and direct-hit profile, then apply shock and block damage, ignite nearby targets for 5 seconds and attempt to place fire around the impact. A Hwacha holds up to 70 rockets in any mixture and fires them in loaded order.
+The rockets have different flight profiles: the Jung-singijeon is heavier and wider, with a stronger, longer-burning motor. Its explosive charge adds 30,000 J at impact, ignites affected targets for 5 seconds and may place fire nearby.
+
+A Hwacha holds up to 70 rockets in any mixture and fires them in loaded order.
 
 ## Fire Arrow
 

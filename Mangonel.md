@@ -21,5 +21,6 @@ A player can use a saddle as the mangonel's payload. Finish the timed saddle-loa
 | Movement | Player-operated or towed |
 | Horizontal aim | Carriage direction |
 | Range setting | Tension 20–110% |
+| Launch speed at 100% tension | 30 m/s |
 | Ammunition | Stone, Incendiary Projectile, Stone Grapeshot |
 | Data ID | `mangonel` |

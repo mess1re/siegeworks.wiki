@@ -25,5 +25,6 @@ Mount the serpentine to aim with the camera and use the movement controls to dri
 | Horizontal aim | Carriage direction |
 | Vertical aim | 12.5° up / 15° down |
 | Solid shot | Cannon Ball |
+| Launch speed | 330 m/s |
 | Grapeshot capacity | 16 Iron Nuggets |
 | Data ID | `serpentine` |

@@ -1,40 +1,33 @@
-Siegeworks projectiles use data-driven physical profiles for flight, penetration, direct damage, shock and explosions. See [Data Pack Reference](Data-Pack-Reference#projectile-profiles) for the JSON fields.
+Siege engine projectiles use the same flight model for firing and recruit aiming. The default ammunition values are listed in [Ammunition Guide](Ammunition-Guide).
 
-## Flight and energy
+## Flight
 
-Engine projectile speed is defined in blocks per second and converted to blocks per tick when fired. Weapons with adjustable tension multiply that initial speed by the selected value.
+One block is treated as one metre. Launch speed is set by the engine's `muzzleVelocity`, in m/s. Adjustable tension multiplies that speed; Minecraft movement uses the result divided by 20.
 
-```text
-initial speed = projectileSpeed / 20 × tension
-kinetic energy = 0.5 × mass × speed²
-penetration power = kinetic energy × penetration
-```
+Gravity is 9.81 m/s². Air resistance depends on mass, diameter and drag coefficient, and increases with speed. Hwacha rockets accelerate under motor thrust until their fuel runs out, then continue under drag and gravity.
 
-Drag removes a fraction of velocity each tick. Gravity then produces the different trajectories of bolts, cannon balls, rockets and thrown stone.
+## Block impacts
 
-## Penetration and damage
+Penetration depends on projectile mass, diameter and impact speed, the material's strength and resistance, and the thickness of its collision shape. The projectile loses speed while passing through material. Its `hardness` also limits which blocks it can penetrate.
 
-A projectile continues through a block only when its penetration power covers the block's cost. Hardness, blast resistance, material density and profile multipliers contribute to that cost. The remaining energy determines the projectile's new speed.
+Blocks that stop a projectile can still take impact damage. Energy lost at the impact produces a crater and cracks around it. A hard projectile and a brittle stone payload do not leave the same crater, even at the same kinetic energy.
 
-Direct entity damage scales with speed, the engine's base damage and the projectile profile. `armorPiercing` reduces the armour mitigation applied to the hit; it does not bypass armour completely.
+Unbreakable blocks and blocks in the `siegeworks:projectile_proof` tag cannot be penetrated or fractured.
 
-Both bolt types can penetrate leaves and tagged glass. The Tower Crossbow Bolt can also penetrate planks, wooden doors, wooden trapdoors, wooden fences and fence gates.
+## Cracks and debris
 
-## Structural damage
+Cracks accumulate at each block position and use the vanilla break-stage overlay. They are saved with the world and do not heal over time. Removing the block or changing its state clears its damage.
 
-Impacts can damage blocks without breaking them immediately. Damage accumulates at each block position and uses the vanilla break-stage overlay. The block breaks when accumulated progress reaches its limit; replacing the block clears that record.
+Destroyed blocks may produce flying debris. The debris limit does not change block destruction or projectile damage.
 
-Destroyed blocks may produce short-lived physical debris. Debris has a shared per-world limit and can be disabled independently of actual damage in [Server Configuration](Server-Configuration#global-rules).
+The server's [terrain rules](Server-Configuration#terrain-damage) control whether siege weapons may damage blocks and whether claim protection applies. `stoneFractureEnergy` changes the energy needed to fracture blocks, without changing flight or penetration resistance.
 
-## Built-in profiles
+## Entity hits
 
-| Projectile | Mass | Penetration | Block damage | Entity damage | Base explosion |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Short Tower Crossbow Bolt | 16 | 0.85 | 0.25 | 1.10 | 0 |
-| Tower Crossbow Bolt | 28 | 1.25 | 0.45 | 1.35 | 0 |
-| Cannon Ball | 52 | 0.95 | 1.10 | 1.30 | 0 |
-| Giant Cannon Ball | 220 | 1.55 | 1.60 | 1.43 | 3.8 |
-| Mangonel Stone | 60 | 0.35 | 0.80 | 1.55 | 1.0 |
-| Trebuchet Stone | 90 | 0.55 | 1.90 | 1.50 | 2.6 |
-| Scattershot Pellet | 1.5 | 0.06 | 0.08 | 0.90 | 0 |
-| Singijeon | 1.2 | 0.08 | 0 | 1.10 | 0 |
+Direct damage uses the engine's base damage, the projectile's entity multiplier and its current speed. Armour piercing reduces the armour mitigation applied to the hit. Siege engines use a separate structure-damage multiplier.
+
+Bolts may continue through living targets if they retain enough speed. A bolt that stops attaches at its hit position and follows the target or the part of a siege engine it struck. Projectile hits also support multipart entities, including the Ender Dragon.
+
+Some payloads apply area damage, an explosive charge or fire. Solid cannon balls and thrown stones have no explosive charge; their block destruction comes from impact energy. Jung-singijeons add an explosive charge, while incendiary pots spread fire when they break.
+
+See [Data Pack Reference](Data-Pack-Reference) to change flight, impact effects or block materials.

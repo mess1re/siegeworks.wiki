@@ -18,5 +18,6 @@ The trebuchet is a stationary stone thrower for Stone, Incendiary Projectiles an
 | Movement | Stationary |
 | Horizontal aim | Up to 10° per use before loading |
 | Range setting | Tension 20–110% |
+| Launch speed at 100% tension | 43 m/s |
 | Ammunition | Stone, Incendiary Projectile, Stone Grapeshot |
 | Data ID | `trebuchet` |

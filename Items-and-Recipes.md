@@ -2,7 +2,7 @@
 
 | | Item | Details |
 | ---: | --- | --- |
-| ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to convert Singijeons into explosive rockets. One recipe produces 4 Black Powder. |
+| ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to make Jung-singijeons from So-singijeons. One recipe produces 4 Black Powder. |
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
 | ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
@@ -13,15 +13,15 @@
 | | Item | Launcher | Stack | Effect |
 | ---: | --- | --- | ---: | --- |
 | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 | Penetrates entities and configured blocks. |
-| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities, leaves and tagged glass. |
+| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities and light cover while enough speed remains. |
 | ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Kinetic block damage and shock damage. |
 | ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
-| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Kinetic impact; explodes when penetration stops or an entity is hit. |
+| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Heavy solid shot; kinetic block damage and area damage. |
 | ![Stone](images/items/stone.png) | **Stone** | Mangonel, Trebuchet | 64 | Uses the projectile profile of its launcher. |
 | ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Mangonel, Trebuchet | 2 | Produces 48–64 stone pellets. |
 | ![Incendiary Projectile](images/items/fire-projectile.png) | **Incendiary Projectile** | Mangonel, Trebuchet | 1 | Area damage, fire placement and ignition. |
-| ![Singijeon](images/items/singijeon.png) | **Singijeon** | Hwacha | 64 | Direct damage; embeds in blocks. |
-| ![Explosive Singijeon](images/items/explosive-singijeon.png) | **Explosive Singijeon** | Hwacha | 64 | Direct damage, shock, block damage and fire. |
+| ![So-singijeon](images/items/singijeon.png) | **So-singijeon** | Hwacha | 64 | Small rocket; direct damage, embeds when stopped by a block. |
+| ![Jung-singijeon](images/items/explosive-singijeon.png) | **Jung-singijeon** | Hwacha | 64 | Larger rocket with a stronger motor and an explosive charge. |
 | ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 | Uses a 0.7 velocity multiplier and can be ignited. |
 
 See [Ammunition Guide](Ammunition-Guide) for projectile statistics and impact effects.
@@ -60,9 +60,11 @@ Cannon Balls, Giant Cannon Balls, Stone Grapeshot and Incendiary Projectiles can
 | --- | --- |
 | <img src="images/recipes/grapeshot.png" alt="Stone Grapeshot recipe" width="360"> | <img src="images/recipes/fire-projectile.png" alt="Incendiary Projectile recipe" width="360"> |
 
-| Singijeon | Explosive Singijeon |
+| So-singijeon | Jung-singijeon |
 | --- | --- |
-| <img src="images/recipes/singijeon.png" alt="Singijeon recipe" width="360"> | <img src="images/recipes/explosive-singijeon.png" alt="Explosive Singijeon recipe" width="360"> |
+| <img src="images/recipes/singijeon.png" alt="So-singijeon recipe" width="360"> | <img src="images/recipes/explosive-singijeon.png" alt="Jung-singijeon recipe" width="360"> |
+
+Four So-singijeons and two Black Powder produce four Jung-singijeons in a shapeless recipe.
 
 | Fire Arrow |
 | --- |

@@ -25,5 +25,6 @@ Mount the culverin to aim with the camera and use the movement controls to drive
 | Horizontal aim | Carriage direction |
 | Vertical aim | 12.5° up / 20° down |
 | Solid shot | Cannon Ball |
+| Launch speed | 300 m/s |
 | Grapeshot capacity | 12 Iron Nuggets |
 | Data ID | `culverin` |
