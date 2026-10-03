@@ -12,7 +12,7 @@ After construction or placement, the ladder waits briefly and then tips forward 
   <img src="images/states/siege-ladder-leaning.png" alt="Deployed siege ladder" height="420">
 </p>
 
-Sneak-right-click an unused ladder with an empty hand to pick it up. The item keeps its section count, durability and custom name. A ladder cannot be collected while someone is using it, during dismantling, or by a player who does not own it.
+Sneak-right-click an unused ladder with an empty hand to pick it up. The item keeps its section count, durability, custom name and ownership. A ladder cannot be collected while someone is using it or during dismantling. The owner's team and allied Recruits factions may relocate it; enemies may not.
 
 | Property | Value |
 | --- | ---: |

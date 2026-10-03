@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Updating](Updating)
 - [Operating Siege Engines](Operating-Siege-Engines)
 - [Ownership and Capture](Ownership-and-Capture)
 - [Ammunition Guide](Ammunition-Guide)

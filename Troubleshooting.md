@@ -43,3 +43,25 @@ Stand on the third floor and right-click with an empty hand. Sneak-right-click c
 ## A machine ignores damage
 
 Built-in profiles accept axes, vindicators, explosions and direct hits from Siegeworks bolts or rockets. Data packs can change the accepted sources.
+
+## Siege weapons no longer damage blocks
+
+Check `[rules.terrain].blockDamage` in the active world's server config. `NEVER` disables block damage; `RESPECT_PROTECTION` also checks the responsible player's block-breaking permissions. Unbreakable blocks and the `siegeworks:projectile_proof` tag are protected regardless of that setting.
+
+## Recruits do not operate a machine
+
+Use a supported Villager Recruits version on Forge 1.20.1. Assign an engineer as operator, provide the machine's ammunition and loading tools, and check access to any assigned supply container. Regular recruits fill pushing or passenger positions, not every operator position.
+
+The **Siege Commands** category shows machine types operated by the selected groups. Look at a particular machine for target-specific commands such as assigning a crew or supply point. Area fire orders are issued through [Recruits RTS Command](Integrations#recruits-rts-command).
+
+## A recruit will not return to the siege tower
+
+Issue a return order and leave the bridge open and still. Recruits on the wall need an accessible edge to enter the bridge; touching the tower's side does not board them. Recruits already on the bridge cross without walking back to an edge. Closing the bridge or moving the tower interrupts a crossing.
+
+## A datapack stopped working after updating
+
+Custom beta.5 profiles need conversion to format 2. Adding `formatVersion` alone does not convert the old fields. Follow [Data Pack Reference](Data-Pack-Reference#reloading-and-updating-from-beta5), then check the resource and pack named in the server log.
+
+## An update notice appears in chat
+
+Set `[updates].showNotice = false` in `config/siegeworks-client.toml` to hide it. The notice is a download link, not an automatic updater; it does not change the installed jars.

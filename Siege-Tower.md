@@ -24,11 +24,13 @@ Right-click with tagged leather materials to build the lower and then upper cove
 
 Up to four banners can be installed by right-clicking the tower with a banner. Shears remove the most recently installed banner; sneak-right-click with shears removes the upper leather layer before the lower one and returns the materials used.
 
-Only the deployment owner, their scoreboard team or a creative player can change coverings and banners.
+Coverings and banners use the machine's normal [access rules](Ownership-and-Capture#who-may-use-an-engine), including allied Recruits factions. Creative players can also customize it.
 
 ## Recruits
 
 The interior has 13 seats on the first floor, 13 on the second and 9 on the third. These seats, automated bridge crossing and group unloading are used by the Villager Recruits integration; see [Integrations](Integrations).
+
+Unload and return orders apply to the selected groups. Returning recruits enter over the open bridge, not by touching the tower's frame. The bridge waits to raise automatically until recruits have cleared it; a manual close or movement of the tower cancels an active return crossing.
 
 | Property | Value |
 | --- | ---: |
