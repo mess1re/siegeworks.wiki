@@ -150,10 +150,46 @@ There is no one-to-one conversion for the old penetration, block-damage and expl
 
 ## Blueprints
 
-Siegeworks blueprints are stored under:
+Each machine is built from a blueprint at `data/siegeworks/blueprints/<machine>.json`. The format is described in [Axiomata's Blueprint Data](https://github.com/mess1re/axiomata/wiki/Blueprint-Data).
 
-```text
-data/<namespace>/blueprints/*.json
+To change a machine's cost, put a file with the same path in a datapack. It replaces the bundled file completely, so copy the original from the mod jar and edit the copy. For example, a mantlet whose frame takes any planks:
+
+```json
+{
+  "formatVersion": 3,
+  "result": { "item": "siegeworks:mantlet_spawner", "entity": "siegeworks:mantlet" },
+  "stages": [
+    { "section": "wheels", "hits": 6,
+      "materials": { "siegeworks:wheel": 2, "minecraft:iron_ingot": 2, "minecraft:oak_log": 1 } },
+    { "section": "base_stage_1", "hits": 18,
+      "materials": { "minecraft:oak_log": 12, "#minecraft:planks": 16, "minecraft:iron_nugget": 27 } },
+    { "section": "base_stage_2", "hits": 10,
+      "materials": { "minecraft:oak_log": 4, "siegeworks:rope": 4 } },
+    { "section": "base_stage_3", "hits": 16,
+      "materials": { "minecraft:oak_log": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "siegeworks:rope": 8 } }
+  ]
+}
 ```
 
-They use [Axiomata's blueprint and staged-construction format](https://github.com/mess1re/axiomata/wiki/Blueprint-Data).
+Keep every stage and its `section` name. Sections are parts of the machine's model, in this order:
+
+| Blueprint | Sections |
+| --- | --- |
+| `siegeworks:arcballista` | `wheels`, `frame`, `mechanism` |
+| `siegeworks:tower_crossbow` | `base_stage_1`, `base_stage_2`, `mechanism` |
+| `siegeworks:battering_ram` | `wheels_1`, `wheels_2`, `base_stage_1`, `base_stage_2`, `base_stage_3`, `ram` |
+| `siegeworks:serpentine` | `wheels`, `base_stage_1`, `base_stage_2`, `barrel` |
+| `siegeworks:culverin` | `wheels`, `base_stage_1`, `base_stage_2`, `barrel` |
+| `siegeworks:hwacha` | `wheels`, `base_stage_1`, `base_stage_2` |
+| `siegeworks:catapult` | `wheels_1`, `wheels_2`, `base_stage_1`, `base_stage_2`, `catapult` |
+| `siegeworks:mantlet` | `wheels`, `base_stage_1`, `base_stage_2`, `base_stage_3` |
+| `siegeworks:mons_meg` | `wheels_1`, `wheels_2`, `base`, `barrel` |
+| `siegeworks:siege_ladder` | `baza`, `section_1`, `section_2`, `section_3`, `section_4` |
+| `siegeworks:siege_tower` | `wheels_1`, `wheels_2`, `wheels_3`, `base_stage_1`, `base_stage_2`, `base_stage_3`, `base_stage_4`, `base_stage_5`, `base_stage_6`, `base_stage_7`, `mechanism`, `descent` |
+| `siegeworks:trebuchet` | `base_stage_1`, `base_stage_2`, `base_stage_3`, `mechanism_stage_1`, `mechanism_stage_2` |
+
+Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it; a material given as a tag counts there as the first item of the tag.
+
+The siege ladder is started from the crafted ladder base rather than a drawn blueprint. Its first stage is the base; each later stage adds one section, and the build may end after any of them.
+
+Run `/reload` and check the server log. A broken file is reported with its pack and the field at fault, and the bundled blueprint is used instead. Files in the beta.6 format with lettered `key` ingredients still load.
