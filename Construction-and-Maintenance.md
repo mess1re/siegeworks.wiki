@@ -23,7 +23,7 @@ Open maintenance, choose **Dismantle**, then strike the empty machine with the c
 
 - All passengers and draft mounts must leave first.
 - Every accepted hit damages the hammer.
-- The returned materials depend on the machine's remaining durability and are lower than the original construction cost. A group of items comes back as its first item, for example oak logs for any logs.
+- The returned materials depend on the machine's remaining durability and are lower than the original construction cost. A group of items comes back as oak: oak logs for any logs, oak planks for any planks.
 - Dismantling can be cancelled from the maintenance screen before completion.
 
 Siege tower coverings can instead be removed with shears to recover the exact leather used. The upper covering is removed before the lower one.
