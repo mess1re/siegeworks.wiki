@@ -27,5 +27,5 @@
 | --- | --- |
 | [Battering Ram](Battering-Ram) | Crew-propelled or towed machine that damages structures. |
 | [Mantlet](Mantlet) | Movable shield with an adjustable shutter. |
-| [Siege Ladder](Siege-Ladder) | Deployable climbing route with one to four added sections. |
+| [Siege Ladder](Siege-Ladder) | Climbing route built up from a crafted base, up to four sections, and carried by hand. |
 | [Siege Tower](Siege-Tower) | Three-floor machine with 35 recruit seats and a drawbridge. |

@@ -5,9 +5,11 @@ Every machine blueprint defines an ordered set of named sections. The highlighte
 - Hold the requested material in your inventory.
 - Right-click the highlight with a construction hammer.
 - Accepted hits damage the hammer and advance that section.
-- Materials are consumed according to the section's blueprint data.
+- A section's materials are taken on its first accepted hit.
 
-Attack an unfinished construction with the hammer to cancel it. The blueprint is returned. Materials already used are not refunded. If its supporting ground disappears before completion, the construction collapses and returns the blueprint.
+Sneak-right-click with the hammer to undo work. Unfinished work on the current section is cleared first and its materials are returned; repeated use takes finished sections down one by one and returns their materials. Undoing a construction with nothing built removes it; the blueprint used to start it is not returned.
+
+A [Siege Ladder](Siege-Ladder) can be finished early: sneak-attack it with the hammer after any section.
 
 ## Repair
 

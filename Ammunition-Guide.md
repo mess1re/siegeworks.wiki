@@ -66,13 +66,35 @@ Thrown stones damage blocks and nearby entities through impact, without an explo
 
 One Stone Grapeshot produces **48–64 stone pellets** at release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Each pellet has a mass of 0.15 kg and a diameter of 0.05 m. Stone Grapeshot stacks to 2.
 
-### Incendiary Projectile
+### Incendiary Pot
 
-![Incendiary Projectile](images/items/fire-projectile.png)
+![Incendiary Pot](images/items/fire-projectile.png)
 
-An incendiary pot breaks on impact, damages nearby targets and attempts to place fire within 8 blocks. Targets caught by its splash burn for 12 seconds. Its area-damage radius varies with impact speed.
+An incendiary pot starts as a **Clay Pot**, crafted from five bricks; see [Items and Recipes](Items-and-Recipes#recipes). Place it and fill it by right-clicking it with ingredients:
 
-The mangonel's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Incendiary Projectiles do not stack.
+1. **Base:** one charcoal and one honeycomb, in either order. Without its base a pot does not burn at all.
+2. **Additives:** up to six, at most three of one kind. Each one strengthens one property of the burst.
+3. **Wick:** string. It seals the pot, which becomes an **Incendiary Pot** and can be lit.
+
+| Contents | Fire radius | Fire chance | Burn time | Blast |
+| --- | ---: | ---: | ---: | ---: |
+| Base | 5 blocks | 70% | 8 s | — |
+| Each charcoal | +1.5 blocks | | | |
+| Each honeycomb | | | +2 s | |
+| Each blaze powder | | +7.5% | | |
+| Each gunpowder | | | | +20 kJ |
+
+The fire radius is how far round the burst the ground catches fire; creatures within it that the burst can reach burn for the burn time. The fire chance is the share of that ground set alight. Gunpowder adds an explosion; 20 kJ is two thirds of a Jung-singijeon's charge. The item tooltip shows what a pot holds.
+
+Light a sealed pot with flint and steel. The fuse burns for 7 seconds, then the pot bursts wherever it is: placed, loaded in a stone thrower or in flight. A pot without its wick, or one that was not lit, only shatters.
+
+**In a stone thrower.** Load a sealed pot like any other load. Once the arm is wound, strike the pot with flint and steel, then fire before the fuse burns down; a lit pot left in the cup or sling bursts there. A Recruits crew lights its own pots before throwing. An unsealed pot can be loaded, but it just shatters on impact.
+
+**Placed pots** behave like decorated pots: they break at a touch, whole by hand with their contents, or into five bricks and their contents when struck by a tool or projectile. A filled pot goes off like TNT when it is lit, caught by fire, hit by a burning projectile or reached by an explosion, so a store of pots goes up in a chain.
+
+The mangonel's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Pots do not stack. Incendiary Projectiles from earlier versions hold three charcoal, three honeycomb and a wick.
+
+Server owners can change the ingredients and their effects with a datapack; see [Incendiary pots](Data-Pack-Reference#incendiary-pots). The fuse length is `[rules.incendiary].fuseTicks` in the [server config](Server-Configuration).
 
 ## Hwacha rockets
 

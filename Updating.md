@@ -1,3 +1,11 @@
+## Updating to beta.8
+
+Back up the world, then replace Siegeworks and Axiomata on both client and server. Beta.8 requires Axiomata 0.1.0-beta.7.
+
+- **Siege ladders** are crafted as a base and built up with the construction hammer; see [Siege Ladder](Siege-Ladder). Drawn ladder blueprints from earlier versions can no longer be used. Ladders already placed, and ladder items, keep working.
+- **Incendiary Projectiles** in existing worlds become Incendiary Pots holding the standard filling: three charcoal, three honeycomb and a wick. New pots are filled by hand; see [Incendiary Pot](Ammunition-Guide#incendiary-pot).
+- **Datapacks:** blueprint files use a new format, but files in the old format still load. Siegeworks files can now be overridden on every loader. See [Data Pack Reference](Data-Pack-Reference).
+
 ## Updating to beta.6
 
 Back up the world, then replace Siegeworks and its required dependencies with the matching builds on both client and server. Beta.6 requires Axiomata 0.1.0-beta.5 or newer. Villager Recruits and Recruits RTS Command integration is for Forge 1.20.1, not NeoForge 1.21.1.
