@@ -61,6 +61,7 @@ Changing a winding duration also changes the speed of the corresponding reload a
 - `[rules.deploymentLimits]` sets a per-scoreboard-team limit for each engine. `0` means unlimited; players without a team are counted separately.
 - `[rules.ownership]` controls who may use and capture engines; see below.
 - `[rules.terrain]` controls block damage and fracture energy; see below.
+- `[rules.incendiary].fuseTicks` is how long a lit incendiary pot burns before it bursts, wherever it is: placed, loaded or in flight. It defaults to `140` (7 seconds). What goes into a pot and what it does are a datapack profile; see [Incendiary pots](Data-Pack-Reference#incendiary-pots).
 - `[movement].geometryTerrainCollision` selects model-geometry terrain collision for moving machines. It defaults to `true`.
 - `[performance.blockDebris]` controls physical flying debris without changing projectile damage or block destruction. The shared default limit is 32 debris entities per world tick.
 - `[integrations.recruits].maxFireZoneRadius` limits map-selected artillery zones and defaults to 64 blocks.

@@ -133,6 +133,51 @@ Exact block rules take precedence over tag rules. Within each group, higher prio
 
 `strength`, `drag` and `fractureEnergy` must be finite and greater than zero. `projectileResistance` may be zero. Collision volume and porosity still scale the material values. Unbreakable and `siegeworks:projectile_proof` blocks remain protected.
 
+## Incendiary pots
+
+What goes into an incendiary pot and what each ingredient does is set by `data/siegeworks/definitions/pot_fillings/incendiary.json`. A datapack file at the same path replaces it whole. The bundled file:
+
+```json
+{
+  "formatVersion": 2,
+  "base": { "minecraft:charcoal": 1, "minecraft:honeycomb": 1 },
+  "baseBurst": { "fireRadius": 5.0, "fireChance": 0.7, "burnSeconds": 8 },
+  "additives": {
+    "minecraft:charcoal": { "fireRadius": 1.5 },
+    "minecraft:honeycomb": { "burnSeconds": 2 },
+    "minecraft:blaze_powder": { "fireChance": 0.075 },
+    "minecraft:gunpowder": { "blastEnergy": 20000 }
+  },
+  "additiveSlots": 6,
+  "maxOfAKind": 3,
+  "wick": "minecraft:string"
+}
+```
+
+A pot is filled in order: first every `base` ingredient, then up to `additiveSlots` additives, at most `maxOfAKind` of each, then the `wick`, which seals it. A pot without its base does not burn; it only shatters.
+
+| Field | Required | Meaning |
+| --- | --- | --- |
+| `base` | yes | Ingredients a pot needs before anything else, with counts. |
+| `baseBurst` | yes | What a pot with only its base does when it bursts. |
+| `additives` | no | Each additive and what one of it adds to the burst. |
+| `additiveSlots` | no | How many additives a pot holds. Default `6`. |
+| `maxOfAKind` | no | How many of one additive a pot holds. Default `3`. |
+| `wick` | no | The item that seals a pot. Default `minecraft:string`. |
+
+Burst values, in `baseBurst` and in each additive; any left out are `0`:
+
+| Value | Meaning |
+| --- | --- |
+| `fireRadius` | How far round the burst the ground catches fire, in blocks. Creatures within it burn too. |
+| `fireChance` | Share of that ground set alight, 0 to 1. The total is capped at 1. |
+| `burnSeconds` | How long creatures caught by the burst burn. |
+| `blastEnergy` | Explosive energy in joules, as in projectile `blast.energy`. An explosive singijeon carries 30000. |
+
+Ingredient keys are item ids, or item tag ids with `#` in front, such as `"#minecraft:coals"`. An additive may add several values at once, for example `{ "fireRadius": 1.0, "blastEnergy": 5000 }`.
+
+Pots remember the items put in them, not their effect, so a changed profile applies to pots already filled. When a pot is loaded, items the profile no longer accepts are removed from it. The fuse length is a server setting, `[rules.incendiary].fuseTicks`. The profile is sent to clients, so tooltips and pot messages follow it.
+
 ## Reloading and updating from beta.5
 
 Run `/reload` after editing a datapack. Errors name the resource and source pack in the server log. If a catalog already has a working snapshot, an invalid reload keeps that snapshot. At world startup, a valid lower-priority profile can replace an invalid override; if no valid fallback exists, the world cannot start until the profile is fixed.
