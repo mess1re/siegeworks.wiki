@@ -10,7 +10,7 @@ The mod includes bolt throwers, field guns, stone throwers, a hwacha, battering 
 
 ## Requirements
 
-- [Axiomata](https://github.com/mess1re/axiomata), version 0.1.0-beta.5 or newer, provides blueprints, staged construction and model-based collision.
+- [Axiomata](https://github.com/mess1re/axiomata), version 0.1.0-beta.7 or newer, provides blueprints, staged construction and model-based collision.
 - [GeckoLib](https://modrinth.com/mod/geckolib) provides animated models.
 - [Architectury API](https://modrinth.com/mod/architectury-api) provides the shared platform layer.
 

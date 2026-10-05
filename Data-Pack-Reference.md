@@ -1,6 +1,16 @@
-Siegeworks loads engine, projectile and block-material profiles from server datapacks. A higher-priority file with the same namespace and path replaces the built-in file; fields are not merged.
+Siegeworks reads these files from server datapacks:
 
-Profiles use format 2. Set `"formatVersion": 2` in new files. If the field is present, it must be 2. Old fields and unknown fields are rejected rather than silently ignored.
+| Data | Path | `formatVersion` |
+| --- | --- | --- |
+| [Engine profiles](#engine-profiles) | `data/<namespace>/definitions/siege_engines/` | 2 |
+| [Projectile profiles](#projectile-profiles) | `data/<namespace>/definitions/projectile_physics/` | 2 |
+| [Block materials](#block-materials) | `data/<namespace>/definitions/block_materials/` | 2 |
+| [Incendiary pots](#incendiary-pots) | `data/siegeworks/definitions/pot_fillings/incendiary.json` | 2 |
+| [Blueprints](#blueprints) | `data/<namespace>/blueprints/` | 3, an [Axiomata format](https://github.com/mess1re/axiomata/wiki/Blueprint-Data) |
+
+These formats do not depend on the game version or the mod loader: the same file works on every build of Siegeworks. `formatVersion` is optional, but if present it must match the table. Unknown and misspelt fields are rejected rather than silently ignored, and the server log names the file, the pack and the field.
+
+A datapack file with the same namespace and path replaces the bundled one whole; fields are not merged, so copy the original from the mod jar and edit the copy. A datapack always ranks above the files inside mod jars, on every loader. This applies to the files above. Recipes, tags and loot tables of Siegeworks items are loaded by the game itself; some loaders place mod data above world datapacks, and there a world datapack cannot replace them.
 
 ## Engine profiles
 
@@ -129,6 +139,8 @@ The file name identifies a rule, not a block. Each rule selects either one `bloc
 | `projectileResistance` | Resistance compared with projectile `hardness`. Defaults to the block's vanilla blast resistance. |
 | `priority` | Integer rule priority. Required explicitly for tag rules. |
 
+Write a tag rule's target with `#` in front, as everywhere else in Siegeworks data: `"tag": "#minecraft:stone_bricks"`. The bare id is accepted too.
+
 Exact block rules take precedence over tag rules. Within each group, higher priority wins; equal priorities are ordered by rule ID. Only the first matching rule is used. Omitted material fields use the built-in calculation, not another rule's values.
 
 `strength`, `drag` and `fractureEnergy` must be finite and greater than zero. `projectileResistance` may be zero. Collision volume and porosity still scale the material values. Unbreakable and `siegeworks:projectile_proof` blocks remain protected.
@@ -235,6 +247,8 @@ Keep every stage and its `section` name. Sections are parts of the machine's mod
 
 Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it; a material given as a tag counts there as the first item of the tag.
 
-The siege ladder is started from the crafted ladder base rather than a drawn blueprint. Its first stage is the base; each later stage adds one section, and the build may end after any of them.
+The siege ladder is started from the crafted ladder base rather than a drawn blueprint. Its first stage is the base; each later stage adds one section, and the build may end after any of them. Its blueprint shows how; `starter`, `minStages` and `adds` are described in [Blueprint Data](https://github.com/mess1re/axiomata/wiki/Blueprint-Data#ending-a-build-early).
+
+A datapack can also add a blueprint of its own for a Siegeworks machine, such as a cheaper mantlet. Use the machine's `result` and section names from the table above. To appear at the drawing table, a new blueprint needs an outline; `"outline": "siegeworks:mantlet"` borrows the bundled drawing. Any item can be made the `starter` of such a blueprint instead, and then no drawing is needed.
 
 Run `/reload` and check the server log. A broken file is reported with its pack and the field at fault, and the bundled blueprint is used instead. Files in the beta.6 format with lettered `key` ingredients still load.
