@@ -215,6 +215,7 @@ To change a machine's cost, put a file with the same path in a datapack. It repl
 {
   "formatVersion": 3,
   "result": { "item": "siegeworks:mantlet_spawner", "entity": "siegeworks:mantlet" },
+  "returns": { "#minecraft:logs": "minecraft:oak_log", "#minecraft:planks": "minecraft:oak_planks" },
   "stages": [
     { "section": "wheels", "hits": 6,
       "materials": { "siegeworks:wheel": 2, "minecraft:iron_ingot": 2, "#minecraft:logs": 1 } },
