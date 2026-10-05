@@ -13,7 +13,7 @@ A [Siege Ladder](Siege-Ladder) can be finished early: sneak-attack it with the h
 
 ## Repair
 
-Right-click a completed machine with a construction hammer to open maintenance. Repair cost follows the materials in its blueprint and the proportion of missing durability. A successful repair restores the machine completely and damages the hammer once.
+Right-click a completed machine with a construction hammer to open maintenance. Repair cost follows the materials in its blueprint and the proportion of missing durability. A successful repair restores the machine completely and damages the hammer once. Where the blueprint accepts a group of items, such as any logs, repair accepts any item of that group too.
 
 Installed leather coverings on a siege tower become part of its repair cost.
 
@@ -23,7 +23,7 @@ Open maintenance, choose **Dismantle**, then strike the empty machine with the c
 
 - All passengers and draft mounts must leave first.
 - Every accepted hit damages the hammer.
-- The returned materials depend on the machine's remaining durability and are lower than the original construction cost.
+- The returned materials depend on the machine's remaining durability and are lower than the original construction cost. A group of items comes back as its first item, for example oak logs for any logs.
 - Dismantling can be cancelled from the maintenance screen before completion.
 
 Siege tower coverings can instead be removed with shears to recover the exact leather used. The upper covering is removed before the lower one.

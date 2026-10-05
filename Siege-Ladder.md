@@ -6,9 +6,9 @@ Siege ladders provide a physical route over walls for players and compatible NPC
 
 ## Building
 
-1. Craft a **Siege Ladder** base from six oak logs and three sticks; see [Items and Recipes](Items-and-Recipes#recipes).
+1. Craft a **Siege Ladder** base from six logs of any type and three sticks; see [Items and Recipes](Items-and-Recipes#recipes).
 2. Hold the base in your off hand and a construction hammer in your main hand, use either item, choose a spot and start construction. The base already stands.
-3. Each section takes four oak logs, three sticks and twelve hammer blows.
+3. Each section takes four logs of any type, three sticks and twelve hammer blows.
 4. Sneak-attack the ladder with the hammer to finish it at any point after the base, or keep going up to four sections.
 
 Right-clicking the ground with a ladder item places it as it is, without construction: a crafted base becomes a ladder with no sections. A ladder started from a base needs no drawn blueprint and is built at its exact cost, without drawing quality. A ladder item that already has sections continues from where it stopped when held with the hammer. While it is being built, the ladder stays upright where it was placed; only its finished parts can be touched.
