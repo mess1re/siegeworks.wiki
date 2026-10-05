@@ -209,7 +209,7 @@ There is no one-to-one conversion for the old penetration, block-damage and expl
 
 Each machine is built from a blueprint at `data/siegeworks/blueprints/<machine>.json`. The format is described in [Axiomata's Blueprint Data](https://github.com/mess1re/axiomata/wiki/Blueprint-Data).
 
-To change a machine's cost, put a file with the same path in a datapack. It replaces the bundled file completely, so copy the original from the mod jar and edit the copy. For example, a mantlet whose frame takes any planks:
+To change a machine's cost, put a file with the same path in a datapack. It replaces the bundled file completely, so copy the original from the mod jar and edit the copy. For example, a mantlet whose frame takes oak logs only:
 
 ```json
 {
@@ -217,13 +217,13 @@ To change a machine's cost, put a file with the same path in a datapack. It repl
   "result": { "item": "siegeworks:mantlet_spawner", "entity": "siegeworks:mantlet" },
   "stages": [
     { "section": "wheels", "hits": 6,
-      "materials": { "siegeworks:wheel": 2, "minecraft:iron_ingot": 2, "minecraft:oak_log": 1 } },
+      "materials": { "siegeworks:wheel": 2, "minecraft:iron_ingot": 2, "#minecraft:logs": 1 } },
     { "section": "base_stage_1", "hits": 18,
       "materials": { "minecraft:oak_log": 12, "#minecraft:planks": 16, "minecraft:iron_nugget": 27 } },
     { "section": "base_stage_2", "hits": 10,
-      "materials": { "minecraft:oak_log": 4, "siegeworks:rope": 4 } },
+      "materials": { "#minecraft:logs": 4, "siegeworks:rope": 4 } },
     { "section": "base_stage_3", "hits": 16,
-      "materials": { "minecraft:oak_log": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "siegeworks:rope": 8 } }
+      "materials": { "#minecraft:logs": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "siegeworks:rope": 8 } }
   ]
 }
 ```
