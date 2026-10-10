@@ -1,3 +1,11 @@
+## Updating to beta.9 (in preparation)
+
+Back up the world, then replace Siegeworks and Axiomata on both client and server. Beta.9 requires Axiomata 0.1.0-beta.8.
+
+Physics profiles stay at `data/siegeworks/definitions/projectile_physics/` and `data/siegeworks/definitions/block_materials/`. Keep their existing paths and `siegeworks` IDs in custom datapacks; moving them to `axiomata` would not override the built-in profiles. These profiles still use format 2.
+
+Existing configs do not need to be deleted. For older data formats, see the sections below.
+
 ## Updating to beta.8
 
 Back up the world, then replace Siegeworks and Axiomata on both client and server. Beta.8 requires Axiomata 0.1.0-beta.7.
