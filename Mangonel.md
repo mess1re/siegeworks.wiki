@@ -9,7 +9,7 @@ The mangonel is mobile mechanical artillery. It launches Stone, Incendiary Pots 
 1. Right-click with **Stone**, an **Incendiary Pot** or **Stone Grapeshot**.
 2. Wait for the arm to finish winding.
 3. Optionally sneak-right-click with an empty hand to change tension.
-4. For an Incendiary Pot, strike it with flint and steel; its fuse now burns.
+4. For an Incendiary Pot, right-click the machine with flint and steel to light the fuse.
 5. Mount and press `Space`, or use the ready machine from the ground, to fire.
 
 ## Launching a player

@@ -1,6 +1,6 @@
 ## Draw a blueprint
 
-Siegeworks machines begin as Axiomata blueprints. Use a drawing table to select a machine, trace its outline and take the completed blueprint.
+Most Siegeworks machines begin as Axiomata blueprints. Use a drawing table to select a machine, trace its outline and take the completed blueprint. [Siege ladders](Siege-Ladder#building) start from a crafted base instead.
 
 The full drawing-table workflow is covered in the [Axiomata Blueprint Construction guide](https://github.com/mess1re/axiomata/wiki/Blueprint-Construction). JEI or another recipe viewer displays the recipes for the drawing table, ink, hammer and Siegeworks materials.
 

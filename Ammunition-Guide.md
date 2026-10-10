@@ -1,5 +1,9 @@
 Values below are the built-in defaults. Datapacks can replace them; see [Data Pack Reference](Data-Pack-Reference). Tension multiplies the listed bolt and stone-thrower launch speeds.
 
+## Ground stacks
+
+Right-click a placed ammunition stack with an empty hand to take one projectile. Your inventory needs room for it. Using the matching ammunition item adds to the stack instead.
+
 ## Bolts
 
 | | Tower Crossbow Bolt | Short Tower Crossbow Bolt |
@@ -84,13 +88,13 @@ An incendiary pot starts as a **Clay Pot**, crafted from five bricks; see [Items
 | Each blaze powder | | +7.5% | | |
 | Each gunpowder | | | | +20 kJ |
 
-The fire radius is how far round the burst the ground catches fire; creatures within it that the burst can reach burn for the burn time. The fire chance is the share of that ground set alight. Gunpowder adds an explosion; 20 kJ is two thirds of a Jung-singijeon's charge. The item tooltip shows what a pot holds.
+Fire radius sets the reach of the burst. Creatures within it burn if they are not fully shielded by blocks. Fire chance is the probability of placing fire near the centre; it decreases towards the edge. Gunpowder adds an explosion. The item tooltip lists the contents.
 
-Light a sealed pot with flint and steel. The fuse burns for 7 seconds, then the pot bursts wherever it is: placed, loaded in a stone thrower or in flight. A pot without its wick, or one that was not lit, only shatters.
+Right-click a sealed pot with flint and steel to light its 7-second fuse. A lit pot bursts on impact or when its fuse expires, including while placed, loaded in a stone thrower or in flight. An unlit thrown pot only shatters on impact.
 
-**In a stone thrower.** Load a sealed pot like any other load. Once the arm is wound, strike the pot with flint and steel, then fire before the fuse burns down; a lit pot left in the cup or sling bursts there. A Recruits crew lights its own pots before throwing. An unsealed pot can be loaded, but it just shatters on impact.
+**In a stone thrower.** Load a sealed pot. Once the arm is wound, right-click the machine with flint and steel, then fire before the fuse expires; a lit pot left in the cup or sling bursts there. A Recruits crew lights its own pots before throwing. An unsealed pot can be loaded, but it just shatters on impact.
 
-**Placed pots** behave like decorated pots: they break at a touch, whole by hand with their contents, or into five bricks and their contents when struck by a tool or projectile. A filled pot goes off like TNT when it is lit, caught by fire, hit by a burning projectile or reached by an explosion, so a store of pots goes up in a chain.
+**Placed pots** drop whole with their contents when broken by hand or with Silk Touch. Pot-breaking tools and projectiles shatter them into five bricks and their contents. A pot with a complete base filling can also burst when caught by fire, hit by a burning projectile or reached by an explosion, even without a wick. Nearby filled pots can trigger each other.
 
 The mangonel's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Pots do not stack. Incendiary Projectiles from earlier versions hold three charcoal, three honeycomb and a wick.
 
