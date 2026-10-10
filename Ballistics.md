@@ -1,24 +1,14 @@
-Siege engine projectiles use the same flight model for firing and recruit aiming. The default ammunition values are listed in [Ammunition Guide](Ammunition-Guide).
+Siege engine projectiles use Axiomata's flight and impact calculations. Firing and recruit aiming use the same flight model. The default ammunition values are listed in [Ammunition Guide](Ammunition-Guide).
 
-## Flight
+## Launch settings
 
-One block is treated as one metre. Launch speed is set by the engine's `muzzleVelocity`, in m/s. Adjustable tension multiplies that speed; Minecraft movement uses the result divided by 20.
+Launch speed is set by the engine's `muzzleVelocity`, in m/s. Adjustable tension multiplies that speed. Projectile profiles set mass, diameter, drag and payload effects; see [Data Pack Reference](Data-Pack-Reference).
 
-Gravity is 9.81 m/s². Air resistance depends on mass, diameter and drag coefficient, and increases with speed. Hwacha rockets accelerate under motor thrust until their fuel runs out, then continue under drag and gravity.
+The shared flight, penetration, contact-impact and crack mechanics are described in [Axiomata Ballistics](https://github.com/mess1re/axiomata/wiki/Ballistics). Field definitions and units are in [Physics Profiles](https://github.com/mess1re/axiomata/wiki/Physics-Profiles).
 
-## Block impacts
-
-Penetration depends on projectile mass, diameter and impact speed, the material's strength and resistance, and the thickness of its collision shape. The projectile loses speed while passing through material. Its `hardness` also limits which blocks it can penetrate.
-
-Blocks that stop a projectile can still take impact damage. Energy lost at the impact produces a crater and cracks around it. A hard projectile and a brittle stone payload do not leave the same crater, even at the same kinetic energy.
+## Terrain rules
 
 Unbreakable blocks and blocks in the `siegeworks:projectile_proof` tag cannot be penetrated or fractured.
-
-## Cracks and debris
-
-Cracks accumulate at each block position and use the vanilla break-stage overlay. They are saved with the world and do not heal over time. Removing the block or changing its state clears its damage.
-
-Destroyed blocks may produce flying debris. The debris limit does not change block destruction or projectile damage.
 
 The server's [terrain rules](Server-Configuration#terrain-damage) control whether siege weapons may damage blocks and whether claim protection applies. `stoneFractureEnergy` changes the energy needed to fracture blocks, without changing flight or penetration resistance.
 

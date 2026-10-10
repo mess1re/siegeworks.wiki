@@ -53,6 +53,27 @@ An optional `damageConfig` determines what can damage the machine. Its `entityDa
 
 Movement and loading timings remain in [Server Configuration](Server-Configuration).
 
+## Ram impact
+
+Set `ramImpact` in `data/siegeworks/definitions/siege_engines/battering_ram.json`:
+
+```json
+"ramImpact": {
+  "mass": 3500.0,
+  "width": 0.625,
+  "height": 0.625,
+  "spread": 1.75
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `mass` | Log mass in kg; controls kinetic energy. Must be finite and non-negative. |
+| `width`, `height` | Contact footprint in metres, from `0.0625` to `16`. |
+| `spread` | Sideways reach beyond the footprint, in metres, from `0` to `4`. `0` restricts damage to direct contact. |
+
+These are the defaults when fields are omitted. Strike speed comes from the swing animation, not `muzzleVelocity`. The impact uses [Axiomata contact damage](https://github.com/mess1re/axiomata/wiki/Ballistics#contact-impacts); spreading the strike wider shares the same energy between more blocks.
+
 ## Projectile profiles
 
 Path:
@@ -78,24 +99,7 @@ Example: `data/siegeworks/definitions/projectile_physics/tower_crossbow_bolt_pro
 }
 ```
 
-| Field | Meaning |
-| --- | --- |
-| `mass` | Projectile mass in kg; must be greater than zero. |
-| `diameter` | Diameter in metres; must be greater than zero. If omitted, the projectile entity's width is used. |
-| `dragCoefficient` | Dimensionless air-drag coefficient. This is not the old per-tick `drag` value. |
-| `hardness` | Maximum block projectile resistance it can penetrate; also affects projectile shattering. |
-| `motor.thrust` | Rocket thrust in newtons. |
-| `motor.burnTime` | Motor burn time in seconds. Both motor values must be greater than zero. |
-| `entity.damage` | Multiplier on the engine's base direct-hit damage. |
-| `entity.armorPiercing` | Armour mitigation bypass, from 0 to 1. |
-| `entity.structure` | Share of direct-hit damage applied to a siege engine. |
-| `shock.radius` | Reference area-damage radius in blocks; scales with impact speed. |
-| `shock.damage` | Area-damage multiplier on the engine's base damage; also scales with speed. |
-| `blast.energy` | Chemical energy added at impact, in joules. |
-| `fire.radius` | Fire-placement radius in blocks. |
-| `fire.chance` | Fire-placement probability near the centre, from 0 to 1. |
-
-Omitting `motor`, `shock`, `blast` or `fire` disables that effect. Non-negative fields cannot contain negative or non-finite values.
+Field definitions, defaults and units are in [Axiomata Physics Profiles](https://github.com/mess1re/axiomata/wiki/Physics-Profiles#projectile-profiles).
 
 Most profile IDs match projectile entity IDs. Alternate payloads share an entity type but use these separate profiles:
 
@@ -131,19 +135,7 @@ The file name identifies a rule, not a block. Each rule selects either one `bloc
 }
 ```
 
-| Field | Meaning |
-| --- | --- |
-| `strength` | Material penetration strength in pascals. |
-| `drag` | Material's inertial penetration resistance in kg/m³, not air drag. |
-| `fractureEnergy` | Energy needed to fracture a cubic metre of solid material, in J/m³. Overrides the server's stone-based default for matching blocks. |
-| `projectileResistance` | Resistance compared with projectile `hardness`. Defaults to the block's vanilla blast resistance. |
-| `priority` | Integer rule priority. Required explicitly for tag rules. |
-
-Write a tag rule's target with `#` in front, as everywhere else in Siegeworks data: `"tag": "#minecraft:stone_bricks"`. The bare id is accepted too.
-
-Exact block rules take precedence over tag rules. Within each group, higher priority wins; equal priorities are ordered by rule ID. Only the first matching rule is used. Omitted material fields use the built-in calculation, not another rule's values.
-
-`strength`, `drag` and `fractureEnergy` must be finite and greater than zero. `projectileResistance` may be zero. Collision volume and porosity still scale the material values. Unbreakable and `siegeworks:projectile_proof` blocks remain protected.
+Material fields, units and rule precedence are described in [Axiomata Physics Profiles](https://github.com/mess1re/axiomata/wiki/Physics-Profiles#block-materials). Siegeworks requires an explicit `priority` for tag rules. Unbreakable blocks and blocks in `siegeworks:projectile_proof` remain protected.
 
 ## Incendiary pots
 
@@ -182,9 +174,9 @@ Burst values, in `baseBurst` and in each additive; any left out are `0`:
 | Value | Meaning |
 | --- | --- |
 | `fireRadius` | How far round the burst the ground catches fire, in blocks. Creatures within it burn too. |
-| `fireChance` | Share of that ground set alight, 0 to 1. The total is capped at 1. |
+| `fireChance` | Probability of placing fire near the burst centre, 0 to 1; decreases towards the edge. The total is capped at 1. |
 | `burnSeconds` | How long creatures caught by the burst burn. |
-| `blastEnergy` | Explosive energy in joules, as in projectile `blast.energy`. An explosive singijeon carries 30000. |
+| `blastEnergy` | Explosive energy in joules, as in projectile `blast.energy`. |
 
 Ingredient keys are item ids, or item tag ids with `#` in front, such as `"#minecraft:coals"`. An additive may add several values at once, for example `{ "fireRadius": 1.0, "blastEnergy": 5000 }`.
 
@@ -245,6 +237,8 @@ Keep every stage and its `section` name. Sections are parts of the machine's mod
 | `siegeworks:siege_ladder` | `baza`, `section_1`, `section_2`, `section_3`, `section_4` |
 | `siegeworks:siege_tower` | `wheels_1`, `wheels_2`, `wheels_3`, `base_stage_1`, `base_stage_2`, `base_stage_3`, `base_stage_4`, `base_stage_5`, `base_stage_6`, `base_stage_7`, `mechanism`, `descent` |
 | `siegeworks:trebuchet` | `base_stage_1`, `base_stage_2`, `base_stage_3`, `mechanism_stage_1`, `mechanism_stage_2` |
+
+Siegeworks adds wheels and gun barrels to `axiomata:quality_cost_exempt`, so drawing quality does not increase their counts. To exempt other components, extend the [Axiomata item tag](https://github.com/mess1re/axiomata/wiki/Blueprint-Data#quality-cost-exemptions).
 
 Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it; a material given as a tag counts there as the first item of the tag.
 

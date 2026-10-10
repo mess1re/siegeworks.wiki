@@ -10,6 +10,14 @@ Up to two direct operators can push the ram. Movement, acceleration and steering
 
 For manual use, dismount everyone and sneak-right-click the ram with an empty hand to release a swing. The ram must finish its recovery before another attack can begin. Automated siege crews can coordinate movement and attacks without leaving their assigned positions.
 
+## Block damage
+
+The strike shares its kinetic energy between the contact area and connected blocks around it. Blocks under the head take the strongest hit; damage decreases sideways. Repeated swings accumulate cracks. Air gaps stop the spread, and the strike does not damage a hidden second layer through an intact front wall.
+
+The engine profile sets `ramImpact.mass`, `width`, `height` and `spread`. Defaults are 3500 kg, a 0.625 × 0.625 m contact area and 1.75 m sideways spread. Speed comes from the swing animation. A wider spread distributes the same energy over more blocks, rather than increasing the strike's total damage.
+
+See [Data Pack Reference](Data-Pack-Reference#ram-impact) to change these values and [Ballistics](Ballistics#terrain-rules) for block protection.
+
 | Property | Value |
 | --- | ---: |
 | Durability | 150 |
