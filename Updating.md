@@ -1,4 +1,4 @@
-## Updating to beta.9 (in preparation)
+## Updating to beta.9
 
 Back up the world, then replace Siegeworks and Axiomata on both client and server. Beta.9 requires Axiomata 0.1.0-beta.8.
 
