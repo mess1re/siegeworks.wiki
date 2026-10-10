@@ -1,6 +1,6 @@
 ## Villager Recruits
 
-On Forge 1.20.1, [Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. Siege engineers can build, crew, supply, repair and dismantle its machines. This integration is not available on NeoForge 1.21.1.
+[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. The integration is also enabled on NeoForge 1.21.1, but compatibility with unofficial Recruits ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
 
 The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
 
@@ -28,6 +28,8 @@ Orders only reach machines of the commander's side. Ordering a crew onto an enem
 
 The tower has one driver, five external pushing positions and 35 interior recruit seats. By default, at least two active members of the movement crew are required. Speed rises with crew size until all six positions are occupied.
 
+A crew assignment fills the driver and external pushing positions before the interior passenger seats. The driver must be a siege engineer; regular recruits can fill the pushing positions. When the tower is towed, recruits use the draft mounts and interior seats instead.
+
 An unload order lowers the drawbridge when there is a landing surface ahead, then moves the selected groups across it. Recruits from other groups stay aboard. The bridge does not raise automatically while recruits are still standing on it.
 
 A return order reserves an interior seat for each recruit. A recruit on the wall walks to an accessible bridge edge, crosses the open bridge and boards at the tower entrance. Recruits already on the bridge cross directly; touching the tower's side or the underside of the bridge does not board them. Closing the bridge or moving the tower cancels an active crossing. Recruits returning from ground level use normal boarding instead.
@@ -41,3 +43,5 @@ Recruits can also use deployed siege ladders in either direction. Opposing flows
 The maximum artillery fire-zone radius is controlled by the Siegeworks server configuration.
 
 Select a fire zone on the RTS map to order artillery to cover an area. Open the map and enable RTS mode, then press `F1` to view its controls; outside the map, vanilla `F1` only hides the HUD. See the [RTS Command wiki](https://github.com/mess1re/recruitsrtscommand/wiki) for selection and map shortcuts.
+
+RTS Command is not required for firing at a single position through the Recruits command screen. It adds map selection and fire zones. RTS Command is available for Forge 1.20.1.
