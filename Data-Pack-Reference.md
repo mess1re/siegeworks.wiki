@@ -214,9 +214,9 @@ To change a machine's cost, put a file with the same path in a datapack. It repl
     { "section": "base_stage_1", "hits": 18,
       "materials": { "minecraft:oak_log": 12, "#minecraft:planks": 16, "minecraft:iron_nugget": 27 } },
     { "section": "base_stage_2", "hits": 10,
-      "materials": { "#minecraft:logs": 4, "siegeworks:rope": 4 } },
+      "materials": { "#minecraft:logs": 4, "#c:ropes": 4 } },
     { "section": "base_stage_3", "hits": 16,
-      "materials": { "#minecraft:logs": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "siegeworks:rope": 8 } }
+      "materials": { "#minecraft:logs": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "#c:ropes": 8 } }
   ]
 }
 ```
