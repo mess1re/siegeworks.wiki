@@ -1,7 +1,7 @@
 ## Construction will not start
 
 - Hold a Siegeworks blueprint and an Axiomata construction hammer.
-- Aim at a block rather than empty space.
+- Aim at a block or at the deck of a finished structure, rather than empty space.
 - Clear enough ground and vertical space for the full machine preview.
 - Move entities and other constructions out of the preview volume.
 - Check the server's deployment limit for that engine.
@@ -17,7 +17,7 @@ Stay within nine blocks and keep the requested item in the same hand until the p
 ## A machine will not move
 
 - The tower crossbow, trebuchet and siege ladder are stationary by default.
-- Check both the speed and matching turn rate in `siegeworks-server.toml`.
+- Check the speed and turn rate under the machine's `[<id>.movement]` section in `siegeworks-engines.toml`. Speeds are in blocks/second and turn rates in degrees/second.
 - A directly operated siege tower needs the configured minimum crew.
 - A draft mount must be tamed and saddled where applicable before attachment.
 - A machine being dismantled cannot be operated.
@@ -28,7 +28,7 @@ Stay within nine blocks and keep the requested item in the same hand until the p
 - Wait for winding and recovery to finish.
 - Tower crossbows and arcballistas fire with `Space` while mounted.
 - Field guns fire when the final flint-and-steel stage completes.
-- A mounted mangonel fires with `Space`; it can also be used from the ground when ready.
+- A mounted onager fires with `Space`; it can also be used from the ground when ready.
 - A trebuchet fires with an empty-hand right-click after winding.
 - A hwacha needs at least one rocket before it can be ignited.
 
@@ -58,9 +58,19 @@ The **Siege Commands** category shows machine types operated by the selected gro
 
 Issue a return order and leave the bridge open and still. Recruits on the wall need an accessible edge to enter the bridge; touching the tower's side does not board them. Recruits already on the bridge cross without walking back to an edge. Closing the bridge or moving the tower interrupts a crossing.
 
+## A machine lost a third of its durability on its own
+
+It has weathered: a machine left under the open sky fades after 20 in-game days, sooner in the rain, and loses 35% of its durability. Repair it from the maintenance screen; a repair restoring at least that much makes it fresh again. Wax keeps a cannon, bolt thrower or hwacha from weathering at all. See [Weathering and wax](Construction-and-Maintenance#weathering-and-wax).
+
+## Honeycomb or copper is not taken
+
+- Weathered wood does not take wax: repair the machine first.
+- Only the culverin, serpentine, Mons Meg, tower crossbow, arcballista and hwacha can be waxed, and only the culverin and serpentine take copper.
+- A machine already waxed, or already bronze, takes no more.
+
 ## A datapack stopped working after updating
 
-Custom beta.5 profiles need conversion to format 2. Adding `formatVersion` alone does not convert the old fields. Follow [Data Pack Reference](Data-Pack-Reference#reloading-and-updating-from-beta5), then check the resource and pack named in the server log.
+Beta.10 renamed the mangonel to the onager and gave every machine's construction sections new names. Move overrides of `siege_engines/mangonel.json`, the `mangonel_*` projectile profiles, the `mangonel_passenger_loading_items` tag and `blueprints/catapult.json` to the `onager` names, and use the new section names; see [Data Pack Reference](Data-Pack-Reference#blueprints). The server log names the file, the pack and the field at fault.
 
 ## An update notice appears in chat
 

@@ -48,6 +48,9 @@ To override a built-in engine, use the `siegeworks` namespace and its entity ID,
 | `muzzleVelocity` | Launch speed in m/s. Adjustable tension multiplies it. |
 | `accuracyMultiplier` | Launch inaccuracy. |
 | `scattershot` | Capacity, pellet count, spread and base damage for supported grapeshot loads. |
+| `burnRate` | Share of the engine's health a fire takes each second, `0` to `1`. Default `0.015`; cannon carriages use `0.0075`. |
+| `waxHoneycomb` | Honeycombs that wax the engine for good, so it never weathers. `0`, the default, means it cannot be waxed. |
+| `bronzeCopper` | Copper ingots that give the engine a bronze barrel, for its looks only. `0`, the default, means it has none. |
 
 An optional `damageConfig` determines what can damage the machine. Its `entityDamageSources`, `itemDamageSources` and `damageTypeSources` maps check an exact ID before `*`. `entityDamageMultipliers` scales damage from accepted entity types.
 
@@ -107,7 +110,7 @@ Most profile IDs match projectile entity IDs. Alternate payloads share an entity
 | --- | --- |
 | Jung-singijeon | `siegeworks:explosive_singijeon` |
 | Stone Grapeshot | `siegeworks:stone_scattershot` |
-| Mangonel incendiary pot | `siegeworks:mangonel_fire_projectile` |
+| Onager incendiary pot | `siegeworks:onager_fire_projectile` |
 | Trebuchet incendiary pot | `siegeworks:trebuchet_fire_projectile` |
 
 These are profile IDs, not inventory item IDs. So-singijeon items use `siegeworks:so_singijeon`; Jung-singijeon items use `siegeworks:jung_singijeon`.
@@ -182,20 +185,24 @@ Ingredient keys are item ids, or item tag ids with `#` in front, such as `"#mine
 
 Pots remember the items put in them, not their effect, so a changed profile applies to pots already filled. When a pot is loaded, items the profile no longer accepts are removed from it. The fuse length is a server setting, `[rules.incendiary].fuseTicks`. The profile is sent to clients, so tooltips and pot messages follow it.
 
-## Reloading and updating from beta.5
+## Reloading
 
 Run `/reload` after editing a datapack. Errors name the resource and source pack in the server log. If a catalog already has a working snapshot, an invalid reload keeps that snapshot. At world startup, a valid lower-priority profile can replace an invalid override; if no valid fallback exists, the world cannot start until the profile is fixed.
 
-Bundled profiles come from the new mod jar and need no manual conversion. Custom beta.5 profiles must be converted:
+<a id="reloading-and-updating-from-beta5"></a>
 
-- replace engine `projectileSpeed` with `muzzleVelocity`, choosing a launch speed in m/s;
-- replace projectile `drag` with `dragCoefficient` and `diameter`; the old fractional drag is not a drag coefficient;
-- move `armorPiercing` and `entityDamageMultiplier` to `entity.armorPiercing` and `entity.damage`;
-- move `shockRadius` and `shockDamageMultiplier` to `shock.radius` and `shock.damage`;
-- replace explosion-strength fields with `blast.energy` in joules;
-- remove `penetration`, `impactFuse`, `blockCostMultiplier`, `blockDamageMultiplier`, `energyLossMultiplier` and the old `shrapnel*` fields. Penetration and fracture now use physical projectile and material values.
+## Older profile formats
 
-There is no one-to-one conversion for the old penetration, block-damage and explosion multipliers. Start from the current built-in profile and adjust the new values.
+Custom beta.5 profiles need conversion to format 2:
+
+- Replace engine `projectileSpeed` with `muzzleVelocity`, choosing a launch speed in m/s.
+- Replace projectile `drag` with `dragCoefficient` and `diameter`; the old fractional drag is not a drag coefficient.
+- Move `armorPiercing` and `entityDamageMultiplier` to `entity.armorPiercing` and `entity.damage`.
+- Move `shockRadius` and `shockDamageMultiplier` to `shock.radius` and `shock.damage`.
+- Replace explosion-strength fields with `blast.energy` in joules.
+- Remove `penetration`, `impactFuse`, `blockCostMultiplier`, `blockDamageMultiplier`, `energyLossMultiplier` and the old `shrapnel*` fields.
+
+There is no one-to-one conversion for the former penetration, block-damage and explosion multipliers. Start from the current bundled profile and adjust its projectile and material values. Merely adding a new `formatVersion` does not convert old fields.
 
 ## Blueprints
 
@@ -207,15 +214,15 @@ To change a machine's cost, put a file with the same path in a datapack. It repl
 {
   "formatVersion": 3,
   "result": { "item": "siegeworks:mantlet_spawner", "entity": "siegeworks:mantlet" },
-  "returns": { "#minecraft:logs": "minecraft:oak_log", "#minecraft:planks": "minecraft:oak_planks" },
+  "returns": { "#minecraft:logs": "minecraft:oak_log", "#minecraft:planks": "minecraft:oak_planks", "#c:ropes": "axiomata:rope" },
   "stages": [
-    { "section": "wheels", "hits": 6,
+    { "section": "wheels", "hits": 8,
       "materials": { "siegeworks:wheel": 2, "minecraft:iron_ingot": 2, "#minecraft:logs": 1 } },
-    { "section": "base_stage_1", "hits": 18,
+    { "section": "posts", "hits": 20,
       "materials": { "minecraft:oak_log": 12, "#minecraft:planks": 16, "minecraft:iron_nugget": 27 } },
-    { "section": "base_stage_2", "hits": 10,
+    { "section": "drawbar", "hits": 12,
       "materials": { "#minecraft:logs": 4, "#c:ropes": 4 } },
-    { "section": "base_stage_3", "hits": 16,
+    { "section": "shield", "hits": 20,
       "materials": { "#minecraft:logs": 8, "#minecraft:planks": 12, "minecraft:iron_nugget": 18, "#c:ropes": 8 } }
   ]
 }
@@ -225,25 +232,26 @@ Keep every stage and its `section` name. Sections are parts of the machine's mod
 
 | Blueprint | Sections |
 | --- | --- |
-| `siegeworks:arcballista` | `wheels`, `frame`, `mechanism` |
-| `siegeworks:tower_crossbow` | `base_stage_1`, `base_stage_2`, `mechanism` |
-| `siegeworks:battering_ram` | `wheels_1`, `wheels_2`, `base_stage_1`, `base_stage_2`, `base_stage_3`, `ram` |
-| `siegeworks:serpentine` | `wheels`, `base_stage_1`, `base_stage_2`, `barrel` |
-| `siegeworks:culverin` | `wheels`, `base_stage_1`, `base_stage_2`, `barrel` |
-| `siegeworks:hwacha` | `wheels`, `base_stage_1`, `base_stage_2` |
-| `siegeworks:catapult` | `wheels_1`, `wheels_2`, `base_stage_1`, `base_stage_2`, `catapult` |
-| `siegeworks:mantlet` | `wheels`, `base_stage_1`, `base_stage_2`, `base_stage_3` |
-| `siegeworks:mons_meg` | `wheels_1`, `wheels_2`, `base`, `barrel` |
-| `siegeworks:siege_ladder` | `baza`, `section_1`, `section_2`, `section_3`, `section_4` |
-| `siegeworks:siege_tower` | `wheels_1`, `wheels_2`, `wheels_3`, `base_stage_1`, `base_stage_2`, `base_stage_3`, `base_stage_4`, `base_stage_5`, `base_stage_6`, `base_stage_7`, `mechanism`, `descent` |
-| `siegeworks:trebuchet` | `base_stage_1`, `base_stage_2`, `base_stage_3`, `mechanism_stage_1`, `mechanism_stage_2` |
+| `siegeworks:arcballista` | `wheels`, `carriage`, `bow` |
+| `siegeworks:tower_crossbow` | `pedestal`, `stock`, `bow` |
+| `siegeworks:battering_ram` | `wheel_right`, `wheel_left`, `bed`, `frame`, `braces`, `ram` |
+| `siegeworks:serpentine` | `wheels`, `trail`, `cradle`, `barrel` |
+| `siegeworks:culverin` | `wheels`, `trail`, `cradle`, `barrel` |
+| `siegeworks:hwacha` | `wheels`, `cart`, `launcher` |
+| `siegeworks:onager` | `wheel_right`, `wheel_left`, `bed`, `uprights`, `arm` |
+| `siegeworks:mantlet` | `wheels`, `posts`, `drawbar`, `shield` |
+| `siegeworks:mons_meg` | `axle_front`, `axle_rear`, `carriage`, `barrel` |
+| `siegeworks:siege_tower` | `axle_front`, `axle_middle`, `axle_rear`, `lower_front`, `lower_sides`, `lower_floor`, `upper_front`, `upper_sides`, `upper_floor`, `battlements`, `winch`, `drawbridge` |
+| `siegeworks:trebuchet` | `base`, `towers`, `trough`, `arm`, `sling` |
 
 Siegeworks adds wheels and gun barrels to `axiomata:quality_cost_exempt`, so drawing quality does not increase their counts. To exempt other components, extend the [Axiomata item tag](https://github.com/mess1re/axiomata/wiki/Blueprint-Data#quality-cost-exemptions).
 
 Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it; a material given as a tag counts there as the first item of the tag.
 
-The siege ladder is started from the crafted ladder base rather than a drawn blueprint. Its first stage is the base; each later stage adds one section, and the build may end after any of them. Its blueprint shows how; `starter`, `minStages` and `adds` are described in [Blueprint Data](https://github.com/mess1re/axiomata/wiki/Blueprint-Data#ending-a-build-early).
+The siege ladder has no blueprint: it is crafted to length; see [Siege Ladder](Siege-Ladder).
 
-A datapack can also add a blueprint of its own for a Siegeworks machine, such as a cheaper mantlet. Use the machine's `result` and section names from the table above. To appear at the drawing table, a new blueprint needs an outline; `"outline": "siegeworks:mantlet"` borrows the bundled drawing. Any item can be made the `starter` of such a blueprint instead, and then no drawing is needed.
+The onager's blueprint was `siegeworks:catapult` before beta.10. The bundled `onager.json` lists that id in `aliases`, so blueprints drawn and sites started before the rename still work. A datapack that overrode `catapult.json` must move to `onager.json`.
 
-Run `/reload` and check the server log. A broken file is reported with its pack and the field at fault, and the bundled blueprint is used instead. Files in the beta.6 format with lettered `key` ingredients still load.
+A datapack can also add a blueprint of its own for a Siegeworks machine, such as a cheaper mantlet. Use the machine's `result` and section names from the table above. To appear at the drawing table, a new blueprint needs an outline; `"outline": "siegeworks:mantlet"` borrows the bundled drawing.
+
+Run `/reload` and check the server log. A broken file is reported with its pack and the field at fault, and the bundled blueprint is used instead. Files in the older format with lettered `key` ingredients still load.
