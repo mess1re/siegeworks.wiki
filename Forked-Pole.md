@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="images/items/forked-pole.png" alt="Forked Pole" width="192">
+  <img src="images/items/forked-pole-detail.png" alt="Forked Pole" width="192">
 </p>
 
 The **Forked Pole** is a long-reaching weapon and a tool for pushing [siege ladders](Siege-Ladder) off a wall.
 
 ## Crafting
 
-Use one iron ingot and two sticks, arranged diagonally. The recipe produces one pole.
+Use one iron ingot, two iron nuggets and two sticks. The nuggets form the side prongs; the sticks go down the centre. The recipe produces one pole.
 
 <table>
-  <tr><td></td><td></td><td><img src="images/items/iron-ingot.png" alt="Iron Ingot" width="48" height="48"></td></tr>
-  <tr><td></td><td><img src="images/items/stick.png" alt="Stick" width="48" height="48"></td><td></td></tr>
-  <tr><td><img src="images/items/stick.png" alt="Stick" width="48" height="48"></td><td></td><td></td></tr>
+  <tr><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-ingot.png" alt="Iron Ingot" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td></tr>
+  <tr><td></td><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td></td></tr>
+  <tr><td></td><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td></td></tr>
 </table>
 
 ## Pushing a ladder

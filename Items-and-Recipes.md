@@ -4,7 +4,7 @@
 | ---: | --- | --- |
 | ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to make Jung-singijeons from So-singijeons. One recipe produces 4 Black Powder. |
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
-| ![Forked Pole](images/items/forked-pole.png) | **[Forked Pole](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks and one iron ingot. |
+| <img src="images/items/forked-pole.png" alt="Forked Pole" width="96"> | **[Forked Pole](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks, one iron ingot and two iron nuggets. |
 | ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. Rope comes from Axiomata; blueprints and recipes take any rope in `#c:ropes`. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
 | ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. |
@@ -45,7 +45,7 @@ These are the bundled recipes. Shaped layouts are shown below; a recipe viewer a
 | Wheel | 8 Planks + 1 Iron Ingot | 2 |
 | Barrel | 8 Iron Ingots | 1 |
 | Ramrod | 1 Log + 2 Sticks | 1 |
-| [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Sticks | 1 |
+| [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Iron Nuggets + 2 Sticks | 1 |
 | Clay Pot | 5 Bricks | 1 |
 | Siege Ladder base | 6 Logs + 3 Sticks | 1 |
 | Add a ladder section | 1 Existing Ladder + 6 Logs + 2 Sticks | 1 longer ladder |
@@ -62,7 +62,7 @@ Logs and planks accept their vanilla tags. Rope accepts `#c:ropes`. Rope's own r
 
 ### Construction-item recipes
 
-The [Forked Pole recipe](Forked-Pole#crafting) uses an iron ingot in the upper-right slot and sticks in the centre and lower-left slots.
+The [Forked Pole recipe](Forked-Pole#crafting) has a top row of Iron Nugget, Iron Ingot, Iron Nugget, with two sticks down the centre.
 
 | Rope | Wheel |
 | --- | --- |
