@@ -1,7 +1,7 @@
 ## Construction will not start
 
 - Hold a Siegeworks blueprint and an Axiomata construction hammer.
-- Aim at a block or at the deck of a finished structure, rather than empty space.
+- Aim at a block or at the solid surface of a finished machine or structure using Axiomata collision geometry, rather than empty space.
 - Clear enough ground and vertical space for the full machine preview.
 - Move entities and other constructions out of the preview volume.
 - Check the server's deployment limit for that engine.

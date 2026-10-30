@@ -9,7 +9,7 @@ Every machine blueprint defines an ordered set of named sections. The highlighte
 
 Sneak-right-click with the hammer to undo work. Unfinished work on the current section is cleared first and its materials are returned; repeated use takes finished sections down one by one and returns their materials. Undoing a construction with nothing built removes it; the blueprint used to start it is not returned.
 
-A blueprint can place its machine on the ground or on the deck of a ship or another structure, which then carries it while it is built and afterwards. Deployment items place finished machines on decks the same way.
+A blueprint can place its machine on the ground or on the solid surface of another machine or structure using Axiomata collision geometry. That support carries the machine while it is built and afterwards. Deployment items place finished machines on these surfaces the same way.
 
 The parts already built are solid: they can be walked on and climbed, and ropes appear once both of their ends stand. Only a player holding a construction hammer sees the sections still to come and the stage sign. Only the owner's side can build or take apart a site.
 

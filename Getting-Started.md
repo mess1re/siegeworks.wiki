@@ -12,7 +12,7 @@ The full drawing-table workflow is covered in the [Axiomata Blueprint Constructi
 4. Right-click that section with the construction hammer until it is complete.
 5. Repeat for every section of the machine.
 
-The preview marks the construction volume. A machine can also be placed on the deck of a ship or another structure, which carries it. Only a player holding the hammer sees the sections still to come. The machine becomes operable when its final section is complete. See [Construction and Maintenance](Construction-and-Maintenance) for cancellation, repair and dismantling.
+The preview marks the construction volume. A machine can also be placed on the solid surface of another machine or structure using Axiomata collision geometry, which carries it as it moves. Only a player holding the hammer sees the sections still to come. The machine becomes operable when its final section is complete. See [Construction and Maintenance](Construction-and-Maintenance) for cancellation, repair and dismantling.
 
 ## Operate it
 
