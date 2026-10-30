@@ -1,6 +1,6 @@
 ## Draw a blueprint
 
-Most Siegeworks machines begin as Axiomata blueprints. Use a drawing table to select a machine, trace its outline and take the completed blueprint. [Siege ladders](Siege-Ladder#building) start from a crafted base instead.
+Most Siegeworks machines begin as Axiomata blueprints. Use a drawing table to select a machine, trace its outline and take the completed blueprint. [Siege ladders](Siege-Ladder#crafting) are crafted to length instead.
 
 The full drawing-table workflow is covered in the [Axiomata Blueprint Construction guide](https://github.com/mess1re/axiomata/wiki/Blueprint-Construction). JEI or another recipe viewer displays the recipes for the drawing table, ink, hammer and Siegeworks materials.
 
@@ -12,7 +12,7 @@ The full drawing-table workflow is covered in the [Axiomata Blueprint Constructi
 4. Right-click that section with the construction hammer until it is complete.
 5. Repeat for every section of the machine.
 
-The preview marks the construction volume. The machine becomes operable when its final section is complete. See [Construction and Maintenance](Construction-and-Maintenance) for cancellation, repair and dismantling.
+The preview marks the construction volume. A machine can also be placed on the deck of a ship or another structure, which carries it. Only a player holding the hammer sees the sections still to come. The machine becomes operable when its final section is complete. See [Construction and Maintenance](Construction-and-Maintenance) for cancellation, repair and dismantling.
 
 ## Operate it
 

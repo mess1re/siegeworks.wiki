@@ -8,7 +8,9 @@
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
 | ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. |
 | ![Clay Pot](images/items/clay-pot.png) | **Clay Pot** | Filled by hand to make an Incendiary Pot. |
-| ![Siege Ladder](images/items/siege-ladder-spawner.png) | **Siege Ladder** | Crafted as a ladder base and built up with the construction hammer; see [Siege Ladder](Siege-Ladder). |
+| ![Siege Ladder](images/items/siege-ladder-spawner.png) | **Siege Ladder** | Crafted as a base and lengthened at the crafting table, up to four sections; see [Siege Ladder](Siege-Ladder). |
+
+**Forked Pole:** a long-reaching weapon used to [push siege ladders off walls](Siege-Ladder#pushing-a-ladder-off-a-wall). Craft it with an iron ingot in the upper-right slot and sticks in the centre and lower-left slots. The recipe produces one pole.
 
 ## Ammunition items
 
@@ -19,9 +21,9 @@
 | ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Kinetic block damage and shock damage. |
 | ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
 | ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Heavy solid shot; kinetic block damage and area damage. |
-| ![Stone](images/items/stone.png) | **Stone** | Mangonel, Trebuchet | 64 | Uses the projectile profile of its launcher. |
-| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Mangonel, Trebuchet | 2 | Produces 48–64 stone pellets. |
-| ![Incendiary Pot](images/items/fire-projectile.png) | **Incendiary Pot** | Mangonel, Trebuchet | 1 | A filled clay pot; bursts into fire once lit. See [Incendiary Pot](Ammunition-Guide#incendiary-pot). |
+| ![Stone](images/items/stone.png) | **Stone** | Onager, Trebuchet | 64 | Uses the projectile profile of its launcher. |
+| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Onager, Trebuchet | 2 | Produces 48–64 stone pellets. |
+| ![Incendiary Pot](images/items/fire-projectile.png) | **Incendiary Pot** | Onager, Trebuchet | 1 | A filled clay pot; bursts into fire once lit. See [Incendiary Pot](Ammunition-Guide#incendiary-pot). |
 | ![So-singijeon](images/items/singijeon.png) | **So-singijeon** | Hwacha | 64 | Small rocket; direct damage, embeds when stopped by a block. |
 | ![Jung-singijeon](images/items/explosive-singijeon.png) | **Jung-singijeon** | Hwacha | 64 | Larger rocket with a stronger motor and an explosive charge. |
 | ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 | Uses a 0.7 velocity multiplier and can be ignited. |
@@ -48,9 +50,11 @@ Cannon Balls, Giant Cannon Balls, Stone Grapeshot and pots can be placed in the 
 | --- | --- |
 | <img src="images/recipes/ramrod.png" alt="Ramrod recipe" width="360"> | <img src="images/recipes/clay-pot.png" alt="Clay Pot recipe" width="360"> |
 
-| Siege Ladder base |
-| --- |
-| <img src="images/recipes/siege-ladder.png" alt="Siege Ladder base recipe" width="360"> |
+| Siege Ladder base | Adding a section |
+| --- | --- |
+| <img src="images/recipes/siege-ladder.png" alt="Siege Ladder base recipe" width="360"> | <img src="images/recipes/siege-ladder-extension.png" alt="Siege Ladder section recipe" width="360"> |
+
+To add a section, craft the base pattern with the ladder in place of the bottom middle stick. A ladder takes up to four sections.
 
 ### Ammunition recipes
 

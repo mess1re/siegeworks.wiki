@@ -7,9 +7,12 @@ Right-click an available movable machine with an empty hand to take its operatin
 | Move forward or backward | `W` / `S` |
 | Steer | `A` / `D` |
 | Look around without changing aim | Hold **Free Look** (`Left Alt` by default) |
+| Sight along a culverin or serpentine barrel | Hold **Sight along the barrel** (`V` by default) |
 | Dismount | `Shift` |
 
 Camera direction controls the aim on weapons that can traverse or elevate. Free Look temporarily separates the camera from the machine.
+
+On the culverin and serpentine, barrel sighting moves the view over the breech so you can aim along the barrel while remaining at the gunner's position. Free Look and barrel sighting can each be set to toggle with a press instead of being held; see the client options in [Server Configuration](Server-Configuration#client-config). Keys can be rebound in Minecraft's controls.
 
 ## Towing
 
@@ -40,7 +43,7 @@ Artillery is loaded one stage at a time. Right-click with the item requested by 
 
 ## Tension
 
-The tower crossbow, arcballista, mangonel and trebuchet wind automatically after ammunition is loaded. When winding is complete, sneak-right-click the machine with an empty hand to cycle its tension from 20% to 110%. Tension multiplies launch speed, changing range and kinetic energy.
+The tower crossbow, arcballista, onager and trebuchet wind automatically after ammunition is loaded. When winding is complete, sneak-right-click the machine with an empty hand to cycle its tension from 20% to 110%. Tension multiplies launch speed, changing range and kinetic energy.
 
 ## Damage and teams
 
