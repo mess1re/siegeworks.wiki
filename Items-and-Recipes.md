@@ -4,7 +4,7 @@
 | ---: | --- | --- |
 | ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to make Jung-singijeons from So-singijeons. One recipe produces 4 Black Powder. |
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
-| <img src="images/items/forked-pole.png" alt="Forked Pole / Рогатина" width="96" height="96"> | **[Forked Pole / Рогатина](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks and one iron ingot. |
+| ![Forked Pole](images/items/forked-pole.png) | **[Forked Pole](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks and one iron ingot. |
 | ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. Rope comes from Axiomata; blueprints and recipes take any rope in `#c:ropes`. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
 | ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. |

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/items/forked-pole.png" alt="Forked Pole — Рогатина" width="192" height="192">
+  <img src="images/items/forked-pole.png" alt="Forked Pole" width="192">
 </p>
 
-The **Forked Pole** (Рогатина in Russian) is a long-reaching weapon and a tool for pushing [siege ladders](Siege-Ladder) off a wall.
+The **Forked Pole** is a long-reaching weapon and a tool for pushing [siege ladders](Siege-Ladder) off a wall.
 
 ## Crafting
 

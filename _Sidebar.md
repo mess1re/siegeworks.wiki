@@ -27,7 +27,7 @@
 
 **Equipment**
 
-- [Forked Pole / Рогатина](Forked-Pole)
+- [Forked Pole](Forked-Pole)
 
 **Compatibility**
 
