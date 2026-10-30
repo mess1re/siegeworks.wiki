@@ -1,6 +1,6 @@
 ## Villager Recruits
 
-[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. The integration is also enabled on NeoForge 1.21.1, but compatibility with unofficial Recruits ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
+[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. NeoForge 1.21.1 integration is built against the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader); compatibility with other unofficial ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
 
 The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
 
@@ -45,3 +45,11 @@ The maximum artillery fire-zone radius is controlled by the Siegeworks server co
 Select a fire zone on the RTS map to order artillery to cover an area. Open the map and enable RTS mode, then press `F1` to view its controls; outside the map, vanilla `F1` only hides the HUD. See the [RTS Command wiki](https://github.com/mess1re/recruitsrtscommand/wiki) for selection and map shortcuts.
 
 RTS Command is not required for firing at a single position through the Recruits command screen. It adds map selection and fire zones. RTS Command is available for Forge 1.20.1.
+
+## Better Combat
+
+The [Forked Pole](Forked-Pole) supplies weapon attributes inheriting from Better Combat's spear. Better Combat is optional; the pole can push ladders without it.
+
+## Ladder-pushing weapons
+
+Other weapons can push a ladder off a wall if they belong to `#siegeworks:ladder_pushers` or add enough entity reach to the player. The default extra-reach threshold is one block; see [Ladder pushing settings](Server-Configuration#ladder-pushing). A weapon's visual length alone does not make it eligible.

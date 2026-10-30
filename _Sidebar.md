@@ -25,6 +25,10 @@
 - [Siege Ladder](Siege-Ladder)
 - [Siege Tower](Siege-Tower)
 
+**Equipment**
+
+- [Forked Pole / Рогатина](Forked-Pole)
+
 **Compatibility**
 
 - [Integrations](Integrations)
