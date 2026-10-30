@@ -23,4 +23,5 @@ Once winding is complete, sneak-right-click with an empty hand to change tension
 | Tension | 20–110% |
 | Launch speed at 100% tension | 120 m/s |
 | Ammunition | Tower Crossbow Bolt |
+| Wax | 6 Honeycomb |
 | Data ID | `tower_crossbow` |

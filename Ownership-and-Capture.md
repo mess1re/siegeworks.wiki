@@ -14,7 +14,7 @@ Server operators with permission level 2 bypass these rules. Friendly-fire prote
 
 An enemy can take an engine left without its crew. Right-click it with an empty hand, without sneaking:
 
-- engines with a seat for a player, such as ballistas, cannons, the hwacha, the mangonel, the battering ram and the mantlet, are captured from that seat;
+- engines with a seat for a player, such as ballistas, cannons, the hwacha, the onager, the battering ram and the mantlet, are captured from that seat;
 - the siege tower is captured from the driver's position;
 - the trebuchet has no seat for a player, so the capturer stands within reach of its frame instead.
 

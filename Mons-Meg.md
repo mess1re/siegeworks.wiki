@@ -27,4 +27,5 @@ Mons Meg can be moved directly or by a draft mount.
 | Solid shot | Giant Cannon Ball |
 | Launch speed | 315 m/s |
 | Grapeshot capacity | 24 Iron Nuggets |
+| Wax | 16 Honeycomb |
 | Data ID | `mons_meg` |

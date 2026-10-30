@@ -30,4 +30,5 @@ The hwacha can be driven or towed. Its rack returns toward the travel position w
 | Capacity | 70 rockets |
 | Firing interval | 2 ticks per rocket |
 | Ammunition | So-singijeon, Jung-singijeon |
+| Wax | 8 Honeycomb |
 | Data ID | `hwacha` |

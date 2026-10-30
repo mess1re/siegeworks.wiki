@@ -18,6 +18,8 @@ Completing the flint-and-steel stage fires the gun immediately. A grapeshot load
 
 Mount the serpentine to aim with the camera and use the movement controls to drive it. It can also be towed.
 
+Hold `V` by default to sight along the barrel from over the breech. The key and hold/toggle preference can be changed; see [Direct control](Operating-Siege-Engines#direct-control).
+
 | Property | Value |
 | --- | ---: |
 | Durability | 85 |
@@ -27,4 +29,6 @@ Mount the serpentine to aim with the camera and use the movement controls to dri
 | Solid shot | Cannon Ball |
 | Launch speed | 330 m/s |
 | Grapeshot capacity | 16 Iron Nuggets |
+| Wax | 6 Honeycomb |
+| Bronze barrel | 16 Copper Ingots |
 | Data ID | `serpentine` |

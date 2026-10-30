@@ -17,7 +17,7 @@
 
 | Machine | Summary |
 | --- | --- |
-| [Mangonel](Mangonel) | Mobile stone thrower with three ammunition types. |
+| [Onager](Onager) | Mobile stone thrower with three ammunition types. |
 | [Trebuchet](Trebuchet) | Stationary stone thrower with three ammunition types. |
 | [Hwacha](Hwacha) | Mobile battery firing a sequential volley of up to 70 rockets. |
 
@@ -27,5 +27,5 @@
 | --- | --- |
 | [Battering Ram](Battering-Ram) | Crew-propelled or towed machine that damages structures. |
 | [Mantlet](Mantlet) | Movable shield with an adjustable shutter. |
-| [Siege Ladder](Siege-Ladder) | Climbing route built up from a crafted base, up to four sections, and carried by hand. |
+| [Siege Ladder](Siege-Ladder) | Climbing route crafted to length, up to four sections, and carried by hand. |
 | [Siege Tower](Siege-Tower) | Three-floor machine with 35 recruit seats and a drawbridge. |

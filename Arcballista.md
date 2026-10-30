@@ -22,4 +22,5 @@ Sneak-right-click with an empty hand after winding to change tension. While bein
 | Tension | 20–110% |
 | Launch speed at 100% tension | 140 m/s |
 | Ammunition | Short Tower Crossbow Bolt |
+| Wax | 8 Honeycomb |
 | Data ID | `arcballista` |

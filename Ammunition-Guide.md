@@ -59,7 +59,7 @@ The vanilla **Stone** item uses the payload profile of the machine that launches
 
 | Launcher | Launch speed at 100% tension | Mass | Diameter |
 | --- | ---: | ---: | ---: |
-| Mangonel | 30 m/s | 26 kg | 0.27 m |
+| Onager | 30 m/s | 26 kg | 0.27 m |
 | Trebuchet | 43 m/s | 136 kg | 0.46 m |
 
 Thrown stones damage blocks and nearby entities through impact, without an explosive charge. The trebuchet throws a much heavier stone.
@@ -68,7 +68,7 @@ Thrown stones damage blocks and nearby entities through impact, without an explo
 
 ![Stone Grapeshot](images/items/grapeshot.png)
 
-One Stone Grapeshot produces **48–64 stone pellets** at release. The mangonel uses a 10° spread and the trebuchet an 8° spread. Each pellet has a mass of 0.15 kg and a diameter of 0.05 m. Stone Grapeshot stacks to 2.
+One Stone Grapeshot produces **48–64 stone pellets** at release. The onager uses a 10° spread and the trebuchet an 8° spread. Each pellet has a mass of 0.15 kg and a diameter of 0.05 m. Stone Grapeshot stacks to 2.
 
 ### Incendiary Pot
 
@@ -90,13 +90,13 @@ An incendiary pot starts as a **Clay Pot**, crafted from five bricks; see [Items
 
 Fire radius sets the reach of the burst. Creatures within it burn if they are not fully shielded by blocks. Fire chance is the probability of placing fire near the centre; it decreases towards the edge. Gunpowder adds an explosion. The item tooltip lists the contents.
 
-Right-click a sealed pot with flint and steel to light its 7-second fuse. A lit pot bursts on impact or when its fuse expires, including while placed, loaded in a stone thrower or in flight. An unlit thrown pot only shatters on impact.
+Right-click a sealed pot with flint and steel to light its 10-second fuse. A lit pot bursts on impact or when its fuse expires, including while placed, loaded in a stone thrower or in flight. An unlit thrown pot only shatters on impact.
 
 **In a stone thrower.** Load a sealed pot. Once the arm is wound, right-click the machine with flint and steel, then fire before the fuse expires; a lit pot left in the cup or sling bursts there. A Recruits crew lights its own pots before throwing. An unsealed pot can be loaded, but it just shatters on impact.
 
 **Placed pots** drop whole with their contents when broken by hand or with Silk Touch. Pot-breaking tools and projectiles shatter them into five bricks and their contents. A pot with a complete base filling can also burst when caught by fire, hit by a burning projectile or reached by an explosion, even without a wick. Nearby filled pots can trigger each other.
 
-The mangonel's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Pots do not stack. Incendiary Projectiles from earlier versions hold three charcoal, three honeycomb and a wick.
+The onager's pot has a mass of 10 kg; the trebuchet's has a mass of 30 kg. Neither uses the stone payload's kinetic block-fracturing impact. Pots do not stack.
 
 Server owners can change the ingredients and their effects with a datapack; see [Incendiary pots](Data-Pack-Reference#incendiary-pots). The fuse length is `[rules.incendiary].fuseTicks` in the [server config](Server-Configuration).
 
