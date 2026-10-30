@@ -2,7 +2,7 @@
   <img src="images/engines/mantlet.png" alt="Mantlet" width="560">
 </p>
 
-The mantlet is a movable shield. It intercepts attacks between nearby attackers and living targets, reducing projectile, siege-projectile and explosion damage. Intercepted damage is applied to the mantlet.
+The mantlet is a movable shield. It intercepts projectiles and explosions between their source and nearby living targets, reducing the damage those targets take. Each intercepted hit also wears down the mantlet.
 
 ## Control
 
@@ -25,6 +25,9 @@ Mount with an empty-hand right-click, then use the movement controls.
 | Protected-target range | 8 blocks |
 | Projectile damage passed through | 8% |
 | Siege-projectile and explosion damage passed through | 45% |
+| Wear per ordinary projectile | 0.65 durability |
+| Wear per siege projectile | 8 durability |
+| Wear per explosion | 32% of incoming damage, limited to 5–22 durability |
 | Shutter travel | 75° |
 | Opening / closing time | 4 / 3 seconds |
 | Maximum terrain tilt | 75° |

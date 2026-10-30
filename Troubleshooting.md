@@ -50,7 +50,7 @@ Check `[rules.terrain].blockDamage` in the active world's server config. `NEVER`
 
 ## Recruits do not operate a machine
 
-Use a supported Villager Recruits version on Forge 1.20.1. Assign an engineer as operator, provide the machine's ammunition and loading tools, and check access to any assigned supply container. Regular recruits fill pushing or passenger positions, not every operator position.
+Use a supported Villager Recruits build for the loader: Forge 1.20.1 or the NeoForge 1.21.1 multiloader port described in [Integrations](Integrations#villager-recruits). Assign an engineer as operator, provide the machine's ammunition and loading tools, and check access to any assigned supply container. Regular recruits fill pushing or passenger positions, not every operator position.
 
 The **Siege Commands** category shows machine types operated by the selected groups. Look at a particular machine for target-specific commands such as assigning a crew or supply point. Area fire orders are issued through [Recruits RTS Command](Integrations#recruits-rts-command).
 
@@ -67,6 +67,10 @@ It has weathered: a machine left under the open sky fades after 20 in-game days,
 - Weathered wood does not take wax: repair the machine first.
 - Only the culverin, serpentine, Mons Meg, tower crossbow, arcballista and hwacha can be waxed, and only the culverin and serpentine take copper.
 - A machine already waxed, or already bronze, takes no more.
+
+## The forked pole will not push a ladder
+
+Stand on the wall side near the ladder's top and aim at its upper end. Hold use continuously; releasing early interrupts the push. From the ground near the foot, the pole does not push it off the wall. For another weapon, check its entity-reach bonus or membership in `#siegeworks:ladder_pushers`; see [Forked Pole](Forked-Pole).
 
 ## A datapack stopped working after updating
 

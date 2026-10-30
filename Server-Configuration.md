@@ -126,7 +126,7 @@ See [Ownership and Capture](Ownership-and-Capture) for how these rules play out.
 | `captureSecondsPerDismantleHit` | 0.5 | Capture time per hammer strike needed to dismantle the engine. |
 | `minimumCaptureSeconds` | 8 | Shortest capture time. |
 | `maximumCaptureSeconds` | 45 | Longest capture time. |
-| `abandonAfterDays` | 14 | Days without the owner or their team online before an engine loses its owner. `0` keeps ownership forever. |
+| `abandonAfterDays` | 14 | Real-world days without the owner or their team online before an engine loses its owner. `0` keeps ownership forever. |
 
 ## Ladder pushing
 
@@ -139,6 +139,19 @@ Section: `[rules.ladderPushing]` in `siegeworks-server.toml`.
 | `per45Degrees` | 1.0 | Added fraction of base time per 45 degrees of lean from vertical. |
 | `minReachBonus` | 1.0 | Extra weapon reach, in blocks over a bare hand, needed to push ladders. Tagged items always work; `0` permits only the tag. |
 | `liftBlocks` | 1.0 | Distance the ladder's top eases away from the wall while bracing. Releasing early lets it fall back. |
+
+## Collision, debris and integration limits
+
+These settings remain in `siegeworks-server.toml`.
+
+| Section | Key | Default | Meaning |
+| --- | --- | ---: | --- |
+| `[movement]` | `geometryTerrainCollision` | true | Check a moving machine's model geometry against terrain. `false` restores bounding-box movement. |
+| `[performance.blockDebris]` | `enableFlyingBlockDebris` | true | Create physical flying block debris when impacts destroy blocks. |
+| `[performance.blockDebris]` | `maxFlyingBlockDebrisPerTick` | 32 | Shared world-wide debris creation limit per tick. `0` disables it. |
+| `[integrations.recruits]` | `maxFireZoneRadius` | 64 | Maximum radius, in blocks, of an artillery zone selected on the Recruits map. |
+
+Debris settings change the debris entities, while block destruction and combat calculations continue to use their own settings.
 
 ## Client config
 

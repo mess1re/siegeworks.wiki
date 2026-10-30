@@ -23,7 +23,7 @@ Installed leather coverings on a siege tower become part of its repair cost.
 
 ## Fire
 
-Wooden machines keep burning until rain, water or a bucket of water puts the fire out: right-click a burning machine with a water bucket. A burning machine loses 1.5% of its durability each second; cannon carriages burn at half that. The rate is the engine profile's `burnRate`; see [Data Pack Reference](Data-Pack-Reference#engine-profiles).
+Wooden machines keep burning until rain, water or a bucket of water puts the fire out: right-click a burning machine with a water bucket. A burning machine loses 1.5% of its durability each second; cannon carriages burn at half that. Waxed machines use the same burning rules. A siege tower with a completed leather covering is fireproof. The rate is the engine profile's `burnRate`; see [Data Pack Reference](Data-Pack-Reference#engine-profiles).
 
 ## Weathering and wax
 
@@ -59,7 +59,7 @@ Open maintenance, choose **Dismantle**, then strike the empty machine with the c
 
 - All passengers and draft mounts must leave first.
 - Every accepted hit damages the hammer.
-- The returned materials depend on the machine's remaining durability and are lower than the original construction cost. A group of items comes back as oak: oak logs for any logs, oak planks for any planks.
+- The returned materials depend on the machine's remaining durability and are lower than the original construction cost. Bundled blueprints return oak logs and planks for their wood tags; custom blueprints can choose return items through their `returns` map.
 - Dismantling can be cancelled from the maintenance screen before completion.
 
 Siege tower coverings can instead be removed with shears to recover the exact leather used. The upper covering is removed before the lower one.

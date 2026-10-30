@@ -115,6 +115,8 @@ Most profile IDs match projectile entity IDs. Alternate payloads share an entity
 
 These are profile IDs, not inventory item IDs. So-singijeon items use `siegeworks:so_singijeon`; Jung-singijeon items use `siegeworks:jung_singijeon`.
 
+The Tower Crossbow Bolt item is `siegeworks:tower_crossbow_bolt`; the Short Tower Crossbow Bolt item is `siegeworks:arcballista_bolt`.
+
 Projectile profiles are sent to clients when they join and after a successful reload. Clients do not need a separate copy of the server's datapack to use its flight profiles.
 
 ## Block materials
@@ -246,12 +248,41 @@ Keep every stage and its `section` name. Sections are parts of the machine's mod
 
 Siegeworks adds wheels and gun barrels to `axiomata:quality_cost_exempt`, so drawing quality does not increase their counts. To exempt other components, extend the [Axiomata item tag](https://github.com/mess1re/axiomata/wiki/Blueprint-Data#quality-cost-exemptions).
 
-Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it; a material given as a tag counts there as the first item of the tag.
-
-The siege ladder has no blueprint: it is crafted to length; see [Siege Ladder](Siege-Ladder).
+Materials and `hits` may change freely. Repair and dismantling costs follow the blueprint, so they change with it. Repair accepts any matching item for a tag. The blueprint's `returns` map selects the concrete item returned for a material tag, such as `"#minecraft:logs": "minecraft:oak_log"`; without a selected return, the first matching item is used.
 
 The onager's blueprint was `siegeworks:catapult` before beta.10. The bundled `onager.json` lists that id in `aliases`, so blueprints drawn and sites started before the rename still work. A datapack that overrode `catapult.json` must move to `onager.json`.
 
 A datapack can also add a blueprint of its own for a Siegeworks machine, such as a cheaper mantlet. Use the machine's `result` and section names from the table above. To appear at the drawing table, a new blueprint needs an outline; `"outline": "siegeworks:mantlet"` borrows the bundled drawing.
 
 Run `/reload` and check the server log. A broken file is reported with its pack and the field at fault, and the bundled blueprint is used instead. Files in the older format with lettered `key` ingredients still load.
+
+## Tool tags
+
+To extend `#siegeworks:ladder_pushers`, use `data/siegeworks/tags/items/ladder_pushers.json` on Forge 1.20.1, or `data/siegeworks/tags/item/ladder_pushers.json` on NeoForge 1.21.1:
+
+```json
+{
+  "replace": false,
+  "values": ["othermod:polearm"]
+}
+```
+
+Tagged tools do not need an entity-reach bonus. Untagged weapons use the threshold in [Ladder pushing settings](Server-Configuration#ladder-pushing). See [Forked Pole](Forked-Pole) for the interaction.
+
+## Variable-length ladders
+
+The siege ladder has no blueprint: it is crafted to length; see [Siege Ladder](Siege-Ladder).
+
+## Vanilla datapack paths
+
+Siegeworks' profile and blueprint directories above are the same on both versions. Minecraft's own recipe, tag and loot directories differ:
+
+| Data | Forge 1.20.1 | NeoForge 1.21.1 |
+| --- | --- | --- |
+| Recipes | `data/<namespace>/recipes/` | `data/<namespace>/recipe/` |
+| Item tags | `data/<namespace>/tags/items/` | `data/<namespace>/tags/item/` |
+| Block tags | `data/<namespace>/tags/blocks/` | `data/<namespace>/tags/block/` |
+| Entity-type tags | `data/<namespace>/tags/entity_types/` | `data/<namespace>/tags/entity_type/` |
+| Loot tables | `data/<namespace>/loot_tables/` | `data/<namespace>/loot_table/` |
+
+A shaped crafting recipe's result uses `"item"` in 1.20.1 and `"id"` in 1.21.1. Copy a recipe from the matching loader's released jar when writing a datapack.

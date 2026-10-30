@@ -27,7 +27,7 @@ Many wheeled machines can attach a compatible draft mount for towing.
 3. Right-click the machine with the lead to hitch it.
 4. Right-click the machine again to mount the attached animal, then use the movement controls.
 
-Right-click with a lead to detach the mount and return the lead to your hand. Shears detach it and drop the lead beside the machine. A machine whose configured towing speed or turn rate is zero can still be hitched. It remains stationary while hitched.
+Right-click with a lead to detach the mount and return the lead to your hand. Shears detach it and drop the lead beside the machine. A machine can still be hitched if a movement setting is zero: a zero towing speed prevents travel, while a zero towing turn rate prevents steering.
 
 By default, the machine and its draft mounts follow terrain height and collide with blocks while towing. Keep enough space for the frame and the harnessed animal, not just the wheels.
 

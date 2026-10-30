@@ -33,6 +33,6 @@ A captured engine belongs to the capturer, or to the player commanding a capturi
 
 ## Abandoned engines
 
-When neither the owner nor anyone on their team has been online for 14 days, the engine loses its owner and belongs to the next player who uses it.
+When neither the owner nor anyone on their team has been online for 14 real-world days, the engine loses its owner and belongs to the next player who uses it. This is elapsed calendar time, separate from the in-game days used for weathering.
 
 All of these rules can be changed or disabled; see [Server Configuration](Server-Configuration#ownership-and-capture).
