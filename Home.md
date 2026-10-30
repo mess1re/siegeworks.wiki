@@ -10,7 +10,7 @@ The mod includes bolt throwers, field guns, stone throwers, a hwacha, battering 
 
 ## Requirements
 
-This wiki describes the upcoming Siegeworks 0.1.0-beta.10.
+This wiki describes Siegeworks 0.1.0-beta.10.
 
 - [Axiomata](https://github.com/mess1re/axiomata), version 0.1.0-beta.9 or newer, provides blueprints, staged construction, model-based collision and ballistics.
 - [GeckoLib](https://modrinth.com/mod/geckolib) provides animated models.
