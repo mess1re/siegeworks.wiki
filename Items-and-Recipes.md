@@ -62,7 +62,7 @@ Logs and planks accept their vanilla tags. Rope accepts `#c:ropes`. Rope's own r
 
 ### Construction-item recipes
 
-The [Forked Pole recipe](Forked-Pole#crafting) has a top row of Iron Nugget, Iron Ingot, Iron Nugget, with two sticks down the centre.
+The [Forked Pole recipe](Forked-Pole#crafting) has an Iron Ingot in the upper-right slot, sticks in the centre and lower-left slots, and Iron Nuggets immediately left of and below the ingot.
 
 | Rope | Wheel |
 | --- | --- |

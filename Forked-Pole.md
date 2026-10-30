@@ -6,12 +6,12 @@ The **Forked Pole** is a long-reaching weapon and a tool for pushing [siege ladd
 
 ## Crafting
 
-Use one iron ingot, two iron nuggets and two sticks. The nuggets form the side prongs; the sticks go down the centre. The recipe produces one pole.
+Use one iron ingot, two iron nuggets and two sticks. Place the ingot in the upper-right corner, the sticks in the centre and lower-left slots, and the nuggets immediately left of and below the ingot. The recipe produces one pole.
 
 <table>
-  <tr><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-ingot.png" alt="Iron Ingot" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td></tr>
-  <tr><td></td><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td></td></tr>
-  <tr><td></td><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td></td></tr>
+  <tr><td></td><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-ingot.png" alt="Iron Ingot" width="48" height="48"></td></tr>
+  <tr><td></td><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td><img src="images/recipes/forked-pole/iron-nugget.png" alt="Iron Nugget" width="48" height="48"></td></tr>
+  <tr><td><img src="images/recipes/forked-pole/stick.png" alt="Stick" width="48" height="48"></td><td></td><td></td></tr>
 </table>
 
 ## Pushing a ladder
