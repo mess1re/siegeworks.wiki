@@ -65,7 +65,7 @@ Cannon balls, Stone Grapeshot and pots can be placed in the world. Up to four ma
 
 ### Casting Table
 
-![Casting Table recipe](images/recipes/casting-table.png?v=0f260c66c887)
+![Casting Table recipe](images/recipes/casting-table.png?v=8d8250519323)
 
 1 Iron Block, 3 Planks and 2 Logs. See [Casting Table](Casting-Table) for casting costs and batch sizes.
 
@@ -101,19 +101,76 @@ Both patterns place iron at the upper right, the Stick in the centre and the Fea
 
 ### Construction materials and other ammunition
 
-| Result | Ingredients per craft | Output | Layout |
-| --- | --- | ---: | --- |
-| Black Powder | 1 Gunpowder + 2 Charcoal | 4 | [Recipe](images/recipes/black-powder.png) |
-| Wheel | 8 Planks + 1 Iron Ingot | 2 | [Recipe](images/recipes/wheel.png) |
-| Barrel | 8 Iron Ingots | 1 | [Recipe](images/recipes/barrel.png) |
-| Ramrod | 1 Log + 2 Sticks | 1 | [Recipe](images/recipes/ramrod.png) |
-| [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Iron Nuggets + 2 Sticks | 1 | [Recipe](Forked-Pole#crafting) |
-| Clay Pot | 5 Bricks | 1 | [Recipe](images/recipes/clay-pot.png) |
-| Siege Ladder base | 6 Logs + 3 Sticks | 1 | [Recipe](images/recipes/siege-ladder.png) |
-| Add a ladder section | 1 Existing Ladder + 6 Logs + 2 Sticks | 1 longer ladder | [Recipe](images/recipes/siege-ladder-extension.png) |
-| Stone Grapeshot | 1 Cobblestone + 4 Rope | 1 | [Recipe](images/recipes/grapeshot.png) |
-| So-singijeon | 1 Paper + 1 Stick + 1 Iron Nugget + 1 Gunpowder | 4 | [Recipe](images/recipes/singijeon.png) |
-| Jung-singijeon | 4 So-singijeons + 2 Black Powder | 4 | [Recipe](images/recipes/explosive-singijeon.png) |
-| Fire Arrow | 1 Honeycomb + 1 Charcoal + 1 Rope + 1 Stick | 4 | [Recipe](images/recipes/fire-arrow.png) |
+#### Black Powder
+
+1 Gunpowder + 2 Charcoal → 4 Black Powder. Shapeless.
+
+![Black Powder recipe](images/recipes/black-powder.png)
+
+#### Wheel
+
+8 Planks + 1 Iron Ingot → 2 Wheels.
+
+![Wheel recipe](images/recipes/wheel.png)
+
+#### Barrel
+
+8 Iron Ingots → 1 Barrel.
+
+![Barrel recipe](images/recipes/barrel.png)
+
+#### Ramrod
+
+1 Log + 2 Sticks → 1 Ramrod.
+
+![Ramrod recipe](images/recipes/ramrod.png)
+
+#### Forked Pole
+
+1 Iron Ingot + 2 Iron Nuggets + 2 Sticks → 1 [Forked Pole](Forked-Pole).
+
+![Forked Pole recipe](images/recipes/forked-pole.png)
+
+#### Clay Pot
+
+5 Bricks → 1 Clay Pot. Fill it by hand to make an [Incendiary Pot](Ammunition-Guide#incendiary-pot).
+
+![Clay Pot recipe](images/recipes/clay-pot.png)
+
+#### Siege Ladder
+
+6 Logs + 3 Sticks → 1 [Siege Ladder](Siege-Ladder).
+
+![Siege Ladder recipe](images/recipes/siege-ladder.png)
+
+#### Add a ladder section
+
+1 Existing Ladder + 6 Logs + 2 Sticks → 1 longer ladder. The existing ladder goes in the bottom centre slot.
+
+![Siege Ladder extension recipe](images/recipes/siege-ladder-extension.png)
+
+#### Stone Grapeshot
+
+1 Cobblestone + 4 Rope → 1 Stone Grapeshot.
+
+![Stone Grapeshot recipe](images/recipes/grapeshot.png)
+
+#### So-singijeon
+
+1 Paper + 1 Stick + 1 Iron Nugget + 1 Gunpowder → 4 So-singijeons. Shapeless.
+
+![So-singijeon recipe](images/recipes/singijeon.png)
+
+#### Jung-singijeon
+
+4 So-singijeons + 2 Black Powder → 4 Jung-singijeons. Shapeless.
+
+![Jung-singijeon recipe](images/recipes/explosive-singijeon.png)
+
+#### Fire Arrow
+
+1 Honeycomb + 1 Charcoal + 1 Rope + 1 Stick → 4 Fire Arrows.
+
+![Fire Arrow recipe](images/recipes/fire-arrow.png)
 
 Logs and planks accept their vanilla tags; Rope accepts `#c:ropes`. Oak in a recipe image represents the corresponding tag. A recipe viewer shows the alternatives available in the installed version. Rope's recipe is documented in [Axiomata](https://github.com/mess1re/axiomata/wiki/Items-and-Recipes). Incendiary Pots are filled by hand rather than crafted in a grid.
