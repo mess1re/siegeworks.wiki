@@ -56,7 +56,7 @@ The [Forked Pole](Forked-Pole) supplies weapon attributes inheriting from Better
 
 The Forked Pole has an Epic Fight weapon capability. The hand cannon and arquebus have dedicated Epic Fight carry, aim, loading and firing animations using its player skeleton. Their loading materials and firing controls are the same as without Epic Fight.
 
-Siege ladders retain their climbing and carrying poses while Epic Fight is active. This integration does not supply a new set of operator poses for every siege machine.
+Siege ladders retain their climbing and carrying poses while Epic Fight is active.
 
 ## Hybrid servers
 
