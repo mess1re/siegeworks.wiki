@@ -2,11 +2,11 @@ The **Hand Cannon** and **Arquebus** are muzzle-loading weapons. Both use Black 
 
 ### Hand Cannon
 
-![Hand Cannon](images/equipment/hand-cannon.png)
+![Hand Cannon](images/equipment/hand-cannon.png?v=6179575ed4e8)
 
 ### Arquebus
 
-![Arquebus](images/equipment/arquebus.png)
+![Arquebus](images/equipment/arquebus.png?v=67c256d12e26)
 
 ## Making a firearm
 

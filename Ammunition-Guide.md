@@ -26,7 +26,7 @@ Both can penetrate living targets. A bolt stopped by a surviving target stays at
 
 | | Iron Cannon Ball | Stone Cannon Ball | Giant Stone Cannon Ball |
 | --- | --- | --- | --- |
-| Item | ![Iron Cannon Ball](images/items/cannon-ball.png?v=61e6feab1f53) | ![Stone Cannon Ball](images/items/stone-cannon-ball.png?v=d8b4200a4ef0) | ![Giant Stone Cannon Ball](images/items/giant-cannon-ball.png?v=d8b4200a4ef0) |
+| Item | ![Iron Cannon Ball](images/items/cannon-ball.png?v=baeff495138e) | ![Stone Cannon Ball](images/items/stone-cannon-ball.png?v=9af2d6d68f28) | ![Giant Stone Cannon Ball](images/items/giant-cannon-ball.png?v=9af2d6d68f28) |
 | Launcher | Culverin, Serpentine | Culverin, Serpentine | Mons Meg |
 | Calibre | 120 mm for field guns | 120 mm | 490 mm |
 | Stack size | 8 at 120 mm | 8 | 2 |

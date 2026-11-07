@@ -6,8 +6,8 @@ Siegeworks items are grouped below by their use. See [Getting Started](Getting-S
 
 | | Weapon | Ammunition | Durability |
 | --- | --- | --- | ---: |
-| ![Hand Cannon](images/items/hand-cannon.png?v=49bc4aeb188d) | **[Hand Cannon](Handheld-Firearms)** | 20 mm iron ball | 160 |
-| ![Arquebus](images/items/arquebus.png?v=6391456f7ef1) | **[Arquebus](Handheld-Firearms)** | 15 mm iron ball | 128 |
+| ![Hand Cannon](images/items/hand-cannon.png?v=3ef6b11686fd) | **[Hand Cannon](Handheld-Firearms)** | 20 mm iron ball | 160 |
+| ![Arquebus](images/items/arquebus.png?v=6a61514feacc) | **[Arquebus](Handheld-Firearms)** | 15 mm iron ball | 128 |
 
 Draw the corresponding blueprint at the drawing table, then use it to open item assembly. The [firearms guide](Handheld-Firearms) covers materials, loading, the match and firing controls.
 
@@ -16,7 +16,7 @@ Draw the corresponding blueprint at the drawing table, then use it to open item 
 | | Tool | Use |
 | --- | --- | --- |
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Field guns: seat powder, then seat the projectile. 256 durability; one point per completed stage. |
-| ![Firearm Ramrod](images/items/firearm-ramrod.png?v=8cddfede6d01) | **Firearm Ramrod** | Hand cannon and arquebus: seat the ball after pouring powder. 256 durability; one point per completed stage. |
+| ![Firearm Ramrod](images/items/firearm-ramrod.png?v=04eb7dc75b08) | **Firearm Ramrod** | Hand cannon and arquebus: seat the ball after pouring powder. 256 durability; one point per completed stage. |
 | <img src="images/items/forked-pole.png" alt="Forked Pole" width="96"> | **[Forked Pole](Forked-Pole)** | Polearm and ladder-pushing tool. A completed push costs one durability. |
 | ![Siege Ladder](images/items/siege-ladder-spawner.png) | **[Siege Ladder](Siege-Ladder)** | Crafted to length and carried to the wall; up to four added sections. |
 
@@ -24,7 +24,7 @@ Draw the corresponding blueprint at the drawing table, then use it to open item 
 
 | | Item | Use |
 | --- | --- | --- |
-| ![Casting Table](images/items/casting-table.png?v=465db956bc7d) | **[Casting Table](Casting-Table)** | Makes iron round shot in selected calibres from 5 to 490 mm. |
+| ![Casting Table](images/items/casting-table.png?v=6b3f7ffa98dd) | **[Casting Table](Casting-Table)** | Makes iron round shot in selected calibres from 5 to 490 mm. |
 | ![Siege Engineer's Manual](images/items/siege-manual.png) | **[Siege Engineer's Manual](Siege-Manual)** | In-game reference with recipes, model illustrations and controls. |
 
 The drawing table, ink and construction hammer come from [Axiomata](https://github.com/mess1re/axiomata/wiki/Items-and-Recipes).
@@ -46,9 +46,9 @@ The drawing table, ink and construction hammer come from [Axiomata](https://gith
 | --- | --- | --- | ---: |
 | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 |
 | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 |
-| ![Cannon Ball](images/items/cannon-ball.png?v=61e6feab1f53) | **Cannon Ball** (iron) | Hand Cannon: 20 mm; Arquebus: 15 mm; Culverin and Serpentine: 120 mm | 2–16 by calibre |
-| ![Stone Cannon Ball](images/items/stone-cannon-ball.png?v=d8b4200a4ef0) | **Stone Cannon Ball** | Culverin, Serpentine | 8 |
-| ![Giant Cannon Ball](images/items/giant-cannon-ball.png?v=d8b4200a4ef0) | **Giant Cannon Ball** (stone) | Mons Meg | 2 |
+| ![Cannon Ball](images/items/cannon-ball.png?v=baeff495138e) | **Cannon Ball** (iron) | Hand Cannon: 20 mm; Arquebus: 15 mm; Culverin and Serpentine: 120 mm | 2–16 by calibre |
+| ![Stone Cannon Ball](images/items/stone-cannon-ball.png?v=9af2d6d68f28) | **Stone Cannon Ball** | Culverin, Serpentine | 8 |
+| ![Giant Cannon Ball](images/items/giant-cannon-ball.png?v=9af2d6d68f28) | **Giant Cannon Ball** (stone) | Mons Meg | 2 |
 | ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Field-gun grapeshot | 64 |
 | ![Stone](images/items/stone.png) | **[Stone blocks](Ammunition-Guide#stone)** | Onager, Trebuchet | 64 |
 | ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Onager, Trebuchet | 2 |
@@ -65,13 +65,13 @@ Cannon balls, Stone Grapeshot and pots can be placed in the world. Up to four ma
 
 ### Casting Table
 
-![Casting Table recipe](images/recipes/casting-table.png?v=8d8250519323)
+![Casting Table recipe](images/recipes/casting-table.png?v=9532f4d8f9bb)
 
 1 Iron Block, 3 Planks and 2 Logs. See [Casting Table](Casting-Table) for casting costs and batch sizes.
 
 ### Firearm Ramrod
 
-![Firearm Ramrod recipe](images/recipes/firearm-ramrod.png?v=737c74376f70)
+![Firearm Ramrod recipe](images/recipes/firearm-ramrod.png?v=0513ae845bbb)
 
 2 Sticks and 1 Iron Nugget, on a diagonal. This is the small tool for handheld firearms.
 
