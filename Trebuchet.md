@@ -7,7 +7,7 @@ The trebuchet is a stationary stone thrower for Stone, Incendiary Pots and Stone
 ## Operation
 
 1. Before loading, right-click with an empty hand to turn the trebuchet toward you. Each use adjusts it by up to 10 degrees.
-2. Load **Stone**, an **Incendiary Pot** or **Stone Grapeshot**.
+2. Load **Stone** or another [supported stone block](Ammunition-Guide#stone), an **Incendiary Pot** or **Stone Grapeshot**.
 3. Wait for winding to complete.
 4. Optionally sneak-right-click with an empty hand to change tension.
 5. For an Incendiary Pot, right-click the machine with flint and steel to light the fuse.

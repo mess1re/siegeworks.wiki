@@ -1,118 +1,119 @@
-## Equipment and construction parts
+Siegeworks items are grouped below by their use. See [Getting Started](Getting-Started) for construction and [Ammunition Guide](Ammunition-Guide) for loading compatibility and projectile properties.
 
-| | Item | Details |
-| ---: | --- | --- |
-| ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to make Jung-singijeons from So-singijeons. One recipe produces 4 Black Powder. |
-| ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
-| | **Firearm Ramrod** | Reusable tool for the hand cannon and arquebus, with 256 durability. The large field-gun Ramrod is a different tool. |
-| | **[Hand Cannon and Arquebus](Handheld-Firearms)** | Handheld muzzle-loading weapons, assembled using drawn blueprints. |
-| <img src="images/items/firearm-lock.png" alt="Firearm Lock" width="48"> | **Firearm Lock** | Arquebus assembly component. |
-| | **[Casting Table](Casting-Table)** | Makes iron balls in calibres from 5 to 490 mm. |
-| <img src="images/items/siege-manual.png" alt="Siege Engineer's Manual" width="48"> | **[Siege Engineer's Manual](Siege-Manual)** | In-game guide with recipes, illustrations and controls. |
-| <img src="images/items/forked-pole.png" alt="Forked Pole" width="96"> | **[Forked Pole](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks, one iron ingot and two iron nuggets. |
-| ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. Rope comes from Axiomata; blueprints and recipes take any rope in `#c:ropes`. |
+[Firearms](#handheld-firearms) · [Tools](#tools) · [Workstations and guide](#workstations-and-guide) · [Components](#components) · [Ammunition](#ammunition) · [Recipes](#recipes)
+
+## Handheld firearms
+
+| | Weapon | Ammunition | Durability |
+| --- | --- | --- | ---: |
+| ![Hand Cannon](images/items/hand-cannon.png) | **[Hand Cannon](Handheld-Firearms)** | 20 mm iron ball | 160 |
+| ![Arquebus](images/items/arquebus.png) | **[Arquebus](Handheld-Firearms)** | 15 mm iron ball | 128 |
+
+Draw the corresponding blueprint at the drawing table, then use it to open item assembly. The [firearms guide](Handheld-Firearms) covers materials, loading, the match and firing controls.
+
+## Tools
+
+| | Tool | Use |
+| --- | --- | --- |
+| ![Ramrod](images/items/ramrod.png) | **Ramrod** | Field guns: seat powder, then seat the projectile. 256 durability; one point per completed stage. |
+| ![Firearm Ramrod](images/items/firearm-ramrod.png) | **Firearm Ramrod** | Hand cannon and arquebus: seat the ball after pouring powder. 256 durability; one point per completed stage. |
+| <img src="images/items/forked-pole.png" alt="Forked Pole" width="96"> | **[Forked Pole](Forked-Pole)** | Polearm and ladder-pushing tool. A completed push costs one durability. |
+| ![Siege Ladder](images/items/siege-ladder-spawner.png) | **[Siege Ladder](Siege-Ladder)** | Crafted to length and carried to the wall; up to four added sections. |
+
+## Workstations and guide
+
+| | Item | Use |
+| --- | --- | --- |
+| ![Casting Table](images/items/casting-table.png) | **[Casting Table](Casting-Table)** | Makes iron round shot in selected calibres from 5 to 490 mm. |
+| ![Siege Engineer's Manual](images/items/siege-manual.png) | **[Siege Engineer's Manual](Siege-Manual)** | In-game reference with recipes, model illustrations and controls. |
+
+The drawing table, ink and construction hammer come from [Axiomata](https://github.com/mess1re/axiomata/wiki/Items-and-Recipes).
+
+## Components
+
+| | Item | Use |
+| --- | --- | --- |
+| ![Black Powder](images/items/black-powder.png) | **Black Powder** | Propellant: 1 for a handheld firearm, 5 for the culverin, 7 for the serpentine and 20 for Mons Meg. Also used in Jung-singijeons. |
+| ![Firearm Lock](images/items/firearm-lock.png) | **Firearm Lock** | Arquebus assembly component. |
+| ![Barrel](images/items/barrel.png) | **Barrel** | Firearm and cannon construction component. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
-| ![Barrel](images/items/barrel.png) | **Barrel** | Iron construction component for the culverin, serpentine and Mons Meg. |
-| ![Clay Pot](images/items/clay-pot.png) | **Clay Pot** | Filled by hand to make an Incendiary Pot. |
-| ![Siege Ladder](images/items/siege-ladder-spawner.png) | **Siege Ladder** | Crafted as a base and lengthened at the crafting table, up to four sections; see [Siege Ladder](Siege-Ladder). |
+| ![Rope](images/items/rope.png) | **Rope** | Rigging, slings and bow mechanisms. Supplied by Axiomata; recipes accept `#c:ropes`. |
+| ![Clay Pot](images/items/clay-pot.png) | **Clay Pot** | Filled and sealed by hand to make an [Incendiary Pot](Ammunition-Guide#incendiary-pot). |
 
-## Ammunition items
+## Ammunition
 
-| | Item | Launcher | Stack | Effect |
-| ---: | --- | --- | ---: | --- |
-| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 | Penetrates entities and configured blocks. |
-| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities and light cover while enough speed remains. |
-| ![Cannon Ball](images/items/cannon-ball.png) | **Iron Cannon Ball** | Hand Cannon: 20 mm; Arquebus: 15 mm; Culverin and Serpentine: 120 mm | 2–16 by calibre | Direct impact, penetration and secondary fragments. |
-| | **Stone Cannon Ball** | Culverin, Serpentine | 8 | 120 mm stone round shot. |
-| ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
-| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Stone Cannon Ball** | Mons Meg | 2 | 490 mm stone round shot. |
-| ![Stone](images/items/stone.png) | **Stone** | Onager, Trebuchet | 64 | Uses the projectile profile of its launcher. |
-| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Onager, Trebuchet | 2 | Produces 48–64 stone pellets. |
-| ![Incendiary Pot](images/items/fire-projectile.png) | **Incendiary Pot** | Onager, Trebuchet | 1 | A filled clay pot; bursts into fire once lit. See [Incendiary Pot](Ammunition-Guide#incendiary-pot). |
-| ![So-singijeon](images/items/singijeon.png) | **So-singijeon** | Hwacha | 64 | Small rocket; direct damage, embeds when stopped by a block. |
-| ![Jung-singijeon](images/items/explosive-singijeon.png) | **Jung-singijeon** | Hwacha | 64 | Larger rocket with a stronger motor and an explosive charge. |
-| ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 | Uses a 0.7 velocity multiplier and can be ignited. |
+| | Item | Launcher | Stack |
+| --- | --- | --- | ---: |
+| ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 |
+| ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 |
+| ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** (iron) | Hand Cannon: 20 mm; Arquebus: 15 mm; Culverin and Serpentine: 120 mm | 2–16 by calibre |
+| ![Stone Cannon Ball](images/items/stone-cannon-ball.png) | **Stone Cannon Ball** | Culverin, Serpentine | 8 |
+| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** (stone) | Mons Meg | 2 |
+| ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Field-gun grapeshot | 64 |
+| ![Stone](images/items/stone.png) | **[Stone blocks](Ammunition-Guide#stone)** | Onager, Trebuchet | 64 |
+| ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Onager, Trebuchet | 2 |
+| ![Incendiary Pot](images/items/fire-projectile.png) | **Incendiary Pot** | Onager, Trebuchet | 1 |
+| ![So-singijeon](images/items/singijeon.png) | **So-singijeon** | Hwacha | 64 |
+| ![Jung-singijeon](images/items/explosive-singijeon.png) | **Jung-singijeon** | Hwacha | 64 |
+| ![Fire Arrow](images/items/fire-arrow.png) | **Fire Arrow** | Bow | 64 |
 
-See [Ammunition Guide](Ammunition-Guide) for projectile statistics and impact effects.
+Iron balls are cast at the [Casting Table](Casting-Table). A stonecutter makes **4 Stone Cannon Balls** or **1 Giant Cannon Ball** from one Stone. These are different recipes and materials.
 
-## Placing ammunition
-
-Cannon Balls, Giant Cannon Balls, Stone Grapeshot and pots can be placed in the world. Up to four balls or grapeshot bundles share one block space and change model as the stack grows. These ammunition blocks can also be waterlogged. A pot occupies its own block space; it is filled and lit where it stands.
+Cannon balls, Stone Grapeshot and pots can be placed in the world. Up to four matching balls or grapeshot bundles share a block space. These ammunition blocks can be waterlogged. Placed iron ball size follows calibre; a pot occupies its own block space and can be filled and lit there.
 
 ## Recipes
 
-### Ingredients and output
+### Casting Table
 
-These are the bundled recipes. Shaped layouts are shown below; a recipe viewer also shows the layouts and accepted item-tag alternatives.
+![Casting Table recipe](images/recipes/casting-table.png)
 
-| Result | Ingredients per craft | Output |
-| --- | --- | ---: |
-| Black Powder | 1 Gunpowder + 2 Charcoal | 4 |
-| Wheel | 8 Planks + 1 Iron Ingot | 2 |
-| Barrel | 8 Iron Ingots | 1 |
-| Ramrod | 1 Log + 2 Sticks | 1 |
-| Firearm Ramrod | 2 Sticks + 1 Iron Nugget | 1 |
-| Firearm Lock | 3 Iron Nuggets + 1 Copper Ingot | 1 |
-| Casting Table | 1 Iron Block + 3 Planks + 2 Logs | 1 |
-| Siege Engineer's Manual | 1 Book + Construction Hammer (returned unchanged) | 1 |
-| [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Iron Nuggets + 2 Sticks | 1 |
-| Clay Pot | 5 Bricks | 1 |
-| Siege Ladder base | 6 Logs + 3 Sticks | 1 |
-| Add a ladder section | 1 Existing Ladder + 6 Logs + 2 Sticks | 1 longer ladder |
-| Tower Crossbow Bolt | 1 Iron Ingot + 1 Stick + 1 Feather | 1 |
-| Short Tower Crossbow Bolt | 1 Iron Nugget + 1 Stick + 1 Feather | 2 |
-| Iron Cannon Ball | Iron Ingots at the Casting Table; cost and batch depend on calibre | see [Casting Table](Casting-Table) |
-| Stone Cannon Ball | 1 Stone in a stonecutter | 4 |
-| Giant Stone Cannon Ball | 1 Stone in a stonecutter | 1 |
-| Stone Grapeshot | 1 Cobblestone + 4 Rope | 1 |
-| So-singijeon | 1 Paper + 1 Stick + 1 Iron Nugget + 1 Gunpowder | 4 |
-| Jung-singijeon | 4 So-singijeons + 2 Black Powder | 4 |
-| Fire Arrow | 1 Honeycomb + 1 Charcoal + 1 Rope + 1 Stick | 4 |
+1 Iron Block, 3 Planks and 2 Logs. See [Casting Table](Casting-Table) for casting costs and batch sizes.
 
-Logs and planks accept their vanilla tags. Rope accepts `#c:ropes`. Rope's own recipe belongs to [Axiomata](https://github.com/mess1re/axiomata/wiki); the Incendiary Pot is filled by hand instead of crafted.
+### Firearm Ramrod
 
-### Construction-item recipes
+![Firearm Ramrod recipe](images/recipes/firearm-ramrod.png)
 
-The [Forked Pole recipe](Forked-Pole#crafting) has an Iron Ingot in the upper-right slot, sticks in the centre and lower-left slots, and Iron Nuggets immediately left of and below the ingot.
+2 Sticks and 1 Iron Nugget, on a diagonal. This is the small tool for handheld firearms.
 
-| Rope | Wheel |
-| --- | --- |
-| <img src="images/recipes/rope.png" alt="Rope recipe" width="360"> | <img src="images/recipes/wheel.png" alt="Wheel recipe" width="360"> |
+### Firearm Lock
 
-| Black Powder | Barrel |
-| --- | --- |
-| <img src="images/recipes/black-powder.png" alt="Black Powder recipe" width="360"> | <img src="images/recipes/barrel.png" alt="Barrel recipe" width="360"> |
+![Firearm Lock recipe](images/recipes/firearm-lock.png)
 
-| Ramrod | Clay Pot |
-| --- | --- |
-| <img src="images/recipes/ramrod.png" alt="Ramrod recipe" width="360"> | <img src="images/recipes/clay-pot.png" alt="Clay Pot recipe" width="360"> |
+3 Iron Nuggets and 1 Copper Ingot in a 2×2 square. The pattern can be moved within the crafting grid.
 
-| Siege Ladder base | Adding a section |
-| --- | --- |
-| <img src="images/recipes/siege-ladder.png" alt="Siege Ladder base recipe" width="360"> | <img src="images/recipes/siege-ladder-extension.png" alt="Siege Ladder section recipe" width="360"> |
+### Siege Engineer's Manual
 
-To add a section, craft the base pattern with the ladder in place of the bottom middle stick. A ladder takes up to four sections.
+![Siege Engineer's Manual recipe](images/recipes/siege-manual.png)
 
-### Ammunition recipes
+A shapeless recipe: Book + Construction Hammer. The hammer is returned unchanged.
 
-Both bolt recipes run diagonally: iron in the **upper-right** slot, a Stick in the **centre**, and a Feather in the **lower-left** slot. A Tower Crossbow Bolt uses an Iron Ingot and produces one bolt; the Short Tower Crossbow Bolt uses an Iron Nugget and produces two.
+### Bolts
 
-Iron balls are cast rather than crafted in a grid. See [Casting Table](Casting-Table) for costs and batch sizes. Stone balls are cut from Stone in a stonecutter.
+**Tower Crossbow Bolt:** Iron Ingot + Stick + Feather → 1 bolt.
 
-| Stone Grapeshot |
-| --- |
-| <img src="images/recipes/grapeshot.png" alt="Stone Grapeshot recipe" width="360"> |
+![Tower Crossbow Bolt recipe](images/recipes/tower-crossbow-bolt.png)
 
-Incendiary Pots are not crafted: fill a Clay Pot by hand, as described in [Incendiary Pot](Ammunition-Guide#incendiary-pot).
+**Short Tower Crossbow Bolt:** Iron Nugget + Stick + Feather → 2 bolts.
 
-| So-singijeon | Jung-singijeon |
-| --- | --- |
-| <img src="images/recipes/singijeon.png" alt="So-singijeon recipe" width="360"> | <img src="images/recipes/explosive-singijeon.png" alt="Jung-singijeon recipe" width="360"> |
+![Short Tower Crossbow Bolt recipe](images/recipes/arcballista-bolt.png)
 
-Four So-singijeons and two Black Powder produce four Jung-singijeons in a shapeless recipe.
+Both patterns place iron at the upper right, the Stick in the centre and the Feather at the lower left.
 
-| Fire Arrow |
-| --- |
-| <img src="images/recipes/fire-arrow.png" alt="Fire Arrow recipe" width="360"> |
+### Construction materials and other ammunition
 
-Oak logs and planks in the images represent the corresponding vanilla item tags; other accepted wood variants work as well. JEI or another recipe viewer will show the exact alternatives available in the installed version.
+| Result | Ingredients per craft | Output | Layout |
+| --- | --- | ---: | --- |
+| Black Powder | 1 Gunpowder + 2 Charcoal | 4 | [Recipe](images/recipes/black-powder.png) |
+| Wheel | 8 Planks + 1 Iron Ingot | 2 | [Recipe](images/recipes/wheel.png) |
+| Barrel | 8 Iron Ingots | 1 | [Recipe](images/recipes/barrel.png) |
+| Ramrod | 1 Log + 2 Sticks | 1 | [Recipe](images/recipes/ramrod.png) |
+| [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Iron Nuggets + 2 Sticks | 1 | [Recipe](Forked-Pole#crafting) |
+| Clay Pot | 5 Bricks | 1 | [Recipe](images/recipes/clay-pot.png) |
+| Siege Ladder base | 6 Logs + 3 Sticks | 1 | [Recipe](images/recipes/siege-ladder.png) |
+| Add a ladder section | 1 Existing Ladder + 6 Logs + 2 Sticks | 1 longer ladder | [Recipe](images/recipes/siege-ladder-extension.png) |
+| Stone Grapeshot | 1 Cobblestone + 4 Rope | 1 | [Recipe](images/recipes/grapeshot.png) |
+| So-singijeon | 1 Paper + 1 Stick + 1 Iron Nugget + 1 Gunpowder | 4 | [Recipe](images/recipes/singijeon.png) |
+| Jung-singijeon | 4 So-singijeons + 2 Black Powder | 4 | [Recipe](images/recipes/explosive-singijeon.png) |
+| Fire Arrow | 1 Honeycomb + 1 Charcoal + 1 Rope + 1 Stick | 4 | [Recipe](images/recipes/fire-arrow.png) |
+
+Logs and planks accept their vanilla tags; Rope accepts `#c:ropes`. Oak in a recipe image represents the corresponding tag. A recipe viewer shows the alternatives available in the installed version. Rope's recipe is documented in [Axiomata](https://github.com/mess1re/axiomata/wiki/Items-and-Recipes). Incendiary Pots are filled by hand rather than crafted in a grid.

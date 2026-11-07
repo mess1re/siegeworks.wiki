@@ -1,5 +1,13 @@
 The **Hand Cannon** and **Arquebus** are muzzle-loading weapons. Both use Black Powder, an iron ball of the correct calibre and a Firearm Ramrod. The hand cannon needs its charge ignited for every shot; the arquebus keeps a burning match in its lock.
 
+### Hand Cannon
+
+![Hand Cannon](images/equipment/hand-cannon.png)
+
+### Arquebus
+
+![Arquebus](images/equipment/arquebus.png)
+
 ## Making a firearm
 
 Draw the weapon's blueprint at the drawing table. Use the completed blueprint to open its assembly screen, bring the listed materials in your inventory and assemble the weapon. This consumes the blueprint; handheld weapons are assembled as items rather than built as machines in the world.
@@ -10,6 +18,8 @@ Draw the weapon's blueprint at the drawing table. Use the completed blueprint to
 | Arquebus | 1 Barrel, 2 Planks, 2 Iron Nuggets, 2 Copper Ingots, 1 Firearm Lock |
 
 Drawing quality can change material counts. The assembly screen shows the cost for your blueprint. A Firearm Lock is crafted from three Iron Nuggets and one Copper Ingot in a 2×2 square, with copper at the lower right. A Firearm Ramrod uses two Sticks and one Iron Nugget along a diagonal, with iron at the upper right.
+
+See the [Firearm Lock](Items-and-Recipes#firearm-lock) and [Firearm Ramrod](Items-and-Recipes#firearm-ramrod) recipes for their crafting layouts.
 
 ## Loading
 

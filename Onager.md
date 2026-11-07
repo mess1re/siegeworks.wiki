@@ -6,7 +6,7 @@ The onager is mobile torsion artillery: a single arm, wound against a twisted sk
 
 ## Operation
 
-1. Right-click with **Stone**, an **Incendiary Pot** or **Stone Grapeshot**.
+1. Right-click with **Stone** or another [supported stone block](Ammunition-Guide#stone), an **Incendiary Pot** or **Stone Grapeshot**.
 2. Wait for the arm to finish winding.
 3. Optionally sneak-right-click with an empty hand to change tension.
 4. For an Incendiary Pot, right-click the machine with flint and steel to light the fuse.

@@ -26,6 +26,7 @@ Both can penetrate living targets. A bolt stopped by a surviving target stays at
 
 | | Iron Cannon Ball | Stone Cannon Ball | Giant Stone Cannon Ball |
 | --- | --- | --- | --- |
+| Item | ![Iron Cannon Ball](images/items/cannon-ball.png) | ![Stone Cannon Ball](images/items/stone-cannon-ball.png) | ![Giant Stone Cannon Ball](images/items/giant-cannon-ball.png) |
 | Launcher | Culverin, Serpentine | Culverin, Serpentine | Mons Meg |
 | Calibre | 120 mm for field guns | 120 mm | 490 mm |
 | Stack size | 8 at 120 mm | 8 | 2 |
@@ -61,7 +62,7 @@ Each iron pellet has a mass of 0.2 kg and a diameter of 0.04 m. Pellets leave at
 
 ![Stone](images/items/stone.png)
 
-The vanilla **Stone** item uses the payload profile of the machine that launches it.
+Onagers and trebuchets accept **Stone, Cobblestone, Mossy Cobblestone, Deepslate, Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Calcite and Dripstone Block**. The loaded and flying projectile keeps the appearance of the selected block. These blocks use the stone payload profile of the machine that launches them.
 
 | Launcher | Launch speed at 100% tension | Mass | Diameter |
 | --- | ---: | ---: | ---: |

@@ -1,8 +1,12 @@
 The **Casting Table** makes iron round shot in different calibres. Use small balls for [handheld firearms](Handheld-Firearms) and 120 mm balls for the [Culverin](Culverin) and [Serpentine](Serpentine).
 
+![Casting Table](images/equipment/casting-table.png)
+
 ## Crafting
 
 Craft one table with an Iron Block in the top centre, three Planks across the middle row and Logs in the two bottom corners. Any wood accepted by the corresponding vanilla tags works.
+
+![Casting Table recipe](images/recipes/casting-table.png)
 
 ## Casting
 
