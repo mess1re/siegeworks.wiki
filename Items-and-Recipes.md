@@ -6,8 +6,8 @@ Siegeworks items are grouped below by their use. See [Getting Started](Getting-S
 
 | | Weapon | Ammunition | Durability |
 | --- | --- | --- | ---: |
-| ![Hand Cannon](images/items/hand-cannon.png?v=3ef6b11686fd) | **[Hand Cannon](Handheld-Firearms)** | 20 mm iron ball | 160 |
-| ![Arquebus](images/items/arquebus.png?v=6a61514feacc) | **[Arquebus](Handheld-Firearms)** | 15 mm iron ball | 128 |
+| ![Hand Cannon](images/items/hand-cannon.png?v=6b4dc431bf59) | **[Hand Cannon](Handheld-Firearms)** | 20 mm iron ball | 160 |
+| ![Arquebus](images/items/arquebus.png?v=88504d0c7979) | **[Arquebus](Handheld-Firearms)** | 15 mm iron ball | 128 |
 
 Draw the corresponding blueprint at the drawing table, then use it to open item assembly. The [firearms guide](Handheld-Firearms) covers materials, loading, the match and firing controls.
 
