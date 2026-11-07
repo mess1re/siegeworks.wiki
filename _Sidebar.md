@@ -27,6 +27,9 @@
 
 **Equipment**
 
+- [Hand Cannon and Arquebus](Handheld-Firearms)
+- [Casting Table](Casting-Table)
+- [Siege Engineer's Manual](Siege-Manual)
 - [Forked Pole](Forked-Pole)
 
 **Compatibility**
@@ -35,6 +38,7 @@
 
 **Reference**
 
+- [Advancements](Advancements)
 - [Server Configuration](Server-Configuration)
 - [Ballistics](Ballistics)
 - [Data Pack Reference](Data-Pack-Reference)

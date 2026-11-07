@@ -24,16 +24,22 @@ Both can penetrate living targets. A bolt stopped by a surviving target stays at
 
 ### Solid shot
 
-| | Cannon Ball | Giant Cannon Ball |
-| --- | --- | --- |
-| Item | ![Cannon Ball](images/items/cannon-ball.png) | ![Giant Cannon Ball](images/items/giant-cannon-ball.png) |
-| Launcher | Culverin, Serpentine | Mons Meg |
-| Stack size | 8 | 2 |
-| Launch speed | Culverin: 300 m/s; Serpentine: 330 m/s | 315 m/s |
-| Mass | 8 kg | 150 kg |
-| Diameter | 0.12 m | 0.49 m |
+| | Iron Cannon Ball | Stone Cannon Ball | Giant Stone Cannon Ball |
+| --- | --- | --- | --- |
+| Launcher | Culverin, Serpentine | Culverin, Serpentine | Mons Meg |
+| Calibre | 120 mm for field guns | 120 mm | 490 mm |
+| Stack size | 8 at 120 mm | 8 | 2 |
+| Launch speed | Culverin: 300 m/s; Serpentine: 330 m/s | Culverin: 300 m/s; Serpentine: 330 m/s | 315 m/s |
+| Mass | 8 kg at 120 mm | about 2.35 kg | 150 kg |
+| Obtaining | [Casting Table](Casting-Table) | 1 Stone → 4 in a stonecutter | 1 Stone → 1 in a stonecutter |
 
-Both are solid shot, not explosive shells. They penetrate blocks, damage the surrounding material and apply area damage at impact. The larger ball makes a much wider breach; the smaller ball can bore a narrower channel through harder material.
+These are solid projectiles. Penetration, broken blocks and secondary fragments come from impact and the materials involved, without an explosive charge. Iron and stone shot have different mass and material properties. Mons Meg accepts its giant stone ball; a cast 490 mm iron ball is not a substitute.
+
+### Small calibres
+
+The [Hand Cannon](Handheld-Firearms) uses **20 mm** iron balls and the **Arquebus** uses **15 mm** iron balls. Both are made at the Casting Table. The table also offers other calibres from 5 to 490 mm; a weapon accepts only its required calibre.
+
+Iron balls stack by calibre: **16** at 5–100 mm, **8** at 105–160 mm, **4** at 165–300 mm and **2** at 305–490 mm. Their placed models also scale with calibre.
 
 ### Iron-nugget grapeshot
 

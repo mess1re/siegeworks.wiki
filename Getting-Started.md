@@ -4,6 +4,8 @@ Most Siegeworks machines begin as Axiomata blueprints. Use a drawing table to se
 
 The full drawing-table workflow is covered in the [Axiomata Blueprint Construction guide](https://github.com/mess1re/axiomata/wiki/Blueprint-Construction). JEI or another recipe viewer displays the recipes for the drawing table, ink, hammer and Siegeworks materials.
 
+For a guide inside the game, craft a Book with a Construction Hammer to get the [Siege Engineer's Manual](Siege-Manual). The hammer is returned unchanged. [Handheld firearms](Handheld-Firearms) also use drawn blueprints, but their assembly screen produces an inventory item rather than a construction site.
+
 ## Build the machine
 
 1. Hold the blueprint and a construction hammer.

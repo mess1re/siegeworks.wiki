@@ -31,9 +31,9 @@ A ladder cannot be taken up while someone is on it or during dismantling. The ow
 
 ## Pushing a ladder off a wall
 
-Stand on the wall near the ladder's top, aim at its upper end and hold use with a **[Forked Pole / Рогатина](Forked-Pole)**. Keep bracing until the ladder goes over. Releasing early lets it fall back against the wall.
+Stand on the wall near the ladder's top, aim at a reachable rail or rung and hold use with a **[Forked Pole / Рогатина](Forked-Pole)**. Keep bracing until the ladder goes over. Releasing early lets it fall back against the wall. The contact must be visible and within the weapon's interaction reach.
 
-The default base time is 1.5 seconds before adding the effects of lean and climbers. A ladder leaning 45° from vertical takes 3 seconds when empty, or 4.5 seconds with one climber. These values are in [Server Configuration](Server-Configuration#ladder-pushing).
+The default base time is 1.5 seconds before adding the effects of lean and climbers. Pushing at the tip of a ladder leaning 45° from vertical takes 3 seconds when empty, or 4.5 seconds with one climber. A lower contact takes longer because it gives less leverage. These values are in [Server Configuration](Server-Configuration#ladder-pushing).
 
 Long weapons from other mods can also push ladders if they have enough extra entity reach, or belong to `#siegeworks:ladder_pushers`. The pole's recipe uses two sticks, one iron ingot and two iron nuggets; see [Items and Recipes](Items-and-Recipes).
 

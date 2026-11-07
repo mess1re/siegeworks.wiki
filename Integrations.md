@@ -1,6 +1,6 @@
 ## Villager Recruits
 
-[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. NeoForge 1.21.1 integration is built against the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader); compatibility with other unofficial ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
+[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. NeoForge and Fabric integration is built against the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader); compatibility with other unofficial ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
 
 The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
 
@@ -49,6 +49,18 @@ RTS Command is not required for firing at a single position through the Recruits
 ## Better Combat
 
 The [Forked Pole](Forked-Pole) supplies weapon attributes inheriting from Better Combat's spear. Better Combat is optional; the pole can push ladders without it.
+
+[Handheld firearms](Handheld-Firearms) keep their loading and firing controls with Better Combat installed.
+
+## Epic Fight
+
+The Forked Pole has an Epic Fight weapon capability. The hand cannon and arquebus have dedicated Epic Fight carry, aim, loading and firing animations using its player skeleton. Their loading materials and firing controls are the same as without Epic Fight.
+
+Siege ladders retain their climbing and carrying poses while Epic Fight is active. This integration does not supply a new set of operator poses for every siege machine.
+
+## Hybrid servers
+
+This release includes compatibility fixes for Mohist and Arclight. Use a hybrid build matching the mod's Minecraft version and loader. These fixes do not imply support for every hybrid fork or plugin combination.
 
 ## Ladder-pushing weapons
 

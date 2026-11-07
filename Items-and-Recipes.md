@@ -4,6 +4,11 @@
 | ---: | --- | --- |
 | ![Black Powder](images/items/black-powder.png) | **Black Powder** | Dedicated artillery propellant. A culverin uses 5 per shot, a serpentine 7 and Mons Meg 20. It is also used to make Jung-singijeons from So-singijeons. One recipe produces 4 Black Powder. |
 | ![Ramrod](images/items/ramrod.png) | **Ramrod** | Reusable field-gun tool with 256 durability. Loading solid shot or grapeshot uses it once after the powder and once after the projectile; it loses one durability per completed ramming stage. |
+| | **Firearm Ramrod** | Reusable tool for the hand cannon and arquebus, with 256 durability. The large field-gun Ramrod is a different tool. |
+| | **[Hand Cannon and Arquebus](Handheld-Firearms)** | Handheld muzzle-loading weapons, assembled using drawn blueprints. |
+| <img src="images/items/firearm-lock.png" alt="Firearm Lock" width="48"> | **Firearm Lock** | Arquebus assembly component. |
+| | **[Casting Table](Casting-Table)** | Makes iron balls in calibres from 5 to 490 mm. |
+| <img src="images/items/siege-manual.png" alt="Siege Engineer's Manual" width="48"> | **[Siege Engineer's Manual](Siege-Manual)** | In-game guide with recipes, illustrations and controls. |
 | <img src="images/items/forked-pole.png" alt="Forked Pole" width="96"> | **[Forked Pole](Forked-Pole)** | Weapon and ladder-pushing tool. Hold use at a ladder's top from the wall; a completed push costs one durability. Crafted from two sticks, one iron ingot and two iron nuggets. |
 | ![Rope](images/items/rope.png) | **Rope** | Construction material for bow mechanisms, slings and rigging. Rope comes from Axiomata; blueprints and recipes take any rope in `#c:ropes`. |
 | ![Wheel](images/items/wheel.png) | **Wheel** | Construction material for mobile machines. Crafted in pairs. |
@@ -17,9 +22,10 @@
 | ---: | --- | --- | ---: | --- |
 | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | **Tower Crossbow Bolt** | Tower Crossbow | 16 | Penetrates entities and configured blocks. |
 | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) | **Short Tower Crossbow Bolt** | Arcballista | 16 | Penetrates entities and light cover while enough speed remains. |
-| ![Cannon Ball](images/items/cannon-ball.png) | **Cannon Ball** | Culverin, Serpentine | 8 | Kinetic block damage and shock damage. |
+| ![Cannon Ball](images/items/cannon-ball.png) | **Iron Cannon Ball** | Hand Cannon: 20 mm; Arquebus: 15 mm; Culverin and Serpentine: 120 mm | 2–16 by calibre | Direct impact, penetration and secondary fragments. |
+| | **Stone Cannon Ball** | Culverin, Serpentine | 8 | 120 mm stone round shot. |
 | ![Iron Nugget](images/items/iron-nugget.png) | **Iron Nugget** | Culverin, Serpentine, Mons Meg | 64 | Produces 2–3 grapeshot pellets per nugget. |
-| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Cannon Ball** | Mons Meg | 2 | Heavy solid shot; kinetic block damage and area damage. |
+| ![Giant Cannon Ball](images/items/giant-cannon-ball.png) | **Giant Stone Cannon Ball** | Mons Meg | 2 | 490 mm stone round shot. |
 | ![Stone](images/items/stone.png) | **Stone** | Onager, Trebuchet | 64 | Uses the projectile profile of its launcher. |
 | ![Stone Grapeshot](images/items/grapeshot.png) | **Stone Grapeshot** | Onager, Trebuchet | 2 | Produces 48–64 stone pellets. |
 | ![Incendiary Pot](images/items/fire-projectile.png) | **Incendiary Pot** | Onager, Trebuchet | 1 | A filled clay pot; bursts into fire once lit. See [Incendiary Pot](Ammunition-Guide#incendiary-pot). |
@@ -45,14 +51,19 @@ These are the bundled recipes. Shaped layouts are shown below; a recipe viewer a
 | Wheel | 8 Planks + 1 Iron Ingot | 2 |
 | Barrel | 8 Iron Ingots | 1 |
 | Ramrod | 1 Log + 2 Sticks | 1 |
+| Firearm Ramrod | 2 Sticks + 1 Iron Nugget | 1 |
+| Firearm Lock | 3 Iron Nuggets + 1 Copper Ingot | 1 |
+| Casting Table | 1 Iron Block + 3 Planks + 2 Logs | 1 |
+| Siege Engineer's Manual | 1 Book + Construction Hammer (returned unchanged) | 1 |
 | [Forked Pole](Forked-Pole#crafting) | 1 Iron Ingot + 2 Iron Nuggets + 2 Sticks | 1 |
 | Clay Pot | 5 Bricks | 1 |
 | Siege Ladder base | 6 Logs + 3 Sticks | 1 |
 | Add a ladder section | 1 Existing Ladder + 6 Logs + 2 Sticks | 1 longer ladder |
 | Tower Crossbow Bolt | 1 Iron Ingot + 1 Stick + 1 Feather | 1 |
 | Short Tower Crossbow Bolt | 1 Iron Nugget + 1 Stick + 1 Feather | 2 |
-| Cannon Ball | 4 Iron Ingots | 1 |
-| Giant Cannon Ball | 9 Iron Ingots | 1 |
+| Iron Cannon Ball | Iron Ingots at the Casting Table; cost and batch depend on calibre | see [Casting Table](Casting-Table) |
+| Stone Cannon Ball | 1 Stone in a stonecutter | 4 |
+| Giant Stone Cannon Ball | 1 Stone in a stonecutter | 1 |
 | Stone Grapeshot | 1 Cobblestone + 4 Rope | 1 |
 | So-singijeon | 1 Paper + 1 Stick + 1 Iron Nugget + 1 Gunpowder | 4 |
 | Jung-singijeon | 4 So-singijeons + 2 Black Powder | 4 |
@@ -84,13 +95,9 @@ To add a section, craft the base pattern with the ladder in place of the bottom 
 
 ### Ammunition recipes
 
-| Tower Crossbow Bolt | Short Tower Crossbow Bolt |
-| --- | --- |
-| <img src="images/recipes/tower-crossbow-bolt.png" alt="Tower Crossbow Bolt recipe" width="360"> | <img src="images/recipes/arcballista-bolt.png" alt="Short Tower Crossbow Bolt recipe" width="360"> |
+Both bolt recipes run diagonally: iron in the **upper-right** slot, a Stick in the **centre**, and a Feather in the **lower-left** slot. A Tower Crossbow Bolt uses an Iron Ingot and produces one bolt; the Short Tower Crossbow Bolt uses an Iron Nugget and produces two.
 
-| Cannon Ball | Giant Cannon Ball |
-| --- | --- |
-| <img src="images/recipes/cannon-ball.png" alt="Cannon Ball recipe" width="360"> | <img src="images/recipes/giant-cannon-ball.png" alt="Giant Cannon Ball recipe" width="360"> |
+Iron balls are cast rather than crafted in a grid. See [Casting Table](Casting-Table) for costs and batch sizes. Stone balls are cut from Stone in a stonecutter.
 
 | Stone Grapeshot |
 | --- |

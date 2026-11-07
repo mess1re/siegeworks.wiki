@@ -2,7 +2,7 @@
   <img src="images/engines/serpentine.png" alt="Serpentine" width="640">
 </p>
 
-The serpentine is a long-barrelled field gun. It loads 7 Black Powder and fires a Cannon Ball or up to 16 Iron Nuggets.
+The serpentine is a long-barrelled field gun. It loads 7 Black Powder and fires a 120 mm iron or stone Cannon Ball, or up to 16 Iron Nuggets.
 
 ## Loading and firing
 
@@ -10,7 +10,7 @@ Load the gun in this order:
 
 1. **7 Black Powder**
 2. **Ramrod**
-3. One **Cannon Ball**, or up to **16 Iron Nuggets** for grapeshot
+3. One **120 mm Iron or Stone Cannon Ball**, or up to **16 Iron Nuggets** for grapeshot
 4. **Ramrod**
 5. **Flint and Steel**
 
@@ -26,7 +26,7 @@ Hold `V` by default to sight along the barrel from over the breech. The key and 
 | Movement | Player-operated or towed |
 | Horizontal aim | Carriage direction |
 | Vertical aim | 12.5° up / 15° down |
-| Solid shot | Cannon Ball |
+| Solid shot | 120 mm Iron or Stone Cannon Ball |
 | Launch speed | 330 m/s |
 | Grapeshot capacity | 16 Iron Nuggets |
 | Wax | 6 Honeycomb |

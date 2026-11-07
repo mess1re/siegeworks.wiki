@@ -22,3 +22,7 @@ The trebuchet is a stationary stone thrower for Stone, Incendiary Pots and Stone
 | Launch speed at 100% tension | 43 m/s |
 | Ammunition | Stone, Incendiary Pot, Stone Grapeshot |
 | Data ID | `trebuchet` |
+
+## Banners
+
+Use a Banner on the trebuchet to decorate its available banner slots. Patterns and colours are preserved. Use Shears to remove the last installed banner and return it to your inventory. Filling every slot awards **Fly Your Colours**; the siege tower can complete the same advancement.

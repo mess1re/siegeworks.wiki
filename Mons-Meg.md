@@ -2,7 +2,7 @@
   <img src="images/engines/mons-meg.png" alt="Mons Meg" width="640">
 </p>
 
-Mons Meg is a movable bombard that fires Giant Cannon Balls or up to 24 Iron Nuggets.
+Mons Meg is a movable bombard that fires 490 mm Giant Stone Cannon Balls or up to 24 Iron Nuggets. Make its stone ammunition in a stonecutter; cast iron balls do not fit this load.
 
 ## Loading and firing
 
@@ -10,7 +10,7 @@ Load the bombard in this order:
 
 1. **20 Black Powder**
 2. **Ramrod**
-3. One **Giant Cannon Ball**, or up to **24 Iron Nuggets** for grapeshot
+3. One **Giant Stone Cannon Ball**, or up to **24 Iron Nuggets** for grapeshot
 4. **Ramrod**
 5. **Flint and Steel**
 

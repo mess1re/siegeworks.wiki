@@ -1,3 +1,11 @@
+## Updating to beta.11
+
+Replace Siegeworks and Axiomata together: beta.11 requires Axiomata beta.10. Match Minecraft and loader versions on clients and the server, and back up the world first.
+
+Custom engine, projectile, block-material and pot-filling profiles now use **format 3**. Convert custom files before loading the world; changing only `formatVersion` is insufficient. Direct HP damage, physical impact and a machine's incoming damage coefficients are now separate. See [Data Pack Reference](Data-Pack-Reference#older-profile-formats).
+
+Iron round shot is made at the [Casting Table](Casting-Table), with a selected calibre. Field guns require 120 mm shot; hand cannons and arquebuses use 20 mm and 15 mm respectively. Giant Cannon Balls are stone shot for Mons Meg, made in a stonecutter. Update custom recipes that still assume the old iron crafting recipes.
+
 ## Updating to beta.10
 
 Back up the world, then replace Siegeworks and Axiomata on both client and server. Beta.10 requires Axiomata 0.1.0-beta.9.
