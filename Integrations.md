@@ -1,6 +1,6 @@
 ## Villager Recruits
 
-[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. NeoForge and Fabric integration is built against the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader); compatibility with other unofficial ports is not guaranteed. Siege engineers can build, crew, supply, repair and dismantle machines.
+[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. Starting with Siegeworks 0.1.0-beta.12, NeoForge 1.21.1 supports both the official Villager Recruits 1.15.2 release and the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader). Fabric 1.20.1/1.21.1 uses the multiloader port. Siege engineers can build, crew, supply, repair and dismantle machines.
 
 The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
 
