@@ -10,6 +10,10 @@ The mod includes bolt throwers, field guns, stone throwers, a hwacha, battering 
 
 Start with [Getting Started](Getting-Started), or craft the [Siege Engineer's Manual](Siege-Manual) for an illustrated guide in the game. Browse [Items and Recipes](Items-and-Recipes), [Ammunition](Ammunition-Guide), [Controls](Operating-Siege-Engines) and [Advancements](Advancements) for reference.
 
+## Beta.12 preview
+
+[Updating to beta.12](Updating#updating-to-beta12) covers the new Axiomata dependency and server defaults. The main gameplay changes are [powder flasks and the wheellock](Handheld-Firearms), [ricochets and shields](Ballistics#ricochets-and-shields) and [load limits](Operating-Siege-Engines#load-limits).
+
 ## Requirements
 
 Builds are available for Forge 1.20.1, NeoForge 1.21.1, and Fabric 1.20.1 and 1.21.1. Install the dependencies listed for your Siegeworks release, using matching Minecraft and loader versions on the client and server.

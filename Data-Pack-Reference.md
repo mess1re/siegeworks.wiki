@@ -4,6 +4,8 @@ Siegeworks reads these files from server datapacks:
 | --- | --- | --- |
 | [Engine profiles](#engine-profiles) | `data/<namespace>/definitions/siege_engines/` | 3 |
 | [Projectile profiles](#projectile-profiles) | `data/<namespace>/definitions/projectile_physics/` | 3 |
+| [Entity materials](#entity-materials) | `data/<namespace>/definitions/entity_materials/` | not used |
+| [Entity mass](#engine-profiles) | `data/<namespace>/definitions/entity_masses/` | not used |
 | [Block materials](#block-materials) | `data/<namespace>/definitions/block_materials/` | 3 |
 | [Incendiary pots](#incendiary-pots) | `data/siegeworks/definitions/pot_fillings/incendiary.json` | 3 |
 | [Structure damage](#structure-damage) | `data/<namespace>/definitions/structure_damage/` | not used |
@@ -26,6 +28,7 @@ To override a built-in engine, use the `siegeworks` namespace and its entity ID,
 ```json
 {
   "formatVersion": 3,
+  "max_supported_mass_kg": 250,
   "maxHealth": 70.0,
   "baseDamage": 220.0,
   "muzzleVelocity": 300.0,
@@ -44,6 +47,7 @@ To override a built-in engine, use the `siegeworks` namespace and its entity ID,
 
 | Field | Meaning |
 | --- | --- |
+| `max_supported_mass_kg` | Maximum load in kilograms (positive) before the machine takes [overload damage](Operating-Siege-Engines#load-limits). Omit for effectively unlimited capacity. |
 | `maxHealth` | Engine durability. If omitted, the entity type's registered value is used. |
 | `baseDamage` | Direct-hit HP at the launch reference speed, unless overridden by the projectile's `directHit.damage`. It does not set wall-breaking energy. |
 | `muzzleVelocity` | Launch speed in m/s. Adjustable tension multiplies it. |
@@ -55,20 +59,24 @@ To override a built-in engine, use the `siegeworks` namespace and its entity ID,
 
 An optional `damageConfig` determines what can damage the machine. Its `entityDamageSources`, `itemDamageSources` and `damageTypeSources` maps check an exact ID before `*`. Receiving-side damage coefficients belong in [Structure damage](#structure-damage).
 
+A machine's own mass matters when it rides on another structure. For example, `data/siegeworks/definitions/entity_masses/culverin.json` sets the culverin's mass to 790 kg. Its engine profile lets it **carry** 250 kg. See [Axiomata's load calculation](https://github.com/mess1re/axiomata/wiki/Collision-API#supported-load).
+
 Movement and loading timings remain in [Server Configuration](Server-Configuration).
 
-An optional `impactMaterial` sets the machine's physical material for incoming impacts. It uses the same seven coefficients as a projectile's `material` below. Target HP damage coefficients are configured separately in [Structure damage](#structure-damage).
+Use `impactMaterial` for a single material such as `"axiomata:wood"` or an inline material object. To give individual parts different materials, use [entity materials](#entity-materials). Target HP damage coefficients are configured separately in [Structure damage](#structure-damage).
 
 ## Ram impact
 
-Set `ramImpact` in `data/siegeworks/definitions/siege_engines/battering_ram.json`:
+The `ramImpact` field in `data/siegeworks/definitions/siege_engines/battering_ram.json` sets the contact area and spread. These are the bundled values.
 
 ```json
-"ramImpact": {
-  "mass": 3500.0,
-  "width": 0.625,
-  "height": 0.625,
-  "spread": 1.75
+{
+  "ramImpact": {
+    "mass": 3500.0,
+    "width": 0.5,
+    "height": 0.5,
+    "spread": 1.75
+  }
 }
 ```
 
@@ -78,7 +86,7 @@ Set `ramImpact` in `data/siegeworks/definitions/siege_engines/battering_ram.json
 | `width`, `height` | Contact footprint in metres, from `0.0625` to `16`. |
 | `spread` | Sideways reach beyond the footprint, in metres, from `0` to `4`. `0` restricts damage to direct contact. |
 
-These are the defaults when fields are omitted. Strike speed comes from the swing animation, not `muzzleVelocity`. The impact uses [Axiomata contact damage](https://github.com/mess1re/axiomata/wiki/Ballistics#contact-impacts); spreading the strike wider shares the same energy between more blocks.
+The bundled ram uses 0.5 m for both dimensions. If your pack omits `width` or `height`, the missing dimension falls back to 0.625 m. Strike speed comes from the swing animation, not `muzzleVelocity`. The impact uses [Axiomata contact damage](https://github.com/mess1re/axiomata/wiki/Ballistics#contact-impacts); spreading the strike wider shares the same energy between more blocks.
 
 ## Projectile profiles
 
@@ -96,18 +104,11 @@ Example: `data/siegeworks/definitions/projectile_physics/tower_crossbow_bolt_pro
   "mass": 0.5,
   "dragCoefficient": 1.5,
   "diameter": 0.03,
-  "hardness": 3.0,
-  "material": {
-    "density": 7800.0,
-    "strength": 300000000.0,
-    "drag": 7800.0,
-    "fractureEnergy": 5000000.0,
-    "surfaceEnergy": 20000.0,
-    "fragmentSize": 0.005,
-    "ejectionFraction": 0.15
-  },
+  "hardness": 3,
+  "material": "axiomata:iron",
   "fragmentBlock": "minecraft:iron_block",
   "directHit": {
+    "disablesShield": true,
     "armorPiercing": 0.75,
     "damageType": "axiomata:bolt"
   }
@@ -128,6 +129,8 @@ Example: `data/siegeworks/definitions/projectile_physics/tower_crossbow_bolt_pro
 
 `directHit.damage` optionally overrides the launcher's direct HP damage, and `directHit.referenceSpeed` sets its reference speed in m/s. Damage scales with the squared speed ratio. `directHit.armorPiercing` is between 0 and 1, and `directHit.damageType` is a registered damage type. Do not use the former `entity` or `shock` objects.
 
+Set `directHit.disablesShield` to `true` to put a blocking shield on cooldown. This does not guarantee penetration. See [Ricochets and shields](Ballistics#ricochets-and-shields).
+
 Optional `motor` sets `thrust` in newtons and `burnTime` in seconds. `blast.energy` is explosive energy in joules; `blast.radius` and `blast.damage` must be supplied together to add area HP damage. `casingMass`, in kilograms, is the portion of total mass available as an explosive casing. `fire` uses `radius`, `chance` and `burnSeconds`.
 
 Most profile IDs match projectile entity IDs. Alternate payloads share an entity type but use these separate profiles:
@@ -138,15 +141,43 @@ Most profile IDs match projectile entity IDs. Alternate payloads share an entity
 | Stone Grapeshot | `siegeworks:stone_scattershot` |
 | Onager incendiary pot | `siegeworks:onager_fire_projectile` |
 | Trebuchet incendiary pot | `siegeworks:trebuchet_fire_projectile` |
-| Stone Cannon Ball | `siegeworks:stone_cannon_ball` |
+| Stone Cannonball | `siegeworks:stone_cannon_ball` |
 | Hand Cannon ball | `siegeworks:hand_cannon` |
 | Arquebus ball | `siegeworks:arquebus` |
 
 These are profile IDs, not inventory item IDs. So-singijeon items use `siegeworks:so_singijeon`; Jung-singijeon items use `siegeworks:jung_singijeon`.
 
-The Tower Crossbow Bolt item is `siegeworks:tower_crossbow_bolt`; the Short Tower Crossbow Bolt item is `siegeworks:arcballista_bolt`.
+The Long Tower Crossbow Bolt item is `siegeworks:tower_crossbow_bolt`; the Short Arcballista Bolt item is `siegeworks:arcballista_bolt`.
 
 Projectile profiles are sent to clients when they join and after a successful reload. Clients do not need a separate copy of the server's datapack to use its flight profiles.
+
+## Ricochets
+
+The entity type tag `siegeworks:ricocheting` includes iron, stone and giant cannonballs and both heavy crossbow bolts. To remove an entry, override the tag with `"replace": true` and list the types you want to keep. Use `tags/entity_types/` on 1.20.1 or `tags/entity_type/` on 1.21.1.
+
+For blocks, Siegeworks checks these rules in order.
+
+1. Blocks in `siegeworks:no_ricochet` and blocks containing fluid cannot deflect shots.
+2. Block tags `siegeworks:ricochet/stone`, `siegeworks:ricochet/wood`, `siegeworks:ricochet/metal` and `siegeworks:ricochet/soft` override the material.
+3. An explicit `ricochetSurface` on the block's `impactMaterial` selects a surface. Use `none` to prevent a bounce or `auto` to let Siegeworks infer it from the block.
+
+## Entity materials
+
+The culverin has a wooden carriage and an iron gun. Its file is `data/siegeworks/definitions/entity_materials/culverin.json`.
+
+```json
+{
+  "entity": "siegeworks:culverin",
+  "material": "axiomata:wood",
+  "groups": {
+    "cannon": "axiomata:iron"
+  }
+}
+```
+
+`groups` takes collision group names. For the culverin, `cannon` is the collision group and `barrel` is a construction stage. The battering ram uses `fittings` for its iron parts.
+
+An exact entity ID takes precedence over a tag rule. To define a material for another mod's machine, see [Axiomata's entity materials](https://github.com/mess1re/axiomata/wiki/Physics-Profiles#entity-materials). Reusable materials live in `data/<namespace>/definitions/materials/`. Existing inline materials still work.
 
 ## Block materials
 

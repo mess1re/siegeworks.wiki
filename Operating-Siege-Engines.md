@@ -31,12 +31,35 @@ Right-click with a lead to detach the mount and return the lead to your hand. Sh
 
 By default, the machine and its draft mounts follow terrain height and collide with blocks while towing. Keep enough space for the frame and the harnessed animal, not just the wheels.
 
+## Load limits
+
+An overloaded machine loses durability until you remove enough weight. Repairs alone won’t stop the damage.
+
+Count the machines resting on top and whatever they carry. For example, a culverin weighs **790 kg** on a tower, even though its own load limit is **250 kg**. The tower’s own weight doesn’t count against its limit.
+
+Passengers count only if a data pack assigns their entity type a [mass](Data-Pack-Reference#engine-profiles). Siegeworks assigns no weight to players or recruits by default. Inventory contents add no weight.
+
+| Machine | Default load limit |
+| --- | ---: |
+| Arcballista | 140 kg |
+| Hwacha, Serpentine | 180 kg |
+| Mantlet | 200 kg |
+| Tower Crossbow | 220 kg |
+| Culverin, Siege Ladder | 250 kg |
+| Onager | 450 kg |
+| Battering Ram | 600 kg |
+| Mons Meg | 900 kg |
+| Trebuchet | 1,100 kg |
+| Siege Tower | 1,800 kg |
+
+The [engine profile](Data-Pack-Reference#engine-profiles) sets the limit. The [server](Server-Configuration#global-rules) sets the damage rate.
+
 ## Loading
 
 Artillery is loaded one stage at a time. Right-click with the item requested by the action bar and remain within nine blocks until the progress completes. Keep the required item in the same hand.
 
 - Consumable ammunition and powder are removed when their stage completes.
-- Ramrods and flint and steel lose durability instead of being consumed.
+- Rammers and flint and steel lose durability instead of being consumed.
 - Only one person can perform a loading stage at a time.
 - Completed stages are retained if a later stage is interrupted.
 - The operator can continue loading supported artillery while mounted.

@@ -35,6 +35,7 @@
 **Compatibility**
 
 - [Integrations](Integrations)
+- [Server API](Integrations#server-api)
 
 **Reference**
 

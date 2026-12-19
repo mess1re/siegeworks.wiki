@@ -1,4 +1,4 @@
-The **Casting Table** makes iron round shot in different calibres. Use small balls for [handheld firearms](Handheld-Firearms) and 120 mm balls for the [Culverin](Culverin) and [Serpentine](Serpentine).
+The **Casting Table** makes iron round shot in different calibres. The [handheld firearms](Handheld-Firearms) use **Iron Balls** (15 mm for the arquebus, 20 mm for the hand cannon). The [Culverin](Culverin) and [Serpentine](Serpentine) take **120 mm Iron Cannonballs**.
 
 ![Casting Table](images/equipment/casting-table.png?v=d13fffdddf31)
 
@@ -9,6 +9,8 @@ Craft one table with an Iron Block in the top centre, three Planks across the mi
 ![Casting Table recipe](images/recipes/casting-table.png?v=9532f4d8f9bb)
 
 ## Casting
+
+Cast iron shot is labelled **Iron Ball** from 5 to 20 mm and **Iron Cannonball** from 25 to 490 mm. Match the exact calibre in the tooltip to your weapon.
 
 Open the table and select a calibre with the − and + buttons. Calibres run from **5 to 490 mm**, in **5 mm** steps. The screen shows the required iron and the number of balls produced before you cast.
 

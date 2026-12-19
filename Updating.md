@@ -1,3 +1,12 @@
+## Updating to beta.12
+
+Install [Axiomata 0.1.0-beta.11](https://github.com/mess1re/axiomata/releases/tag/0.1.0-beta.11) alongside Siegeworks beta.12 on the client and server. Pick the files for the same Minecraft version and loader. Back up the world before opening it.
+
+- **Handheld firearms** now require a [filled powder flask](Handheld-Firearms#powder-flasks). Recruits can refill their own flasks with Black Powder. Cannons still take Black Powder directly.
+- **Existing arquebuses** keep their item ID. A loaded arquebus with a lit match counts as wound. If the action bar asks you to wind the lock, use a [Wheellock Spanner](Items-and-Recipes#wheellock-spanner). String is no longer used.
+- **Existing configs** keep their block damage setting. New configs use `RESPECT_PROTECTION`. To apply it to an existing world, set `blockDamage = "RESPECT_PROTECTION"` under `[rules.terrain]` in `siegeworks-server.toml`.
+- **Custom data packs** still use format 3. Check any engine profiles you replaced. Omitting `max_supported_mass_kg` leaves the engine without a practical load limit. Compare custom projectile profiles with the new `directHit.disablesShield` settings. [Named materials](Data-Pack-Reference#entity-materials) and inline materials both work.
+
 ## Updating to beta.11
 
 Replace Siegeworks and Axiomata together: beta.11 requires Axiomata beta.10. Match Minecraft and loader versions on clients and the server, and back up the world first.

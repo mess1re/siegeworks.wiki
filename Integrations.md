@@ -36,13 +36,26 @@ A return order reserves an interior seat for each recruit. A recruit on the wall
 
 Recruits can also use deployed siege ladders in either direction. Opposing flows enter one direction at a time.
 
+### Firearms
+
+Put the [firearm](Handheld-Firearms) in the recruit’s main hand and enable ranged combat. Give each shooter a Powder Flask and a Firearm Ramrod. A rod stored in the arquebus works too.
+
+| Weapon | Ammunition | Tool | Recruit firing range |
+| --- | --- | --- | --- |
+| Arquebus | 15 mm iron balls | Wheellock Spanner | 64 blocks |
+| Hand Cannon | 20 mm iron balls | Flint and Steel | 48 blocks |
+
+When all flasks are empty, the recruit refills one with Black Powder from their own inventory. The engineer’s supply chest serves the siege engine. Keep spare powder and balls on the shooter.
+
+Bowmen, crossbowmen and siege engineers can fire at an assigned point. The order takes priority over individual targets. Move the group into range first and keep friendly troops clear of the line of fire.
+
 ## Recruits RTS Command
 
 [Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation. Machines of other sides appear only within 64 blocks of the player or one of their recruits, without their crew or state. They show only a **Capture** action, available while the machine has no crew aboard, and a way to call back the player's own men from it.
 
 The maximum artillery fire-zone radius is controlled by the Siegeworks server configuration.
 
-Select a fire zone on the RTS map to order artillery to cover an area. Open the map and enable RTS mode, then press `F1` to view its controls; outside the map, vanilla `F1` only hides the HUD. See the [RTS Command wiki](https://github.com/mess1re/recruitsrtscommand/wiki) for selection and map shortcuts.
+Select a fire zone on the RTS map to order artillery and [recruits with firearms](#firearms) to cover an area. Press `F1` in RTS mode on the map to view the controls. See the [RTS Command wiki](https://github.com/mess1re/recruitsrtscommand/wiki) for selection and map shortcuts.
 
 RTS Command is not required for firing at a single position through the Recruits command screen. It adds map selection and fire zones. RTS Command is available for Forge 1.20.1.
 
@@ -58,6 +71,16 @@ The Forked Pole has an Epic Fight weapon capability. The hand cannon and arquebu
 
 Siege ladders retain their climbing and carrying poses while Epic Fight is active.
 
+## Dynamic lighting
+
+Install [Sodium Dynamic Lights](https://modrinth.com/mod/sodium-dynamic-lights) on the client for muzzle flashes, burning fuses and rockets. Fabric and NeoForge also support [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights). Siegeworks prefers LambDynamicLights when both are installed.
+
+To keep the flame on each singijeon but turn off the light cast by volleys and rockets, set `hwachaLights = false` under `[effects]` in `config/siegeworks-client.toml`.
+
+## Knockdowns
+
+Heavy impacts push nearby creatures. For ragdoll reactions, use Visceral on Forge 1.20.1 or Sable Ragdolls on NeoForge 1.21.1.
+
 ## Hybrid servers
 
 This release includes compatibility fixes for Mohist and Arclight. Use a hybrid build matching the mod's Minecraft version and loader. These fixes do not imply support for every hybrid fork or plugin combination.
@@ -65,3 +88,26 @@ This release includes compatibility fixes for Mohist and Arclight. Use a hybrid 
 ## Ladder-pushing weapons
 
 Other weapons can push a ladder off a wall if they belong to `#siegeworks:ladder_pushers` or add enough entity reach to the player. The default extra-reach threshold is one block; see [Ladder pushing settings](Server-Configuration#ladder-pushing). A weapon's visual length alone does not make it eligible.
+
+## Server API
+
+Register listeners from `me.mss1r.siegeworks.api` during mod initialization.
+
+- `SiegeEvents.FIRE_CHECK` and `CAPTURE_CHECK` let you call `request.deny()` before the action. During capture, `request.action().owner()` is the previous owner. The actor can be a recruit.
+- `PLACED`, `FIRED`, `CAPTURED` and `DESTROYED` report actions. `FIRED` runs once for an entire volley and also covers ram swings. Use Axiomata's `BlueprintEvents.BUILT` for construction completion.
+- `PROJECTILE_IMPACT` reports each resolved contact with the hit, incoming and outgoing velocity in blocks per tick and an outcome of `RICOCHET`, `PENETRATED`, `EMBEDDED` or `STOPPED`. `RICOCHET` also has a dedicated listener. Subscribe to one of the two when counting bounces.
+
+For example, to deny captures of machines belonging to a protected owner, register this check with your own `isProtected` predicate.
+
+```java
+SiegeEvents.CAPTURE_CHECK.register(request -> {
+    var owner = request.action().owner();
+    if (owner != null && isProtected(owner)) {
+        request.deny();
+    }
+});
+```
+
+Use `SiegeRelations.register` to resolve the relationship between actor and owner UUIDs. Return `DEFAULT` to defer to teams and alliances. If several mods answer, `HOSTILE` takes priority over `NEUTRAL`, then `FRIENDLY`.
+
+To protect individual blocks, use [Axiomata's BlockDamagePolicy](https://github.com/mess1re/axiomata/wiki/Developer-Integration#block-protection). A single shot can hit several blocks after leaving the launcher.

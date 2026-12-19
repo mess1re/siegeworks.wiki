@@ -4,7 +4,15 @@
 - Aim at a block or at the solid surface of a finished machine or structure using Axiomata collision geometry, rather than empty space.
 - Clear enough ground and vertical space for the full machine preview.
 - Move entities and other constructions out of the preview volume.
-- Check the server's deployment limit for that engine.
+- Check `rules.enabledEngines` and the team's deployment limit in [Server Configuration](Server-Configuration#global-rules). Axiomata can also disable the blueprint itself.
+
+## A machine takes damage while nobody is attacking
+
+Check the [load limit](Operating-Siege-Engines#load-limits). Remove equipment mounted on top first. Dismounting passengers helps only if a data pack gives them weight.
+
+## A firearm stops loading
+
+Read the action bar. Make sure your powder flask has at least one charge before loading. Check the calibre and make sure you have the small Firearm Ramrod. A rod stored in an arquebus is unavailable to the hand cannon. Sneak and hold Use with the arquebus and an empty off hand to retrieve it. For the final stages, see [Handheld Firearms](Handheld-Firearms#loading).
 
 ## A construction hit is rejected
 
@@ -48,9 +56,15 @@ Built-in profiles accept axes, vindicators, explosions and direct hits from Sieg
 
 Check `[rules.terrain].blockDamage` in the active world's server config. `NEVER` disables block damage; `RESPECT_PROTECTION` also checks the responsible player's block-breaking permissions. Unbreakable blocks and the `siegeworks:projectile_proof` tag are protected regardless of that setting.
 
+## A recruit will not fire an arquebus or hand cannon
+
+Check the [loadout and range](Integrations#firearms). Put the gun in the main hand, enable ranged combat and make sure the recruit has a flask. Loose powder alone won’t work.
+
+If the recruit ignores a distant enemy, check for an active fire order. Cancel the order to let the shooter pick a target again. A nearby enemy within five blocks also interrupts firearm use.
+
 ## Recruits do not operate a machine
 
-Use a supported Villager Recruits build for the loader: Forge 1.20.1 or the NeoForge 1.21.1 multiloader port described in [Integrations](Integrations#villager-recruits). Assign an engineer as operator, provide the machine's ammunition and loading tools, and check access to any assigned supply container. Regular recruits fill pushing or passenger positions, not every operator position.
+Check the [supported Recruits versions](Integrations#villager-recruits) for your loader. Assign an engineer as operator, provide the machine's ammunition and loading tools, and check access to any assigned supply container. Regular recruits fill pushing or passenger positions, not every operator position.
 
 The **Siege Commands** category shows machine types operated by the selected groups. Look at a particular machine for target-specific commands such as assigning a crew or supply point. Area fire orders are issued through [Recruits RTS Command](Integrations#recruits-rts-command).
 

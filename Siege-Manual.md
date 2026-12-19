@@ -10,8 +10,10 @@ Craft a **Book** together with a **Construction Hammer**, in any arrangement. Th
 
 ## Using it
 
-Use the manual to open it. Select a chapter from the contents, then follow the page links or turn the pages with the arrows. Chapter and contents links let you move between topics without paging through the whole book. Backspace or Alt + Left returns to the previous location.
+![Contents and chapter tabs](images/guide/contents.png?v=15896d1dc0b5)
 
-![The manual's contents](images/guide/contents.png)
+Right-click with the manual in hand. Use the coloured tabs along the top to switch chapters and the arrows to turn pages. Press **Backspace** or **Alt + Left** to return to the previous location.
 
-Recipes are read from the current world's recipe manager, so they follow the installed recipes. The manual gives the practical overview; this wiki contains the fuller reference, server settings and datapack documentation. A link to the wiki is available from the contents.
+Hover over a recipe slot to see the item’s name. The manual uses the recipes loaded by your world. The contents page links to this wiki.
+
+![Powder flask recipes in the manual](images/guide/powder-flasks.png)

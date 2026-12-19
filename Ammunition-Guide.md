@@ -6,9 +6,9 @@ Right-click a placed ammunition stack with an empty hand to take one projectile.
 
 ## Bolts
 
-| | Tower Crossbow Bolt | Short Tower Crossbow Bolt |
+| | Long Tower Crossbow Bolt | Short Arcballista Bolt |
 | --- | --- | --- |
-| Item | ![Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | ![Short Tower Crossbow Bolt](images/items/arcballista-bolt.png) |
+| Item | ![Long Tower Crossbow Bolt](images/items/tower-crossbow-bolt.png) | ![Short Arcballista Bolt](images/items/arcballista-bolt.png) |
 | Launcher | Tower Crossbow | Arcballista |
 | Stack size | 16 | 16 |
 | Launch speed at 100% tension | 120 m/s | 140 m/s |
@@ -16,7 +16,7 @@ Right-click a placed ammunition stack with an empty hand to take one projectile.
 | Diameter | 0.03 m | 0.02 m |
 | Armour piercing | 0.75 | 0.55 |
 
-The heavier Tower Crossbow Bolt has more impact energy and can penetrate tougher cover. The short bolt is faster but carries less mass. Whether either bolt passes through a block depends on the material, thickness and speed at impact.
+The heavier Long Tower Crossbow Bolt has more impact energy and can penetrate tougher cover. The short bolt is faster but carries less mass. Whether either bolt passes through a block depends on the material, thickness and speed at impact.
 
 Both can penetrate living targets. A bolt stopped by a surviving target stays attached at the point it hit; one that passes through continues flying.
 
@@ -24,9 +24,9 @@ Both can penetrate living targets. A bolt stopped by a surviving target stays at
 
 ### Solid shot
 
-| | Iron Cannon Ball | Stone Cannon Ball | Giant Stone Cannon Ball |
+| | Iron Cannonball | Stone Cannonball | Giant Stone Cannonball |
 | --- | --- | --- | --- |
-| Item | ![Iron Cannon Ball](images/items/cannon-ball.png?v=baeff495138e) | ![Stone Cannon Ball](images/items/stone-cannon-ball.png?v=9af2d6d68f28) | ![Giant Stone Cannon Ball](images/items/giant-cannon-ball.png?v=9af2d6d68f28) |
+| Item | ![Iron Cannonball](images/items/cannon-ball.png?v=baeff495138e) | ![Stone Cannonball](images/items/stone-cannon-ball.png?v=9af2d6d68f28) | ![Giant Stone Cannonball](images/items/giant-cannon-ball.png?v=9af2d6d68f28) |
 | Launcher | Culverin, Serpentine | Culverin, Serpentine | Mons Meg |
 | Calibre | 120 mm for field guns | 120 mm | 490 mm |
 | Stack size | 8 at 120 mm | 8 | 2 |
@@ -46,7 +46,7 @@ Iron balls stack by calibre: **16** at 5–100 mm, **8** at 105–160 mm, **4** 
 
 ![Iron Nugget](images/items/iron-nugget.png)
 
-Field guns use **Iron Nuggets** as grapeshot. Each loaded nugget produces 2–3 pellets. Using the ramrod advances the loading sequence before full capacity is reached.
+Field guns use **Iron Nuggets** as grapeshot. Each loaded nugget produces 2–3 pellets. Using the rammer advances the loading sequence before full capacity is reached.
 
 | Gun | Nugget capacity | Full-load pellet count | Spread |
 | --- | ---: | ---: | ---: |

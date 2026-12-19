@@ -81,6 +81,8 @@ Changing a winding duration also changes the speed of the corresponding reload a
 
 ## Global rules
 
+- `[rules.enabledEngines]` controls new deployments. Set `trebuchet = false` here to prevent new trebuchets. Existing machines stay in the world. To disable a plan itself, use [Axiomata's blueprint blacklist](https://github.com/mess1re/axiomata/wiki/Commands-and-Configuration#disabling-blueprints).
+- `[rules]` → `overloadDamageRate` sets the fraction of maximum health lost per second at twice the [load limit](Operating-Siege-Engines#load-limits). The default `0.10` costs 10% per second at twice capacity and 5% at 1.5 times capacity. Set it to `0` to disable overload damage.
 - `[rules.deploymentLimits]` sets a per-scoreboard-team limit for each engine. `0` means unlimited; players without a team are counted separately.
 - `[rules.ownership]` controls who may use and capture engines; see below.
 - `[rules.terrain]` controls block damage and fracture energy; see below.
@@ -97,12 +99,16 @@ Section: `[rules.terrain]`
 
 | Key | Default | Meaning |
 | --- | --- | --- |
-| `blockDamage` | `EVERYWHERE` | `EVERYWHERE` allows siege damage anywhere. `RESPECT_PROTECTION` allows it only where the player responsible for the machine may break blocks. `NEVER` disables siege block damage, without disabling damage to creatures or machines. |
+| `blockDamage` | `RESPECT_PROTECTION` | Checks whether the responsible player may break the block. `EVERYWHERE` skips the player check, but integrations can still veto damage. `NEVER` protects blocks while creatures and machines still take damage. |
 | `stoneFractureEnergy` | 50000.0 | Energy in J/m³ needed to fracture solid stone. Higher values make blocks harder to destroy; lower values make them easier. |
 
-`blockDamage` applies to projectiles and rams; fire placement and flying debris also respect it. With `RESPECT_PROTECTION`, claim mods and spawn protection decide whether the responsible player may break the affected block. An offline owner is checked using their own profile.
+`blockDamage` applies to projectiles and rams; fire placement and flying debris also respect it. With `RESPECT_PROTECTION`, claim mods and spawn protection decide whether the responsible player may break the affected block. An offline owner is checked using their own profile. If the hit has no responsible player, it needs an explicit grant from a [protection integration](Integrations#server-api).
 
 The default fracture energy is a gameplay value so repeated artillery fire can breach thick walls. Other materials scale from stone. This setting changes craters and accumulated cracks, not projectile flight, penetration resistance or entity damage. A datapack's `fractureEnergy` overrides it for matching blocks; see [Block materials](Data-Pack-Reference#block-materials).
+
+### Hide cracks without stopping destruction
+
+In Axiomata, set `showBlockDamage = false` under `[blockDamage]`. Use `config/axiomata-client.toml` for your own view or `axiomata-ballistics-server.toml` in the server config directory for everyone. Damage still accumulates and blocks still break. Mining cracks are unaffected.
 
 ## Weathering
 
@@ -161,6 +167,7 @@ File: `config/siegeworks-client.toml`
 
 | Section | Key | Default | Meaning |
 | --- | --- | --- | --- |
+| `[effects]` | `hwachaLights` | true | Light up the launcher and flying singijeons with a [dynamic lighting mod](Integrations#dynamic-lighting). Switching this off leaves the visible flames. |
 | `[recruitsMap]` | `showTroops` | true | Show owned recruit-group markers on the Recruits world map. |
 | `[updates]` | `showNotice` | true | Show a clickable update message in chat once per game launch. |
 | `[aiming]` | `freeLookToggles` | false | Toggle free look with a press instead of holding the key. |

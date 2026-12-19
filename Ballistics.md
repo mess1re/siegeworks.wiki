@@ -12,6 +12,14 @@ Unbreakable blocks and blocks in the `siegeworks:projectile_proof` tag cannot be
 
 The server's [terrain rules](Server-Configuration#terrain-damage) control whether siege weapons may damage blocks and whether claim protection applies. `stoneFractureEnergy` changes the energy needed to fracture blocks, without changing flight or penetration resistance.
 
+## Ricochets and shields
+
+Cannonballs and both sizes of crossbow bolt can glance off blocks, machine parts, shields and armour. A shallow hit can send a shot skipping across the ground and into the next rank. Each bounce costs speed. A bolt that embeds stays where it landed.
+
+A raised shield must first block the hit under Minecraft's normal rules. The shield absorbs energy. If the shot gets through, it reaches the target at reduced speed. Putting the shield on cooldown is a separate outcome, so a bolt can disable a shield and still stop in it.
+
+For pack authors, [ricochet tags](Data-Pack-Reference#ricochets) control which projectiles and blocks qualify. [Entity materials](Data-Pack-Reference#entity-materials) let the barrel and carriage respond differently to the same shot.
+
 ## Entity hits
 
 Direct-hit damage is specified in HP at a reference speed. It scales with the square of the impact-to-reference speed ratio: `damage × (impact speed / reference speed)²`. The weapon normally supplies the base damage and launch reference speed; a projectile profile can override them with `directHit.damage` and `directHit.referenceSpeed`. Armour piercing reduces armour mitigation.

@@ -1,12 +1,11 @@
-The **Hand Cannon** and **Arquebus** are muzzle-loading weapons. Both use Black Powder, an iron ball of the correct calibre and a Firearm Ramrod. The hand cannon needs its charge ignited for every shot; the arquebus keeps a burning match in its lock.
+**Siegeworks beta.12**
 
-### Hand Cannon
+| Hand Cannon | Arquebus |
+| :---: | :---: |
+| <img src="images/equipment/hand-cannon.png?v=9073430cf9b3" alt="Hand Cannon" width="370"> | <img src="images/equipment/arquebus.png?v=dc12c3c2f613" alt="Wheellock Arquebus" width="370"> |
+| 20 mm iron balls · Flint and Steel | 15 mm iron balls · [Wheellock Spanner](Items-and-Recipes#wheellock-spanner) |
 
-![Hand Cannon](images/equipment/hand-cannon.png?v=1cd2edff4b52)
-
-### Arquebus
-
-![Arquebus](images/equipment/arquebus.png?v=ebcf73d05626)
+Both weapons require a filled [Powder Flask](#powder-flasks) and the small [Firearm Ramrod](Items-and-Recipes#firearm-ramrod).
 
 ## Making a firearm
 
@@ -15,31 +14,38 @@ Draw the weapon's blueprint at the drawing table. Use the completed blueprint to
 | Weapon | Base materials (Clean drawing) |
 | --- | --- |
 | Hand Cannon | 1 Barrel, 2 Planks, 4 Iron Nuggets |
-| Arquebus | 1 Barrel, 2 Planks, 2 Iron Nuggets, 2 Copper Ingots, 1 Firearm Lock |
+| Arquebus | 1 Barrel, 2 Planks, 2 Iron Nuggets, 2 Copper Ingots, 1 Wheellock |
 
-Drawing quality can change material counts. The assembly screen shows the cost for your blueprint. A Firearm Lock is crafted from three Iron Nuggets and one Copper Ingot in a 2×2 square, with copper at the lower right. A Firearm Ramrod uses two Sticks and one Iron Nugget along a diagonal, with iron at the upper right.
+Drawing quality can change material counts. Check the assembly screen for the cost of your blueprint.
 
-See the [Firearm Lock](Items-and-Recipes#firearm-lock) and [Firearm Ramrod](Items-and-Recipes#firearm-ramrod) recipes for their crafting layouts.
+See the [Wheellock](Items-and-Recipes#wheellock) and [Firearm Ramrod](Items-and-Recipes#firearm-ramrod) recipes for their crafting layouts.
 
 ## Loading
 
-Hold the firearm in your main hand and hold use (right mouse button by default). The loading sequence is:
+Hold the firearm in your main hand and hold **Use** (right-click by default). Keep the matching [iron balls](Casting-Table), Firearm Ramrod and any tools in your off hand or hotbar. The action bar shows what you need next. The Cannon Rammer does not fit.
 
-1. Pour **one Black Powder** into the muzzle.
-2. Insert **one iron ball**: **20 mm** for the hand cannon, **15 mm** for the arquebus.
-3. Seat it with the **Firearm Ramrod**.
+- **Hand Cannon** — Keep holding Use after the ramrod stage to prime the touch hole. Have Flint and Steel ready for the shot.
+- **Arquebus** — After the ramrod stage the game looks for a [Wheellock Spanner](Items-and-Recipes#wheellock-spanner). Keep holding Use to wind, prime and set the lock. Each completed wind costs one point of the spanner's 512 durability. No String or Flint and Steel is needed.
 
-Cast the balls at a [Casting Table](Casting-Table). The large Ramrod used by field guns does not fit these weapons.
+## Powder flasks
 
-Supply the current material or tool in your off hand, or leave the required items in your hotbar. Holding use continuously advances through the available stages. Hotbar items are temporarily exchanged with the off-hand item and returned after the action. Watch the action bar for the next requirement; a different calibre will not load.
+One shot costs **one charge**, including priming. A [Powder Flask](Items-and-Recipes#powder-flask) turns each item into two charges, so eight items fill a flask for 16 shots.
+
+1. Hold the flask and right-click to open it.
+2. In your inventory, pick up Black Powder and right-click the open flask. Right-click it with an empty cursor to withdraw whole items.
+3. Right-click with the flask in hand to close it. You can load from a closed flask anywhere in your inventory.
+
+A flask in your off hand takes priority if it has a charge left.
+
+## Storing a ramrod
+
+Hold the Arquebus in your main hand and the Firearm Ramrod in your off hand. **Sneak and hold Use** to stow it. Repeat with an empty off hand to take it back. The stored rod is used automatically and keeps its durability and enchantments. The Hand Cannon needs a separate rod.
 
 ## Aiming and firing
 
-Hold use with a loaded firearm to aim. The view gradually zooms in. Press the **jump key** (Space by default) while aiming to fire.
+Hold **Use** with a loaded firearm to aim. Press **Jump** (Space by default) while aiming to shoot.
 
-**Hand Cannon:** supply Flint and Steel in your off hand or hotbar. Pressing the jump key starts ignition: the charge lights after 0.6 seconds, then burns for one second before the shot. Keep aiming during this delay. Flint and Steel taken from the hotbar uses the same temporary exchange as loading tools.
-
-**Arquebus:** supply String to fit a match, then Flint and Steel to light it. This can be done before or after loading. A lit match fires the loaded weapon when the jump key is pressed, without the hand cannon's ignition delay. One match lasts for **16 shots**. Sneak and hold use with an empty off hand to extinguish it; submerging the weapon also puts it out. An extinguished match can be relit.
+The Arquebus fires immediately. With the Hand Cannon, keep aiming through the 1.6-second ignition delay. Flint and Steel can be in your off hand or hotbar.
 
 ## Weapon differences
 
@@ -49,11 +55,16 @@ Hold use with a loaded firearm to aim. The view gradually zooms in. Press the **
 | Muzzle velocity | 220 m/s | 400 m/s |
 | Base direct-hit damage | 40 HP | 50 HP |
 | Durability | 160 | 128 |
-| Powder stage | 4 s | 4 s |
-| Ball stage | 3.5 s | 3.5 s |
-| Ramrod stage | 7.5 s | 9.5 s |
-| Complete loading cycle | 15 s | 17 s |
+| Full loading cycle at 20 TPS | 15.1 s | 18.15 s |
 
-Loading times exclude ignition, fitting or lighting a match, and the shot's recovery animation. Actual hit damage depends on impact speed and the target's protection; see [Ballistics](Ballistics). Both weapons can be repaired with Iron Ingots at an anvil. The Firearm Ramrod has 256 durability and wears when a ramming stage is completed.
+Loading times assume all supplies are ready and exclude aiming, ignition and recovery.
 
-See [Integrations](Integrations) for Epic Fight and Better Combat support.
+Both weapons can be repaired with Iron Ingots at an anvil. The Firearm Ramrod has 256 durability. Damage depends on impact speed and protection. See [Ballistics](Ballistics) and [Integrations](Integrations) for shield hits and combat mod support. For recruit equipment, range and orders, see [Recruits with firearms](Integrations#firearms).
+
+
+<details>
+<summary>Playing beta.11? The arquebus still uses a match.</summary>
+
+**Arquebus:** supply String to fit a match, then Flint and Steel to light it. This can be done before or after loading. A lit match fires the loaded weapon when the jump key is pressed, without the hand cannon's ignition delay. One match lasts for **16 shots**. Sneak and hold use with an empty off hand to extinguish it; submerging the weapon also puts it out. An extinguished match can be relit.
+
+</details>
