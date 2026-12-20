@@ -1,6 +1,10 @@
 ## Villager Recruits
 
-[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. On Forge 1.20.1, Siegeworks supports versions from 1.15.2 up to, but not including, 1.16.0. Starting with Siegeworks 0.1.0-beta.12, NeoForge 1.21.1 supports both the official Villager Recruits 1.15.2 release and the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader). Fabric 1.20.1/1.21.1 uses the multiloader port. Siege engineers can build, crew, supply, repair and dismantle machines.
+[Villager Recruits](https://modrinth.com/mod/villager-recruits) is optional. Siege engineers can build, crew, supply, repair and dismantle machines.
+
+- **Forge 1.20.1** supports Villager Recruits 1.15.2 through 1.15.x.
+- **NeoForge 1.21.1** supports the official Villager Recruits 1.15.2 release starting with Siegeworks 0.1.0-beta.12.
+- **Fabric 1.20.1 and 1.21.1** use the [Recruits multiloader port](https://github.com/mess1re/recruits/tree/stonecutter-multiloader).
 
 The Recruits command screen gains a **Siege Commands** category. When groups are selected, buttons appear for the types of siege engines currently operated by those groups. Pick a type to command all matching crews without looking at each machine.
 
@@ -51,13 +55,17 @@ Bowmen, crossbowmen and siege engineers can fire at an assigned point. The order
 
 ## Recruits RTS Command
 
-[Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) adds map-based group selection and orders for compatible Recruits units. With Siegeworks installed, machine markers expose the actions supported by their current state: crew changes, loading policy, fire orders, maintenance, bridge control and ladder relocation. Machines of other sides appear only within 64 blocks of the player or one of their recruits, without their crew or state. They show only a **Capture** action, available while the machine has no crew aboard, and a way to call back the player's own men from it.
+Siegeworks 0.1.0-beta.12 supports tactical map orders on Forge 1.20.1 and NeoForge 1.21.1. Install [Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) 0.1.0-beta.4 or newer and [Architectury API](https://modrinth.com/mod/architectury-api) alongside Villager Recruits on the client and server.
 
-The maximum artillery fire-zone radius is controlled by the Siegeworks server configuration.
+Right-click a machine marker to see which orders are available. Depending on the engine and its crew, you can assign operators, choose ammunition, order repairs, lower a bridge or relocate a ladder.
 
-Select a fire zone on the RTS map to order artillery and [recruits with firearms](#firearms) to cover an area. Press `F1` in RTS mode on the map to view the controls. See the [RTS Command wiki](https://github.com/mess1re/recruitsrtscommand/wiki) for selection and map shortcuts.
+Enemy machines appear within 64 blocks of you or one of your recruits. Their crew and status stay hidden. You can recall your recruits from an enemy machine or **Capture** it once everyone is off.
 
-RTS Command is not required for firing at a single position through the Recruits command screen. It adds map selection and fire zones. RTS Command is available for Forge 1.20.1.
+### Fire zones
+
+Select a crewed artillery piece or [recruits carrying firearms](#firearms). Press **F** and drag with the right mouse button from the centre of the target area to its edge. Press **K** to cease fire. The Siegeworks server config limits the radius for artillery.
+
+For a single target position, use the Recruits command screen without RTS Command. Press **F1** in RTS mode for map controls or see [Fire zones](https://github.com/mess1re/recruitsrtscommand/wiki/Fire-zones) for shapes and shortcuts.
 
 ## Better Combat
 
