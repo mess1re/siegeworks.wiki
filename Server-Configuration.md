@@ -173,4 +173,4 @@ File: `config/siegeworks-client.toml`
 | `[aiming]` | `freeLookToggles` | false | Toggle free look with a press instead of holding the key. |
 | `[aiming]` | `barrelSightToggles` | false | Toggle the cannon barrel sight with a press instead of holding the key. |
 
-Update notices do not download or install jars. The loader's global version-check setting controls the network check and Mods-screen indicator; `showNotice` only controls the chat message.
+Update notices do not download or install jars. On Fabric, `showNotice = false` also stops the network check. On Forge and NeoForge, it only hides the chat message. The loader controls version checks and the Mods screen indicator.

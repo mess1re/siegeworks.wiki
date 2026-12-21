@@ -1,8 +1,11 @@
 ## Updating to beta.12
 
-Install [Axiomata 0.1.0-beta.11](https://github.com/mess1re/axiomata/releases/tag/0.1.0-beta.11) alongside Siegeworks beta.12 on the client and server. Pick the files for the same Minecraft version and loader. Back up the world before opening it.
+Install [Axiomata 0.1.0-beta.12](https://github.com/mess1re/axiomata/releases/tag/0.1.0-beta.12) alongside Siegeworks beta.12 on the client and server. Pick the files for the same Minecraft version and loader. Back up the world before opening it.
 
-- **Tactical map orders** require [Recruits RTS Command 0.1.0-beta.4 or newer](Integrations#recruits-rts-command) on Forge 1.20.1 and NeoForge 1.21.1. If you use RTS Command, update it on the client and server and install [Architectury API](https://modrinth.com/mod/architectury-api).
+If you stay on Siegeworks beta.11, keep Axiomata beta.10. Newer versions of Axiomata prevent Siegeworks beta.11 from starting.
+
+- **Stacked siege engines** can take overload damage as soon as the world loads. Check [load limits](Operating-Siege-Engines#load-limits) before updating. To unload engines safely, temporarily set `overloadDamageRate = 0.0` under `[rules]` in `siegeworks-server.toml`.
+- **Tactical map orders** require [Recruits RTS Command 0.1.0-beta.5 or newer](Integrations#recruits-rts-command) on Forge 1.20.1 and NeoForge 1.21.1. If you use RTS Command, update it on the client and server and install [Architectury API](https://modrinth.com/mod/architectury-api).
 - **Handheld firearms** now require a [filled powder flask](Handheld-Firearms#powder-flasks). Recruits can refill their own flasks with Black Powder. Cannons still take Black Powder directly.
 - **Existing arquebuses** keep their item ID. A loaded arquebus with a lit match counts as wound. If the action bar asks you to wind the lock, use a [Wheellock Spanner](Items-and-Recipes#wheellock-spanner). String is no longer used.
 - **Existing configs** keep their block damage setting. New configs use `RESPECT_PROTECTION`. To apply it to an existing world, set `blockDamage = "RESPECT_PROTECTION"` under `[rules.terrain]` in `siegeworks-server.toml`.

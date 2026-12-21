@@ -55,7 +55,7 @@ Bowmen, crossbowmen and siege engineers can fire at an assigned point. The order
 
 ## Recruits RTS Command
 
-Siegeworks 0.1.0-beta.12 supports tactical map orders on Forge 1.20.1 and NeoForge 1.21.1. Install [Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) 0.1.0-beta.4 or newer and [Architectury API](https://modrinth.com/mod/architectury-api) alongside Villager Recruits on the client and server.
+Siegeworks 0.1.0-beta.12 supports tactical map orders on Forge 1.20.1 and NeoForge 1.21.1. Install [Recruits RTS Command](https://github.com/mess1re/recruitsrtscommand) 0.1.0-beta.5 or newer and [Architectury API](https://modrinth.com/mod/architectury-api) alongside Villager Recruits on the client and server.
 
 Right-click a machine marker to see which orders are available. Depending on the engine and its crew, you can assign operators, choose ammunition, order repairs, lower a bridge or relocate a ladder.
 
