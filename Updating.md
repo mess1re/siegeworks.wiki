@@ -1,6 +1,6 @@
 ## Updating to beta.12
 
-Install [Axiomata 0.1.0-beta.12](https://github.com/mess1re/axiomata/releases/tag/0.1.0-beta.12) alongside Siegeworks beta.12 on the client and server. Pick the files for the same Minecraft version and loader. Back up the world before opening it.
+Install [Axiomata 0.1.0-beta.11](https://github.com/mess1re/axiomata/releases/tag/0.1.0-beta.11) alongside Siegeworks beta.12 on the client and server. Pick the files for the same Minecraft version and loader. Back up the world before opening it.
 
 If you stay on Siegeworks beta.11, keep Axiomata beta.10. Newer versions of Axiomata prevent Siegeworks beta.11 from starting.
 
